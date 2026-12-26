@@ -1,0 +1,57 @@
+{
+  "dataset": "IBM TabFormer (synthetic)",
+  "future": [
+    {
+      "moment": "2016-07-31 00:00:00",
+      "payments": 4487,
+      "changed_scores": 0,
+      "last_minute_payments": 2,
+      "last_minute_changed": 0
+    },
+    {
+      "moment": "2016-09-29 00:00:00",
+      "payments": 4777,
+      "changed_scores": 0,
+      "last_minute_payments": 1,
+      "last_minute_changed": 0
+    },
+    {
+      "moment": "2016-11-27 23:58:00",
+      "payments": 4902,
+      "changed_scores": 0,
+      "last_minute_payments": 1,
+      "last_minute_changed": 0
+    }
+  ],
+  "pr_auc": {
+    "everything": 0.9084805035241489,
+    "past results hidden": 0.907971934642901,
+    "no links to the customer's payments": 0.8093826119668915,
+    "no links to the merchant's latest payments": 0.8423683003859452,
+    "no links to the merchant's known payments": 0.8131365253099989
+  },
+  "by_channel": {
+    "Chip Transaction": {
+      "frauds": 121,
+      "pr_auc": 0.49208532790104237
+    },
+    "Online Transaction": {
+      "frauds": 1401,
+      "pr_auc": 0.9553884024072404
+    },
+    "Swipe Transaction": {
+      "frauds": 91,
+      "pr_auc": 0.6576200677430614
+    }
+  },
+  "busy_minutes": {
+    "fraud": {
+      "share_with_a_recent_other_customer": 0.41824104234527687,
+      "share_where_that_payment_was_fraud": 0.029595015576323987
+    },
+    "honest": {
+      "share_with_a_recent_other_customer": 0.5005300753547652,
+      "share_where_that_payment_was_fraud": 0.0014905702189202113
+    }
+  }
+}

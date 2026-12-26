@@ -1,0 +1,2823 @@
+{
+  "dataset": "IBM TabFormer (synthetic)",
+  "no reviews": {
+    "pr_auc": {
+      "mean": 0.029524216874596824,
+      "min": 0.029322251997310363,
+      "max": 0.02991087354353647
+    },
+    "recall_at_max_fpr": {
+      "mean": 0.18543347817090836,
+      "min": 0.17380509000620734,
+      "max": 0.19346161804262363
+    },
+    "reviewed": {
+      "mean": 0.0,
+      "min": 0,
+      "max": 0
+    },
+    "frauds_found": {
+      "mean": 0.0,
+      "min": 0,
+      "max": 0
+    },
+    "runs": [
+      {
+        "blocks": [
+          {
+            "start": "2017-01-01",
+            "frauds": 0,
+            "pr_auc": null,
+            "recall_at_max_fpr": null,
+            "reviewed": 0,
+            "frauds_found": 0
+          },
+          {
+            "start": "2017-03-26",
+            "frauds": 0,
+            "pr_auc": null,
+            "recall_at_max_fpr": null,
+            "reviewed": 0,
+            "frauds_found": 0
+          },
+          {
+            "start": "2017-06-18",
+            "frauds": 0,
+            "pr_auc": null,
+            "recall_at_max_fpr": null,
+            "reviewed": 0,
+            "frauds_found": 0
+          },
+          {
+            "start": "2017-09-10",
+            "frauds": 58,
+            "pr_auc": 0.0031730883897198394,
+            "recall_at_max_fpr": 0.22413793103448276,
+            "reviewed": 0,
+            "frauds_found": 0
+          },
+          {
+            "start": "2017-12-03",
+            "frauds": 495,
+            "pr_auc": 0.016167709223611496,
+            "recall_at_max_fpr": 0.22424242424242424,
+            "reviewed": 0,
+            "frauds_found": 0
+          },
+          {
+            "start": "2018-02-25",
+            "frauds": 636,
+            "pr_auc": 0.012868215108302855,
+            "recall_at_max_fpr": 0.14622641509433962,
+            "reviewed": 0,
+            "frauds_found": 0
+          },
+          {
+            "start": "2018-05-20",
+            "frauds": 453,
+            "pr_auc": 0.008938634141904786,
+            "recall_at_max_fpr": 0.1456953642384106,
+            "reviewed": 0,
+            "frauds_found": 0
+          },
+          {
+            "start": "2018-08-12",
+            "frauds": 609,
+            "pr_auc": 0.012967711605895086,
+            "recall_at_max_fpr": 0.1592775041050903,
+            "reviewed": 0,
+            "frauds_found": 0
+          },
+          {
+            "start": "2018-11-04",
+            "frauds": 665,
+            "pr_auc": 0.13096017840891155,
+            "recall_at_max_fpr": 0.3157894736842105,
+            "reviewed": 0,
+            "frauds_found": 0
+          },
+          {
+            "start": "2019-01-27",
+            "frauds": 552,
+            "pr_auc": 0.011190003826714864,
+            "recall_at_max_fpr": 0.15579710144927536,
+            "reviewed": 0,
+            "frauds_found": 0
+          },
+          {
+            "start": "2019-04-21",
+            "frauds": 599,
+            "pr_auc": 0.021181947307645582,
+            "recall_at_max_fpr": 0.22537562604340566,
+            "reviewed": 0,
+            "frauds_found": 0
+          },
+          {
+            "start": "2019-07-14",
+            "frauds": 552,
+            "pr_auc": 0.010770375885822268,
+            "recall_at_max_fpr": 0.14855072463768115,
+            "reviewed": 0,
+            "frauds_found": 0
+          },
+          {
+            "start": "2019-10-06",
+            "frauds": 214,
+            "pr_auc": 0.01140544375813133,
+            "recall_at_max_fpr": 0.10747663551401869,
+            "reviewed": 0,
+            "frauds_found": 0
+          }
+        ]
+      },
+      {
+        "blocks": [
+          {
+            "start": "2017-01-01",
+            "frauds": 0,
+            "pr_auc": null,
+            "recall_at_max_fpr": null,
+            "reviewed": 0,
+            "frauds_found": 0
+          },
+          {
+            "start": "2017-03-26",
+            "frauds": 0,
+            "pr_auc": null,
+            "recall_at_max_fpr": null,
+            "reviewed": 0,
+            "frauds_found": 0
+          },
+          {
+            "start": "2017-06-18",
+            "frauds": 0,
+            "pr_auc": null,
+            "recall_at_max_fpr": null,
+            "reviewed": 0,
+            "frauds_found": 0
+          },
+          {
+            "start": "2017-09-10",
+            "frauds": 58,
+            "pr_auc": 0.0025898585054610476,
+            "recall_at_max_fpr": 0.22413793103448276,
+            "reviewed": 0,
+            "frauds_found": 0
+          },
+          {
+            "start": "2017-12-03",
+            "frauds": 495,
+            "pr_auc": 0.017465338859458782,
+            "recall_at_max_fpr": 0.21616161616161617,
+            "reviewed": 0,
+            "frauds_found": 0
+          },
+          {
+            "start": "2018-02-25",
+            "frauds": 636,
+            "pr_auc": 0.013843812006942543,
+            "recall_at_max_fpr": 0.1650943396226415,
+            "reviewed": 0,
+            "frauds_found": 0
+          },
+          {
+            "start": "2018-05-20",
+            "frauds": 453,
+            "pr_auc": 0.009987307050608001,
+            "recall_at_max_fpr": 0.15894039735099338,
+            "reviewed": 0,
+            "frauds_found": 0
+          },
+          {
+            "start": "2018-08-12",
+            "frauds": 609,
+            "pr_auc": 0.014815882143030897,
+            "recall_at_max_fpr": 0.16912972085385877,
+            "reviewed": 0,
+            "frauds_found": 0
+          },
+          {
+            "start": "2018-11-04",
+            "frauds": 665,
+            "pr_auc": 0.13057928287788792,
+            "recall_at_max_fpr": 0.3263157894736842,
+            "reviewed": 0,
+            "frauds_found": 0
+          },
+          {
+            "start": "2019-01-27",
+            "frauds": 552,
+            "pr_auc": 0.011032007398477229,
+            "recall_at_max_fpr": 0.14492753623188406,
+            "reviewed": 0,
+            "frauds_found": 0
+          },
+          {
+            "start": "2019-04-21",
+            "frauds": 599,
+            "pr_auc": 0.020397368510887512,
+            "recall_at_max_fpr": 0.21368948247078465,
+            "reviewed": 0,
+            "frauds_found": 0
+          },
+          {
+            "start": "2019-07-14",
+            "frauds": 552,
+            "pr_auc": 0.010569152047422642,
+            "recall_at_max_fpr": 0.15942028985507245,
+            "reviewed": 0,
+            "frauds_found": 0
+          },
+          {
+            "start": "2019-10-06",
+            "frauds": 214,
+            "pr_auc": 0.01137768077459085,
+            "recall_at_max_fpr": 0.102803738317757,
+            "reviewed": 0,
+            "frauds_found": 0
+          }
+        ]
+      },
+      {
+        "blocks": [
+          {
+            "start": "2017-01-01",
+            "frauds": 0,
+            "pr_auc": null,
+            "recall_at_max_fpr": null,
+            "reviewed": 0,
+            "frauds_found": 0
+          },
+          {
+            "start": "2017-03-26",
+            "frauds": 0,
+            "pr_auc": null,
+            "recall_at_max_fpr": null,
+            "reviewed": 0,
+            "frauds_found": 0
+          },
+          {
+            "start": "2017-06-18",
+            "frauds": 0,
+            "pr_auc": null,
+            "recall_at_max_fpr": null,
+            "reviewed": 0,
+            "frauds_found": 0
+          },
+          {
+            "start": "2017-09-10",
+            "frauds": 58,
+            "pr_auc": 0.002561973422650343,
+            "recall_at_max_fpr": 0.2413793103448276,
+            "reviewed": 0,
+            "frauds_found": 0
+          },
+          {
+            "start": "2017-12-03",
+            "frauds": 495,
+            "pr_auc": 0.016313032662848368,
+            "recall_at_max_fpr": 0.20606060606060606,
+            "reviewed": 0,
+            "frauds_found": 0
+          },
+          {
+            "start": "2018-02-25",
+            "frauds": 636,
+            "pr_auc": 0.013014769398750714,
+            "recall_at_max_fpr": 0.14150943396226415,
+            "reviewed": 0,
+            "frauds_found": 0
+          },
+          {
+            "start": "2018-05-20",
+            "frauds": 453,
+            "pr_auc": 0.008978182231626587,
+            "recall_at_max_fpr": 0.141280353200883,
+            "reviewed": 0,
+            "frauds_found": 0
+          },
+          {
+            "start": "2018-08-12",
+            "frauds": 609,
+            "pr_auc": 0.014156586566810557,
+            "recall_at_max_fpr": 0.14942528735632185,
+            "reviewed": 0,
+            "frauds_found": 0
+          },
+          {
+            "start": "2018-11-04",
+            "frauds": 665,
+            "pr_auc": 0.13145492051515129,
+            "recall_at_max_fpr": 0.30526315789473685,
+            "reviewed": 0,
+            "frauds_found": 0
+          },
+          {
+            "start": "2019-01-27",
+            "frauds": 552,
+            "pr_auc": 0.009779513015794754,
+            "recall_at_max_fpr": 0.1286231884057971,
+            "reviewed": 0,
+            "frauds_found": 0
+          },
+          {
+            "start": "2019-04-21",
+            "frauds": 599,
+            "pr_auc": 0.02008209667581961,
+            "recall_at_max_fpr": 0.19365609348914858,
+            "reviewed": 0,
+            "frauds_found": 0
+          },
+          {
+            "start": "2019-07-14",
+            "frauds": 552,
+            "pr_auc": 0.009476395678046324,
+            "recall_at_max_fpr": 0.125,
+            "reviewed": 0,
+            "frauds_found": 0
+          },
+          {
+            "start": "2019-10-06",
+            "frauds": 214,
+            "pr_auc": 0.011444240739558718,
+            "recall_at_max_fpr": 0.09345794392523364,
+            "reviewed": 0,
+            "frauds_found": 0
+          }
+        ]
+      },
+      {
+        "blocks": [
+          {
+            "start": "2017-01-01",
+            "frauds": 0,
+            "pr_auc": null,
+            "recall_at_max_fpr": null,
+            "reviewed": 0,
+            "frauds_found": 0
+          },
+          {
+            "start": "2017-03-26",
+            "frauds": 0,
+            "pr_auc": null,
+            "recall_at_max_fpr": null,
+            "reviewed": 0,
+            "frauds_found": 0
+          },
+          {
+            "start": "2017-06-18",
+            "frauds": 0,
+            "pr_auc": null,
+            "recall_at_max_fpr": null,
+            "reviewed": 0,
+            "frauds_found": 0
+          },
+          {
+            "start": "2017-09-10",
+            "frauds": 58,
+            "pr_auc": 0.002842939309112235,
+            "recall_at_max_fpr": 0.22413793103448276,
+            "reviewed": 0,
+            "frauds_found": 0
+          },
+          {
+            "start": "2017-12-03",
+            "frauds": 495,
+            "pr_auc": 0.016156624571061616,
+            "recall_at_max_fpr": 0.20202020202020202,
+            "reviewed": 0,
+            "frauds_found": 0
+          },
+          {
+            "start": "2018-02-25",
+            "frauds": 636,
+            "pr_auc": 0.013247988148271559,
+            "recall_at_max_fpr": 0.14622641509433962,
+            "reviewed": 0,
+            "frauds_found": 0
+          },
+          {
+            "start": "2018-05-20",
+            "frauds": 453,
+            "pr_auc": 0.009030486365282078,
+            "recall_at_max_fpr": 0.1545253863134658,
+            "reviewed": 0,
+            "frauds_found": 0
+          },
+          {
+            "start": "2018-08-12",
+            "frauds": 609,
+            "pr_auc": 0.013844545039230691,
+            "recall_at_max_fpr": 0.1592775041050903,
+            "reviewed": 0,
+            "frauds_found": 0
+          },
+          {
+            "start": "2018-11-04",
+            "frauds": 665,
+            "pr_auc": 0.13124802459426144,
+            "recall_at_max_fpr": 0.318796992481203,
+            "reviewed": 0,
+            "frauds_found": 0
+          },
+          {
+            "start": "2019-01-27",
+            "frauds": 552,
+            "pr_auc": 0.010762277543128997,
+            "recall_at_max_fpr": 0.15217391304347827,
+            "reviewed": 0,
+            "frauds_found": 0
+          },
+          {
+            "start": "2019-04-21",
+            "frauds": 599,
+            "pr_auc": 0.018983029948906195,
+            "recall_at_max_fpr": 0.20534223706176963,
+            "reviewed": 0,
+            "frauds_found": 0
+          },
+          {
+            "start": "2019-07-14",
+            "frauds": 552,
+            "pr_auc": 0.010202947330572722,
+            "recall_at_max_fpr": 0.14492753623188406,
+            "reviewed": 0,
+            "frauds_found": 0
+          },
+          {
+            "start": "2019-10-06",
+            "frauds": 214,
+            "pr_auc": 0.01417629078922594,
+            "recall_at_max_fpr": 0.11214953271028037,
+            "reviewed": 0,
+            "frauds_found": 0
+          }
+        ]
+      },
+      {
+        "blocks": [
+          {
+            "start": "2017-01-01",
+            "frauds": 0,
+            "pr_auc": null,
+            "recall_at_max_fpr": null,
+            "reviewed": 0,
+            "frauds_found": 0
+          },
+          {
+            "start": "2017-03-26",
+            "frauds": 0,
+            "pr_auc": null,
+            "recall_at_max_fpr": null,
+            "reviewed": 0,
+            "frauds_found": 0
+          },
+          {
+            "start": "2017-06-18",
+            "frauds": 0,
+            "pr_auc": null,
+            "recall_at_max_fpr": null,
+            "reviewed": 0,
+            "frauds_found": 0
+          },
+          {
+            "start": "2017-09-10",
+            "frauds": 58,
+            "pr_auc": 0.0026737375864928628,
+            "recall_at_max_fpr": 0.22413793103448276,
+            "reviewed": 0,
+            "frauds_found": 0
+          },
+          {
+            "start": "2017-12-03",
+            "frauds": 495,
+            "pr_auc": 0.016681045277366857,
+            "recall_at_max_fpr": 0.20404040404040405,
+            "reviewed": 0,
+            "frauds_found": 0
+          },
+          {
+            "start": "2018-02-25",
+            "frauds": 636,
+            "pr_auc": 0.01453282159145088,
+            "recall_at_max_fpr": 0.15251572327044025,
+            "reviewed": 0,
+            "frauds_found": 0
+          },
+          {
+            "start": "2018-05-20",
+            "frauds": 453,
+            "pr_auc": 0.00929959271027368,
+            "recall_at_max_fpr": 0.152317880794702,
+            "reviewed": 0,
+            "frauds_found": 0
+          },
+          {
+            "start": "2018-08-12",
+            "frauds": 609,
+            "pr_auc": 0.013489975093118405,
+            "recall_at_max_fpr": 0.15599343185550082,
+            "reviewed": 0,
+            "frauds_found": 0
+          },
+          {
+            "start": "2018-11-04",
+            "frauds": 665,
+            "pr_auc": 0.1303113167904486,
+            "recall_at_max_fpr": 0.3263157894736842,
+            "reviewed": 0,
+            "frauds_found": 0
+          },
+          {
+            "start": "2019-01-27",
+            "frauds": 552,
+            "pr_auc": 0.010525343098757686,
+            "recall_at_max_fpr": 0.14673913043478262,
+            "reviewed": 0,
+            "frauds_found": 0
+          },
+          {
+            "start": "2019-04-21",
+            "frauds": 599,
+            "pr_auc": 0.01978247426158465,
+            "recall_at_max_fpr": 0.2036727879799666,
+            "reviewed": 0,
+            "frauds_found": 0
+          },
+          {
+            "start": "2019-07-14",
+            "frauds": 552,
+            "pr_auc": 0.009709431101210678,
+            "recall_at_max_fpr": 0.1358695652173913,
+            "reviewed": 0,
+            "frauds_found": 0
+          },
+          {
+            "start": "2019-10-06",
+            "frauds": 214,
+            "pr_auc": 0.011190399924409181,
+            "recall_at_max_fpr": 0.11214953271028037,
+            "reviewed": 0,
+            "frauds_found": 0
+          }
+        ]
+      }
+    ]
+  },
+  "random": {
+    "pr_auc": {
+      "mean": 0.03214110020440989,
+      "min": 0.03140856333268483,
+      "max": 0.03257248220596341
+    },
+    "recall_at_max_fpr": {
+      "mean": 0.20463480240016554,
+      "min": 0.19159942064969998,
+      "max": 0.2187047382578109
+    },
+    "reviewed": {
+      "mean": 51700.0,
+      "min": 51700,
+      "max": 51700
+    },
+    "frauds_found": {
+      "mean": 53.0,
+      "min": 43,
+      "max": 61
+    },
+    "runs": [
+      {
+        "blocks": [
+          {
+            "start": "2017-01-01",
+            "frauds": 0,
+            "pr_auc": null,
+            "recall_at_max_fpr": null,
+            "reviewed": 4200,
+            "frauds_found": 0
+          },
+          {
+            "start": "2017-03-26",
+            "frauds": 0,
+            "pr_auc": null,
+            "recall_at_max_fpr": null,
+            "reviewed": 4200,
+            "frauds_found": 0
+          },
+          {
+            "start": "2017-06-18",
+            "frauds": 0,
+            "pr_auc": null,
+            "recall_at_max_fpr": null,
+            "reviewed": 4200,
+            "frauds_found": 0
+          },
+          {
+            "start": "2017-09-10",
+            "frauds": 58,
+            "pr_auc": 0.0031940898804707243,
+            "recall_at_max_fpr": 0.25862068965517243,
+            "reviewed": 4200,
+            "frauds_found": 2
+          },
+          {
+            "start": "2017-12-03",
+            "frauds": 495,
+            "pr_auc": 0.01718446978790893,
+            "recall_at_max_fpr": 0.22424242424242424,
+            "reviewed": 4200,
+            "frauds_found": 7
+          },
+          {
+            "start": "2018-02-25",
+            "frauds": 636,
+            "pr_auc": 0.01484540014507138,
+            "recall_at_max_fpr": 0.17138364779874213,
+            "reviewed": 4200,
+            "frauds_found": 6
+          },
+          {
+            "start": "2018-05-20",
+            "frauds": 453,
+            "pr_auc": 0.010454842166332573,
+            "recall_at_max_fpr": 0.17660044150110377,
+            "reviewed": 4200,
+            "frauds_found": 4
+          },
+          {
+            "start": "2018-08-12",
+            "frauds": 609,
+            "pr_auc": 0.015849125918366545,
+            "recall_at_max_fpr": 0.1921182266009852,
+            "reviewed": 4200,
+            "frauds_found": 8
+          },
+          {
+            "start": "2018-11-04",
+            "frauds": 665,
+            "pr_auc": 0.13630598452317794,
+            "recall_at_max_fpr": 0.34285714285714286,
+            "reviewed": 4200,
+            "frauds_found": 11
+          },
+          {
+            "start": "2019-01-27",
+            "frauds": 552,
+            "pr_auc": 0.014990033729667994,
+            "recall_at_max_fpr": 0.19384057971014493,
+            "reviewed": 4200,
+            "frauds_found": 4
+          },
+          {
+            "start": "2019-04-21",
+            "frauds": 599,
+            "pr_auc": 0.024080332898630284,
+            "recall_at_max_fpr": 0.24040066777963273,
+            "reviewed": 4200,
+            "frauds_found": 7
+          },
+          {
+            "start": "2019-07-14",
+            "frauds": 552,
+            "pr_auc": 0.014693158449601033,
+            "recall_at_max_fpr": 0.20652173913043478,
+            "reviewed": 4200,
+            "frauds_found": 6
+          },
+          {
+            "start": "2019-10-06",
+            "frauds": 214,
+            "pr_auc": 0.01611532648733768,
+            "recall_at_max_fpr": 0.14953271028037382,
+            "reviewed": 1300,
+            "frauds_found": 4
+          }
+        ]
+      },
+      {
+        "blocks": [
+          {
+            "start": "2017-01-01",
+            "frauds": 0,
+            "pr_auc": null,
+            "recall_at_max_fpr": null,
+            "reviewed": 4200,
+            "frauds_found": 0
+          },
+          {
+            "start": "2017-03-26",
+            "frauds": 0,
+            "pr_auc": null,
+            "recall_at_max_fpr": null,
+            "reviewed": 4200,
+            "frauds_found": 0
+          },
+          {
+            "start": "2017-06-18",
+            "frauds": 0,
+            "pr_auc": null,
+            "recall_at_max_fpr": null,
+            "reviewed": 4200,
+            "frauds_found": 0
+          },
+          {
+            "start": "2017-09-10",
+            "frauds": 58,
+            "pr_auc": 0.0023014556469277683,
+            "recall_at_max_fpr": 0.20689655172413793,
+            "reviewed": 4200,
+            "frauds_found": 1
+          },
+          {
+            "start": "2017-12-03",
+            "frauds": 495,
+            "pr_auc": 0.01767864700902157,
+            "recall_at_max_fpr": 0.22828282828282828,
+            "reviewed": 4200,
+            "frauds_found": 5
+          },
+          {
+            "start": "2018-02-25",
+            "frauds": 636,
+            "pr_auc": 0.014955376985216519,
+            "recall_at_max_fpr": 0.16037735849056603,
+            "reviewed": 4200,
+            "frauds_found": 4
+          },
+          {
+            "start": "2018-05-20",
+            "frauds": 453,
+            "pr_auc": 0.011778226194083008,
+            "recall_at_max_fpr": 0.18763796909492272,
+            "reviewed": 4200,
+            "frauds_found": 5
+          },
+          {
+            "start": "2018-08-12",
+            "frauds": 609,
+            "pr_auc": 0.01698024298008738,
+            "recall_at_max_fpr": 0.180623973727422,
+            "reviewed": 4200,
+            "frauds_found": 8
+          },
+          {
+            "start": "2018-11-04",
+            "frauds": 665,
+            "pr_auc": 0.13441987637775954,
+            "recall_at_max_fpr": 0.3368421052631579,
+            "reviewed": 4200,
+            "frauds_found": 3
+          },
+          {
+            "start": "2019-01-27",
+            "frauds": 552,
+            "pr_auc": 0.012754420829030505,
+            "recall_at_max_fpr": 0.17028985507246377,
+            "reviewed": 4200,
+            "frauds_found": 3
+          },
+          {
+            "start": "2019-04-21",
+            "frauds": 599,
+            "pr_auc": 0.023252496478735455,
+            "recall_at_max_fpr": 0.21869782971619364,
+            "reviewed": 4200,
+            "frauds_found": 3
+          },
+          {
+            "start": "2019-07-14",
+            "frauds": 552,
+            "pr_auc": 0.012648235878316387,
+            "recall_at_max_fpr": 0.17028985507246377,
+            "reviewed": 4200,
+            "frauds_found": 8
+          },
+          {
+            "start": "2019-10-06",
+            "frauds": 214,
+            "pr_auc": 0.012881295265800197,
+            "recall_at_max_fpr": 0.09345794392523364,
+            "reviewed": 1300,
+            "frauds_found": 3
+          }
+        ]
+      },
+      {
+        "blocks": [
+          {
+            "start": "2017-01-01",
+            "frauds": 0,
+            "pr_auc": null,
+            "recall_at_max_fpr": null,
+            "reviewed": 4200,
+            "frauds_found": 0
+          },
+          {
+            "start": "2017-03-26",
+            "frauds": 0,
+            "pr_auc": null,
+            "recall_at_max_fpr": null,
+            "reviewed": 4200,
+            "frauds_found": 0
+          },
+          {
+            "start": "2017-06-18",
+            "frauds": 0,
+            "pr_auc": null,
+            "recall_at_max_fpr": null,
+            "reviewed": 4200,
+            "frauds_found": 0
+          },
+          {
+            "start": "2017-09-10",
+            "frauds": 58,
+            "pr_auc": 0.0026518597981054007,
+            "recall_at_max_fpr": 0.22413793103448276,
+            "reviewed": 4200,
+            "frauds_found": 1
+          },
+          {
+            "start": "2017-12-03",
+            "frauds": 495,
+            "pr_auc": 0.017067967863383143,
+            "recall_at_max_fpr": 0.21414141414141413,
+            "reviewed": 4200,
+            "frauds_found": 9
+          },
+          {
+            "start": "2018-02-25",
+            "frauds": 636,
+            "pr_auc": 0.015144627520519774,
+            "recall_at_max_fpr": 0.1619496855345912,
+            "reviewed": 4200,
+            "frauds_found": 8
+          },
+          {
+            "start": "2018-05-20",
+            "frauds": 453,
+            "pr_auc": 0.010310227896183811,
+            "recall_at_max_fpr": 0.1545253863134658,
+            "reviewed": 4200,
+            "frauds_found": 3
+          },
+          {
+            "start": "2018-08-12",
+            "frauds": 609,
+            "pr_auc": 0.016495030018829536,
+            "recall_at_max_fpr": 0.17898193760262726,
+            "reviewed": 4200,
+            "frauds_found": 5
+          },
+          {
+            "start": "2018-11-04",
+            "frauds": 665,
+            "pr_auc": 0.1349826745294227,
+            "recall_at_max_fpr": 0.32781954887218046,
+            "reviewed": 4200,
+            "frauds_found": 5
+          },
+          {
+            "start": "2019-01-27",
+            "frauds": 552,
+            "pr_auc": 0.012591894779071555,
+            "recall_at_max_fpr": 0.16304347826086957,
+            "reviewed": 4200,
+            "frauds_found": 7
+          },
+          {
+            "start": "2019-04-21",
+            "frauds": 599,
+            "pr_auc": 0.026257032309672055,
+            "recall_at_max_fpr": 0.21702838063439064,
+            "reviewed": 4200,
+            "frauds_found": 9
+          },
+          {
+            "start": "2019-07-14",
+            "frauds": 552,
+            "pr_auc": 0.013583272260003422,
+            "recall_at_max_fpr": 0.1721014492753623,
+            "reviewed": 4200,
+            "frauds_found": 4
+          },
+          {
+            "start": "2019-10-06",
+            "frauds": 214,
+            "pr_auc": 0.016387638818264244,
+            "recall_at_max_fpr": 0.1308411214953271,
+            "reviewed": 1300,
+            "frauds_found": 5
+          }
+        ]
+      },
+      {
+        "blocks": [
+          {
+            "start": "2017-01-01",
+            "frauds": 0,
+            "pr_auc": null,
+            "recall_at_max_fpr": null,
+            "reviewed": 4200,
+            "frauds_found": 0
+          },
+          {
+            "start": "2017-03-26",
+            "frauds": 0,
+            "pr_auc": null,
+            "recall_at_max_fpr": null,
+            "reviewed": 4200,
+            "frauds_found": 0
+          },
+          {
+            "start": "2017-06-18",
+            "frauds": 0,
+            "pr_auc": null,
+            "recall_at_max_fpr": null,
+            "reviewed": 4200,
+            "frauds_found": 0
+          },
+          {
+            "start": "2017-09-10",
+            "frauds": 58,
+            "pr_auc": 0.0024089357280376715,
+            "recall_at_max_fpr": 0.20689655172413793,
+            "reviewed": 4200,
+            "frauds_found": 0
+          },
+          {
+            "start": "2017-12-03",
+            "frauds": 495,
+            "pr_auc": 0.016483145951216877,
+            "recall_at_max_fpr": 0.22424242424242424,
+            "reviewed": 4200,
+            "frauds_found": 7
+          },
+          {
+            "start": "2018-02-25",
+            "frauds": 636,
+            "pr_auc": 0.013977706800309244,
+            "recall_at_max_fpr": 0.15723270440251572,
+            "reviewed": 4200,
+            "frauds_found": 9
+          },
+          {
+            "start": "2018-05-20",
+            "frauds": 453,
+            "pr_auc": 0.01004989598112638,
+            "recall_at_max_fpr": 0.18322295805739514,
+            "reviewed": 4200,
+            "frauds_found": 8
+          },
+          {
+            "start": "2018-08-12",
+            "frauds": 609,
+            "pr_auc": 0.015596255898831428,
+            "recall_at_max_fpr": 0.18226600985221675,
+            "reviewed": 4200,
+            "frauds_found": 7
+          },
+          {
+            "start": "2018-11-04",
+            "frauds": 665,
+            "pr_auc": 0.13835343638755748,
+            "recall_at_max_fpr": 0.34135338345864663,
+            "reviewed": 4200,
+            "frauds_found": 7
+          },
+          {
+            "start": "2019-01-27",
+            "frauds": 552,
+            "pr_auc": 0.013870961116654118,
+            "recall_at_max_fpr": 0.1793478260869565,
+            "reviewed": 4200,
+            "frauds_found": 5
+          },
+          {
+            "start": "2019-04-21",
+            "frauds": 599,
+            "pr_auc": 0.02443589424999862,
+            "recall_at_max_fpr": 0.24373956594323873,
+            "reviewed": 4200,
+            "frauds_found": 7
+          },
+          {
+            "start": "2019-07-14",
+            "frauds": 552,
+            "pr_auc": 0.013474857428531332,
+            "recall_at_max_fpr": 0.18115942028985507,
+            "reviewed": 4200,
+            "frauds_found": 7
+          },
+          {
+            "start": "2019-10-06",
+            "frauds": 214,
+            "pr_auc": 0.018347900532094712,
+            "recall_at_max_fpr": 0.12149532710280374,
+            "reviewed": 1300,
+            "frauds_found": 4
+          }
+        ]
+      },
+      {
+        "blocks": [
+          {
+            "start": "2017-01-01",
+            "frauds": 0,
+            "pr_auc": null,
+            "recall_at_max_fpr": null,
+            "reviewed": 4200,
+            "frauds_found": 0
+          },
+          {
+            "start": "2017-03-26",
+            "frauds": 0,
+            "pr_auc": null,
+            "recall_at_max_fpr": null,
+            "reviewed": 4200,
+            "frauds_found": 0
+          },
+          {
+            "start": "2017-06-18",
+            "frauds": 0,
+            "pr_auc": null,
+            "recall_at_max_fpr": null,
+            "reviewed": 4200,
+            "frauds_found": 0
+          },
+          {
+            "start": "2017-09-10",
+            "frauds": 58,
+            "pr_auc": 0.0026195397382439336,
+            "recall_at_max_fpr": 0.2413793103448276,
+            "reviewed": 4200,
+            "frauds_found": 3
+          },
+          {
+            "start": "2017-12-03",
+            "frauds": 495,
+            "pr_auc": 0.016907375654510812,
+            "recall_at_max_fpr": 0.19393939393939394,
+            "reviewed": 4200,
+            "frauds_found": 2
+          },
+          {
+            "start": "2018-02-25",
+            "frauds": 636,
+            "pr_auc": 0.013708228611672646,
+            "recall_at_max_fpr": 0.14937106918238993,
+            "reviewed": 4200,
+            "frauds_found": 4
+          },
+          {
+            "start": "2018-05-20",
+            "frauds": 453,
+            "pr_auc": 0.009615189635244995,
+            "recall_at_max_fpr": 0.1434878587196468,
+            "reviewed": 4200,
+            "frauds_found": 3
+          },
+          {
+            "start": "2018-08-12",
+            "frauds": 609,
+            "pr_auc": 0.014642478942554845,
+            "recall_at_max_fpr": 0.15763546798029557,
+            "reviewed": 4200,
+            "frauds_found": 6
+          },
+          {
+            "start": "2018-11-04",
+            "frauds": 665,
+            "pr_auc": 0.13603800366901542,
+            "recall_at_max_fpr": 0.3293233082706767,
+            "reviewed": 4200,
+            "frauds_found": 12
+          },
+          {
+            "start": "2019-01-27",
+            "frauds": 552,
+            "pr_auc": 0.012137212330543531,
+            "recall_at_max_fpr": 0.16485507246376813,
+            "reviewed": 4200,
+            "frauds_found": 6
+          },
+          {
+            "start": "2019-04-21",
+            "frauds": 599,
+            "pr_auc": 0.023812390588938956,
+            "recall_at_max_fpr": 0.2303839732888147,
+            "reviewed": 4200,
+            "frauds_found": 3
+          },
+          {
+            "start": "2019-07-14",
+            "frauds": 552,
+            "pr_auc": 0.012245721580846462,
+            "recall_at_max_fpr": 0.15942028985507245,
+            "reviewed": 4200,
+            "frauds_found": 5
+          },
+          {
+            "start": "2019-10-06",
+            "frauds": 214,
+            "pr_auc": 0.014471235670570853,
+            "recall_at_max_fpr": 0.11214953271028037,
+            "reviewed": 1300,
+            "frauds_found": 2
+          }
+        ]
+      }
+    ]
+  },
+  "most uncertain": {
+    "pr_auc": {
+      "mean": 0.09653694276351615,
+      "min": 0.0881262459269498,
+      "max": 0.09995457648587996
+    },
+    "recall_at_max_fpr": {
+      "mean": 0.3819573763707842,
+      "min": 0.3765776950134492,
+      "max": 0.38795779019242704
+    },
+    "reviewed": {
+      "mean": 51700.0,
+      "min": 51700,
+      "max": 51700
+    },
+    "frauds_found": {
+      "mean": 1439.8,
+      "min": 1210,
+      "max": 1571
+    },
+    "runs": [
+      {
+        "blocks": [
+          {
+            "start": "2017-01-01",
+            "frauds": 0,
+            "pr_auc": null,
+            "recall_at_max_fpr": null,
+            "reviewed": 4200,
+            "frauds_found": 0
+          },
+          {
+            "start": "2017-03-26",
+            "frauds": 0,
+            "pr_auc": null,
+            "recall_at_max_fpr": null,
+            "reviewed": 4200,
+            "frauds_found": 0
+          },
+          {
+            "start": "2017-06-18",
+            "frauds": 0,
+            "pr_auc": null,
+            "recall_at_max_fpr": null,
+            "reviewed": 4200,
+            "frauds_found": 0
+          },
+          {
+            "start": "2017-09-10",
+            "frauds": 58,
+            "pr_auc": 0.003026646171441424,
+            "recall_at_max_fpr": 0.2413793103448276,
+            "reviewed": 4200,
+            "frauds_found": 10
+          },
+          {
+            "start": "2017-12-03",
+            "frauds": 495,
+            "pr_auc": 0.018486793321258133,
+            "recall_at_max_fpr": 0.23232323232323232,
+            "reviewed": 4200,
+            "frauds_found": 105
+          },
+          {
+            "start": "2018-02-25",
+            "frauds": 636,
+            "pr_auc": 0.025157846601674385,
+            "recall_at_max_fpr": 0.2578616352201258,
+            "reviewed": 4200,
+            "frauds_found": 154
+          },
+          {
+            "start": "2018-05-20",
+            "frauds": 453,
+            "pr_auc": 0.040521598223976774,
+            "recall_at_max_fpr": 0.3708609271523179,
+            "reviewed": 4200,
+            "frauds_found": 160
+          },
+          {
+            "start": "2018-08-12",
+            "frauds": 609,
+            "pr_auc": 0.09048975996578408,
+            "recall_at_max_fpr": 0.4154351395730706,
+            "reviewed": 4200,
+            "frauds_found": 206
+          },
+          {
+            "start": "2018-11-04",
+            "frauds": 665,
+            "pr_auc": 0.2361368187778459,
+            "recall_at_max_fpr": 0.49473684210526314,
+            "reviewed": 4200,
+            "frauds_found": 212
+          },
+          {
+            "start": "2019-01-27",
+            "frauds": 552,
+            "pr_auc": 0.07639418534191236,
+            "recall_at_max_fpr": 0.3967391304347826,
+            "reviewed": 4200,
+            "frauds_found": 184
+          },
+          {
+            "start": "2019-04-21",
+            "frauds": 599,
+            "pr_auc": 0.14586207117496555,
+            "recall_at_max_fpr": 0.4340567612687813,
+            "reviewed": 4200,
+            "frauds_found": 171
+          },
+          {
+            "start": "2019-07-14",
+            "frauds": 552,
+            "pr_auc": 0.1134074272048783,
+            "recall_at_max_fpr": 0.4148550724637681,
+            "reviewed": 4200,
+            "frauds_found": 138
+          },
+          {
+            "start": "2019-10-06",
+            "frauds": 214,
+            "pr_auc": 0.12110760733028753,
+            "recall_at_max_fpr": 0.37850467289719625,
+            "reviewed": 1300,
+            "frauds_found": 51
+          }
+        ]
+      },
+      {
+        "blocks": [
+          {
+            "start": "2017-01-01",
+            "frauds": 0,
+            "pr_auc": null,
+            "recall_at_max_fpr": null,
+            "reviewed": 4200,
+            "frauds_found": 0
+          },
+          {
+            "start": "2017-03-26",
+            "frauds": 0,
+            "pr_auc": null,
+            "recall_at_max_fpr": null,
+            "reviewed": 4200,
+            "frauds_found": 0
+          },
+          {
+            "start": "2017-06-18",
+            "frauds": 0,
+            "pr_auc": null,
+            "recall_at_max_fpr": null,
+            "reviewed": 4200,
+            "frauds_found": 0
+          },
+          {
+            "start": "2017-09-10",
+            "frauds": 58,
+            "pr_auc": 0.002525284455973495,
+            "recall_at_max_fpr": 0.22413793103448276,
+            "reviewed": 4200,
+            "frauds_found": 10
+          },
+          {
+            "start": "2017-12-03",
+            "frauds": 495,
+            "pr_auc": 0.017585232552248666,
+            "recall_at_max_fpr": 0.2202020202020202,
+            "reviewed": 4200,
+            "frauds_found": 104
+          },
+          {
+            "start": "2018-02-25",
+            "frauds": 636,
+            "pr_auc": 0.026422499710827475,
+            "recall_at_max_fpr": 0.2531446540880503,
+            "reviewed": 4200,
+            "frauds_found": 164
+          },
+          {
+            "start": "2018-05-20",
+            "frauds": 453,
+            "pr_auc": 0.04118704267496234,
+            "recall_at_max_fpr": 0.3818984547461369,
+            "reviewed": 4200,
+            "frauds_found": 143
+          },
+          {
+            "start": "2018-08-12",
+            "frauds": 609,
+            "pr_auc": 0.08623271389415435,
+            "recall_at_max_fpr": 0.42036124794745483,
+            "reviewed": 4200,
+            "frauds_found": 192
+          },
+          {
+            "start": "2018-11-04",
+            "frauds": 665,
+            "pr_auc": 0.22930226329296055,
+            "recall_at_max_fpr": 0.4917293233082707,
+            "reviewed": 4200,
+            "frauds_found": 202
+          },
+          {
+            "start": "2019-01-27",
+            "frauds": 552,
+            "pr_auc": 0.0751021247382128,
+            "recall_at_max_fpr": 0.4148550724637681,
+            "reviewed": 4200,
+            "frauds_found": 220
+          },
+          {
+            "start": "2019-04-21",
+            "frauds": 599,
+            "pr_auc": 0.14488421615930613,
+            "recall_at_max_fpr": 0.44240400667779634,
+            "reviewed": 4200,
+            "frauds_found": 224
+          },
+          {
+            "start": "2019-07-14",
+            "frauds": 552,
+            "pr_auc": 0.11963212745973682,
+            "recall_at_max_fpr": 0.41847826086956524,
+            "reviewed": 4200,
+            "frauds_found": 204
+          },
+          {
+            "start": "2019-10-06",
+            "frauds": 214,
+            "pr_auc": 0.12849057265318126,
+            "recall_at_max_fpr": 0.37383177570093457,
+            "reviewed": 1300,
+            "frauds_found": 59
+          }
+        ]
+      },
+      {
+        "blocks": [
+          {
+            "start": "2017-01-01",
+            "frauds": 0,
+            "pr_auc": null,
+            "recall_at_max_fpr": null,
+            "reviewed": 4200,
+            "frauds_found": 0
+          },
+          {
+            "start": "2017-03-26",
+            "frauds": 0,
+            "pr_auc": null,
+            "recall_at_max_fpr": null,
+            "reviewed": 4200,
+            "frauds_found": 0
+          },
+          {
+            "start": "2017-06-18",
+            "frauds": 0,
+            "pr_auc": null,
+            "recall_at_max_fpr": null,
+            "reviewed": 4200,
+            "frauds_found": 0
+          },
+          {
+            "start": "2017-09-10",
+            "frauds": 58,
+            "pr_auc": 0.0027246998633546913,
+            "recall_at_max_fpr": 0.22413793103448276,
+            "reviewed": 4200,
+            "frauds_found": 10
+          },
+          {
+            "start": "2017-12-03",
+            "frauds": 495,
+            "pr_auc": 0.019229268662707254,
+            "recall_at_max_fpr": 0.24646464646464647,
+            "reviewed": 4200,
+            "frauds_found": 107
+          },
+          {
+            "start": "2018-02-25",
+            "frauds": 636,
+            "pr_auc": 0.026184268495502077,
+            "recall_at_max_fpr": 0.25943396226415094,
+            "reviewed": 4200,
+            "frauds_found": 131
+          },
+          {
+            "start": "2018-05-20",
+            "frauds": 453,
+            "pr_auc": 0.03950892735884265,
+            "recall_at_max_fpr": 0.39293598233995586,
+            "reviewed": 4200,
+            "frauds_found": 162
+          },
+          {
+            "start": "2018-08-12",
+            "frauds": 609,
+            "pr_auc": 0.08115692240607038,
+            "recall_at_max_fpr": 0.42857142857142855,
+            "reviewed": 4200,
+            "frauds_found": 129
+          },
+          {
+            "start": "2018-11-04",
+            "frauds": 665,
+            "pr_auc": 0.22114453386216965,
+            "recall_at_max_fpr": 0.4917293233082707,
+            "reviewed": 4200,
+            "frauds_found": 165
+          },
+          {
+            "start": "2019-01-27",
+            "frauds": 552,
+            "pr_auc": 0.0672365373139722,
+            "recall_at_max_fpr": 0.4148550724637681,
+            "reviewed": 4200,
+            "frauds_found": 149
+          },
+          {
+            "start": "2019-04-21",
+            "frauds": 599,
+            "pr_auc": 0.12598334661582444,
+            "recall_at_max_fpr": 0.44073455759599334,
+            "reviewed": 4200,
+            "frauds_found": 107
+          },
+          {
+            "start": "2019-07-14",
+            "frauds": 552,
+            "pr_auc": 0.08804275545843798,
+            "recall_at_max_fpr": 0.42028985507246375,
+            "reviewed": 4200,
+            "frauds_found": 200
+          },
+          {
+            "start": "2019-10-06",
+            "frauds": 214,
+            "pr_auc": 0.11225706603387718,
+            "recall_at_max_fpr": 0.3925233644859813,
+            "reviewed": 1300,
+            "frauds_found": 50
+          }
+        ]
+      },
+      {
+        "blocks": [
+          {
+            "start": "2017-01-01",
+            "frauds": 0,
+            "pr_auc": null,
+            "recall_at_max_fpr": null,
+            "reviewed": 4200,
+            "frauds_found": 0
+          },
+          {
+            "start": "2017-03-26",
+            "frauds": 0,
+            "pr_auc": null,
+            "recall_at_max_fpr": null,
+            "reviewed": 4200,
+            "frauds_found": 0
+          },
+          {
+            "start": "2017-06-18",
+            "frauds": 0,
+            "pr_auc": null,
+            "recall_at_max_fpr": null,
+            "reviewed": 4200,
+            "frauds_found": 0
+          },
+          {
+            "start": "2017-09-10",
+            "frauds": 58,
+            "pr_auc": 0.002554496957111601,
+            "recall_at_max_fpr": 0.22413793103448276,
+            "reviewed": 4200,
+            "frauds_found": 15
+          },
+          {
+            "start": "2017-12-03",
+            "frauds": 495,
+            "pr_auc": 0.017771749487970043,
+            "recall_at_max_fpr": 0.2383838383838384,
+            "reviewed": 4200,
+            "frauds_found": 122
+          },
+          {
+            "start": "2018-02-25",
+            "frauds": 636,
+            "pr_auc": 0.02481179637238032,
+            "recall_at_max_fpr": 0.24842767295597484,
+            "reviewed": 4200,
+            "frauds_found": 178
+          },
+          {
+            "start": "2018-05-20",
+            "frauds": 453,
+            "pr_auc": 0.03903759492640344,
+            "recall_at_max_fpr": 0.38852097130242824,
+            "reviewed": 4200,
+            "frauds_found": 163
+          },
+          {
+            "start": "2018-08-12",
+            "frauds": 609,
+            "pr_auc": 0.08829633972207616,
+            "recall_at_max_fpr": 0.4318555008210181,
+            "reviewed": 4200,
+            "frauds_found": 206
+          },
+          {
+            "start": "2018-11-04",
+            "frauds": 665,
+            "pr_auc": 0.23648777617052144,
+            "recall_at_max_fpr": 0.4917293233082707,
+            "reviewed": 4200,
+            "frauds_found": 245
+          },
+          {
+            "start": "2019-01-27",
+            "frauds": 552,
+            "pr_auc": 0.07919884585658267,
+            "recall_at_max_fpr": 0.4076086956521739,
+            "reviewed": 4200,
+            "frauds_found": 198
+          },
+          {
+            "start": "2019-04-21",
+            "frauds": 599,
+            "pr_auc": 0.15244165889923075,
+            "recall_at_max_fpr": 0.4373956594323873,
+            "reviewed": 4200,
+            "frauds_found": 227
+          },
+          {
+            "start": "2019-07-14",
+            "frauds": 552,
+            "pr_auc": 0.11959823834299074,
+            "recall_at_max_fpr": 0.4221014492753623,
+            "reviewed": 4200,
+            "frauds_found": 163
+          },
+          {
+            "start": "2019-10-06",
+            "frauds": 214,
+            "pr_auc": 0.13357743990075105,
+            "recall_at_max_fpr": 0.3925233644859813,
+            "reviewed": 1300,
+            "frauds_found": 54
+          }
+        ]
+      },
+      {
+        "blocks": [
+          {
+            "start": "2017-01-01",
+            "frauds": 0,
+            "pr_auc": null,
+            "recall_at_max_fpr": null,
+            "reviewed": 4200,
+            "frauds_found": 0
+          },
+          {
+            "start": "2017-03-26",
+            "frauds": 0,
+            "pr_auc": null,
+            "recall_at_max_fpr": null,
+            "reviewed": 4200,
+            "frauds_found": 0
+          },
+          {
+            "start": "2017-06-18",
+            "frauds": 0,
+            "pr_auc": null,
+            "recall_at_max_fpr": null,
+            "reviewed": 4200,
+            "frauds_found": 0
+          },
+          {
+            "start": "2017-09-10",
+            "frauds": 58,
+            "pr_auc": 0.002655490387662157,
+            "recall_at_max_fpr": 0.22413793103448276,
+            "reviewed": 4200,
+            "frauds_found": 11
+          },
+          {
+            "start": "2017-12-03",
+            "frauds": 495,
+            "pr_auc": 0.017552761468420365,
+            "recall_at_max_fpr": 0.21616161616161617,
+            "reviewed": 4200,
+            "frauds_found": 101
+          },
+          {
+            "start": "2018-02-25",
+            "frauds": 636,
+            "pr_auc": 0.024928818934550546,
+            "recall_at_max_fpr": 0.2531446540880503,
+            "reviewed": 4200,
+            "frauds_found": 159
+          },
+          {
+            "start": "2018-05-20",
+            "frauds": 453,
+            "pr_auc": 0.039195924302032704,
+            "recall_at_max_fpr": 0.37748344370860926,
+            "reviewed": 4200,
+            "frauds_found": 144
+          },
+          {
+            "start": "2018-08-12",
+            "frauds": 609,
+            "pr_auc": 0.08262040424168454,
+            "recall_at_max_fpr": 0.41379310344827586,
+            "reviewed": 4200,
+            "frauds_found": 232
+          },
+          {
+            "start": "2018-11-04",
+            "frauds": 665,
+            "pr_auc": 0.23719998783685148,
+            "recall_at_max_fpr": 0.4917293233082707,
+            "reviewed": 4200,
+            "frauds_found": 243
+          },
+          {
+            "start": "2019-01-27",
+            "frauds": 552,
+            "pr_auc": 0.07810992671080678,
+            "recall_at_max_fpr": 0.4076086956521739,
+            "reviewed": 4200,
+            "frauds_found": 179
+          },
+          {
+            "start": "2019-04-21",
+            "frauds": 599,
+            "pr_auc": 0.1581328145784727,
+            "recall_at_max_fpr": 0.4340567612687813,
+            "reviewed": 4200,
+            "frauds_found": 185
+          },
+          {
+            "start": "2019-07-14",
+            "frauds": 552,
+            "pr_auc": 0.1145329541928719,
+            "recall_at_max_fpr": 0.411231884057971,
+            "reviewed": 4200,
+            "frauds_found": 186
+          },
+          {
+            "start": "2019-10-06",
+            "frauds": 214,
+            "pr_auc": 0.12747969841244355,
+            "recall_at_max_fpr": 0.3598130841121495,
+            "reviewed": 1300,
+            "frauds_found": 65
+          }
+        ]
+      }
+    ]
+  },
+  "riskiest": {
+    "pr_auc": {
+      "mean": 0.12141981154675319,
+      "min": 0.12024273773734453,
+      "max": 0.12226466969128649
+    },
+    "recall_at_max_fpr": {
+      "mean": 0.3801779433064349,
+      "min": 0.37409476515621765,
+      "max": 0.38423339540657975
+    },
+    "reviewed": {
+      "mean": 51700.0,
+      "min": 51700,
+      "max": 51700
+    },
+    "frauds_found": {
+      "mean": 1907.8,
+      "min": 1883,
+      "max": 1931
+    },
+    "runs": [
+      {
+        "blocks": [
+          {
+            "start": "2017-01-01",
+            "frauds": 0,
+            "pr_auc": null,
+            "recall_at_max_fpr": null,
+            "reviewed": 4200,
+            "frauds_found": 0
+          },
+          {
+            "start": "2017-03-26",
+            "frauds": 0,
+            "pr_auc": null,
+            "recall_at_max_fpr": null,
+            "reviewed": 4200,
+            "frauds_found": 0
+          },
+          {
+            "start": "2017-06-18",
+            "frauds": 0,
+            "pr_auc": null,
+            "recall_at_max_fpr": null,
+            "reviewed": 4200,
+            "frauds_found": 0
+          },
+          {
+            "start": "2017-09-10",
+            "frauds": 58,
+            "pr_auc": 0.003382310206344284,
+            "recall_at_max_fpr": 0.25862068965517243,
+            "reviewed": 4200,
+            "frauds_found": 14
+          },
+          {
+            "start": "2017-12-03",
+            "frauds": 495,
+            "pr_auc": 0.01954756279577518,
+            "recall_at_max_fpr": 0.23636363636363636,
+            "reviewed": 4200,
+            "frauds_found": 118
+          },
+          {
+            "start": "2018-02-25",
+            "frauds": 636,
+            "pr_auc": 0.026482804831268487,
+            "recall_at_max_fpr": 0.24056603773584906,
+            "reviewed": 4200,
+            "frauds_found": 184
+          },
+          {
+            "start": "2018-05-20",
+            "frauds": 453,
+            "pr_auc": 0.05352037573041969,
+            "recall_at_max_fpr": 0.3730684326710817,
+            "reviewed": 4200,
+            "frauds_found": 188
+          },
+          {
+            "start": "2018-08-12",
+            "frauds": 609,
+            "pr_auc": 0.1194785103730736,
+            "recall_at_max_fpr": 0.41707717569786534,
+            "reviewed": 4200,
+            "frauds_found": 253
+          },
+          {
+            "start": "2018-11-04",
+            "frauds": 665,
+            "pr_auc": 0.2675208465598198,
+            "recall_at_max_fpr": 0.4917293233082707,
+            "reviewed": 4200,
+            "frauds_found": 337
+          },
+          {
+            "start": "2019-01-27",
+            "frauds": 552,
+            "pr_auc": 0.1020282113372006,
+            "recall_at_max_fpr": 0.41304347826086957,
+            "reviewed": 4200,
+            "frauds_found": 230
+          },
+          {
+            "start": "2019-04-21",
+            "frauds": 599,
+            "pr_auc": 0.19471171904947623,
+            "recall_at_max_fpr": 0.4307178631051753,
+            "reviewed": 4200,
+            "frauds_found": 262
+          },
+          {
+            "start": "2019-07-14",
+            "frauds": 552,
+            "pr_auc": 0.14657275104695805,
+            "recall_at_max_fpr": 0.411231884057971,
+            "reviewed": 4200,
+            "frauds_found": 227
+          },
+          {
+            "start": "2019-10-06",
+            "frauds": 214,
+            "pr_auc": 0.1655201412961227,
+            "recall_at_max_fpr": 0.3691588785046729,
+            "reviewed": 1300,
+            "frauds_found": 78
+          }
+        ]
+      },
+      {
+        "blocks": [
+          {
+            "start": "2017-01-01",
+            "frauds": 0,
+            "pr_auc": null,
+            "recall_at_max_fpr": null,
+            "reviewed": 4200,
+            "frauds_found": 0
+          },
+          {
+            "start": "2017-03-26",
+            "frauds": 0,
+            "pr_auc": null,
+            "recall_at_max_fpr": null,
+            "reviewed": 4200,
+            "frauds_found": 0
+          },
+          {
+            "start": "2017-06-18",
+            "frauds": 0,
+            "pr_auc": null,
+            "recall_at_max_fpr": null,
+            "reviewed": 4200,
+            "frauds_found": 0
+          },
+          {
+            "start": "2017-09-10",
+            "frauds": 58,
+            "pr_auc": 0.0025390580232759266,
+            "recall_at_max_fpr": 0.20689655172413793,
+            "reviewed": 4200,
+            "frauds_found": 10
+          },
+          {
+            "start": "2017-12-03",
+            "frauds": 495,
+            "pr_auc": 0.018567469517936627,
+            "recall_at_max_fpr": 0.23030303030303031,
+            "reviewed": 4200,
+            "frauds_found": 117
+          },
+          {
+            "start": "2018-02-25",
+            "frauds": 636,
+            "pr_auc": 0.031145510014528352,
+            "recall_at_max_fpr": 0.2578616352201258,
+            "reviewed": 4200,
+            "frauds_found": 188
+          },
+          {
+            "start": "2018-05-20",
+            "frauds": 453,
+            "pr_auc": 0.05346175381301041,
+            "recall_at_max_fpr": 0.39072847682119205,
+            "reviewed": 4200,
+            "frauds_found": 187
+          },
+          {
+            "start": "2018-08-12",
+            "frauds": 609,
+            "pr_auc": 0.11802839592046203,
+            "recall_at_max_fpr": 0.42857142857142855,
+            "reviewed": 4200,
+            "frauds_found": 264
+          },
+          {
+            "start": "2018-11-04",
+            "frauds": 665,
+            "pr_auc": 0.26314370040597684,
+            "recall_at_max_fpr": 0.4917293233082707,
+            "reviewed": 4200,
+            "frauds_found": 345
+          },
+          {
+            "start": "2019-01-27",
+            "frauds": 552,
+            "pr_auc": 0.09958984987164866,
+            "recall_at_max_fpr": 0.39855072463768115,
+            "reviewed": 4200,
+            "frauds_found": 231
+          },
+          {
+            "start": "2019-04-21",
+            "frauds": 599,
+            "pr_auc": 0.18910967782077173,
+            "recall_at_max_fpr": 0.44073455759599334,
+            "reviewed": 4200,
+            "frauds_found": 263
+          },
+          {
+            "start": "2019-07-14",
+            "frauds": 552,
+            "pr_auc": 0.14392557449144536,
+            "recall_at_max_fpr": 0.4166666666666667,
+            "reviewed": 4200,
+            "frauds_found": 231
+          },
+          {
+            "start": "2019-10-06",
+            "frauds": 214,
+            "pr_auc": 0.1551458164145682,
+            "recall_at_max_fpr": 0.3691588785046729,
+            "reviewed": 1300,
+            "frauds_found": 79
+          }
+        ]
+      },
+      {
+        "blocks": [
+          {
+            "start": "2017-01-01",
+            "frauds": 0,
+            "pr_auc": null,
+            "recall_at_max_fpr": null,
+            "reviewed": 4200,
+            "frauds_found": 0
+          },
+          {
+            "start": "2017-03-26",
+            "frauds": 0,
+            "pr_auc": null,
+            "recall_at_max_fpr": null,
+            "reviewed": 4200,
+            "frauds_found": 0
+          },
+          {
+            "start": "2017-06-18",
+            "frauds": 0,
+            "pr_auc": null,
+            "recall_at_max_fpr": null,
+            "reviewed": 4200,
+            "frauds_found": 0
+          },
+          {
+            "start": "2017-09-10",
+            "frauds": 58,
+            "pr_auc": 0.002388764433751125,
+            "recall_at_max_fpr": 0.20689655172413793,
+            "reviewed": 4200,
+            "frauds_found": 12
+          },
+          {
+            "start": "2017-12-03",
+            "frauds": 495,
+            "pr_auc": 0.019469814567209715,
+            "recall_at_max_fpr": 0.23030303030303031,
+            "reviewed": 4200,
+            "frauds_found": 118
+          },
+          {
+            "start": "2018-02-25",
+            "frauds": 636,
+            "pr_auc": 0.02879821862835036,
+            "recall_at_max_fpr": 0.25,
+            "reviewed": 4200,
+            "frauds_found": 185
+          },
+          {
+            "start": "2018-05-20",
+            "frauds": 453,
+            "pr_auc": 0.05210559027985658,
+            "recall_at_max_fpr": 0.3818984547461369,
+            "reviewed": 4200,
+            "frauds_found": 190
+          },
+          {
+            "start": "2018-08-12",
+            "frauds": 609,
+            "pr_auc": 0.11358325968426386,
+            "recall_at_max_fpr": 0.42528735632183906,
+            "reviewed": 4200,
+            "frauds_found": 263
+          },
+          {
+            "start": "2018-11-04",
+            "frauds": 665,
+            "pr_auc": 0.2696803601358702,
+            "recall_at_max_fpr": 0.5007518796992482,
+            "reviewed": 4200,
+            "frauds_found": 345
+          },
+          {
+            "start": "2019-01-27",
+            "frauds": 552,
+            "pr_auc": 0.10107054317288847,
+            "recall_at_max_fpr": 0.40942028985507245,
+            "reviewed": 4200,
+            "frauds_found": 234
+          },
+          {
+            "start": "2019-04-21",
+            "frauds": 599,
+            "pr_auc": 0.1938230457629642,
+            "recall_at_max_fpr": 0.4373956594323873,
+            "reviewed": 4200,
+            "frauds_found": 268
+          },
+          {
+            "start": "2019-07-14",
+            "frauds": 552,
+            "pr_auc": 0.14486121272547625,
+            "recall_at_max_fpr": 0.4166666666666667,
+            "reviewed": 4200,
+            "frauds_found": 232
+          },
+          {
+            "start": "2019-10-06",
+            "frauds": 214,
+            "pr_auc": 0.17213379601631473,
+            "recall_at_max_fpr": 0.3691588785046729,
+            "reviewed": 1300,
+            "frauds_found": 84
+          }
+        ]
+      },
+      {
+        "blocks": [
+          {
+            "start": "2017-01-01",
+            "frauds": 0,
+            "pr_auc": null,
+            "recall_at_max_fpr": null,
+            "reviewed": 4200,
+            "frauds_found": 0
+          },
+          {
+            "start": "2017-03-26",
+            "frauds": 0,
+            "pr_auc": null,
+            "recall_at_max_fpr": null,
+            "reviewed": 4200,
+            "frauds_found": 0
+          },
+          {
+            "start": "2017-06-18",
+            "frauds": 0,
+            "pr_auc": null,
+            "recall_at_max_fpr": null,
+            "reviewed": 4200,
+            "frauds_found": 0
+          },
+          {
+            "start": "2017-09-10",
+            "frauds": 58,
+            "pr_auc": 0.002655927553474129,
+            "recall_at_max_fpr": 0.2413793103448276,
+            "reviewed": 4200,
+            "frauds_found": 14
+          },
+          {
+            "start": "2017-12-03",
+            "frauds": 495,
+            "pr_auc": 0.018046777553758372,
+            "recall_at_max_fpr": 0.2383838383838384,
+            "reviewed": 4200,
+            "frauds_found": 122
+          },
+          {
+            "start": "2018-02-25",
+            "frauds": 636,
+            "pr_auc": 0.03016397189813021,
+            "recall_at_max_fpr": 0.26257861635220126,
+            "reviewed": 4200,
+            "frauds_found": 184
+          },
+          {
+            "start": "2018-05-20",
+            "frauds": 453,
+            "pr_auc": 0.04900887437085025,
+            "recall_at_max_fpr": 0.3841059602649007,
+            "reviewed": 4200,
+            "frauds_found": 183
+          },
+          {
+            "start": "2018-08-12",
+            "frauds": 609,
+            "pr_auc": 0.11955667626974897,
+            "recall_at_max_fpr": 0.42528735632183906,
+            "reviewed": 4200,
+            "frauds_found": 257
+          },
+          {
+            "start": "2018-11-04",
+            "frauds": 665,
+            "pr_auc": 0.26598804904483353,
+            "recall_at_max_fpr": 0.49774436090225566,
+            "reviewed": 4200,
+            "frauds_found": 344
+          },
+          {
+            "start": "2019-01-27",
+            "frauds": 552,
+            "pr_auc": 0.10579444822920733,
+            "recall_at_max_fpr": 0.3894927536231884,
+            "reviewed": 4200,
+            "frauds_found": 228
+          },
+          {
+            "start": "2019-04-21",
+            "frauds": 599,
+            "pr_auc": 0.18728215199362605,
+            "recall_at_max_fpr": 0.44073455759599334,
+            "reviewed": 4200,
+            "frauds_found": 267
+          },
+          {
+            "start": "2019-07-14",
+            "frauds": 552,
+            "pr_auc": 0.14817492619282246,
+            "recall_at_max_fpr": 0.42391304347826086,
+            "reviewed": 4200,
+            "frauds_found": 236
+          },
+          {
+            "start": "2019-10-06",
+            "frauds": 214,
+            "pr_auc": 0.16721882907309008,
+            "recall_at_max_fpr": 0.37850467289719625,
+            "reviewed": 1300,
+            "frauds_found": 84
+          }
+        ]
+      },
+      {
+        "blocks": [
+          {
+            "start": "2017-01-01",
+            "frauds": 0,
+            "pr_auc": null,
+            "recall_at_max_fpr": null,
+            "reviewed": 4200,
+            "frauds_found": 0
+          },
+          {
+            "start": "2017-03-26",
+            "frauds": 0,
+            "pr_auc": null,
+            "recall_at_max_fpr": null,
+            "reviewed": 4200,
+            "frauds_found": 0
+          },
+          {
+            "start": "2017-06-18",
+            "frauds": 0,
+            "pr_auc": null,
+            "recall_at_max_fpr": null,
+            "reviewed": 4200,
+            "frauds_found": 0
+          },
+          {
+            "start": "2017-09-10",
+            "frauds": 58,
+            "pr_auc": 0.0027689538175282055,
+            "recall_at_max_fpr": 0.20689655172413793,
+            "reviewed": 4200,
+            "frauds_found": 12
+          },
+          {
+            "start": "2017-12-03",
+            "frauds": 495,
+            "pr_auc": 0.018649607566195842,
+            "recall_at_max_fpr": 0.2101010101010101,
+            "reviewed": 4200,
+            "frauds_found": 105
+          },
+          {
+            "start": "2018-02-25",
+            "frauds": 636,
+            "pr_auc": 0.026389467224274824,
+            "recall_at_max_fpr": 0.24371069182389937,
+            "reviewed": 4200,
+            "frauds_found": 176
+          },
+          {
+            "start": "2018-05-20",
+            "frauds": 453,
+            "pr_auc": 0.044958858568852775,
+            "recall_at_max_fpr": 0.3598233995584989,
+            "reviewed": 4200,
+            "frauds_found": 182
+          },
+          {
+            "start": "2018-08-12",
+            "frauds": 609,
+            "pr_auc": 0.11635033099145752,
+            "recall_at_max_fpr": 0.4154351395730706,
+            "reviewed": 4200,
+            "frauds_found": 258
+          },
+          {
+            "start": "2018-11-04",
+            "frauds": 665,
+            "pr_auc": 0.2654472170982325,
+            "recall_at_max_fpr": 0.48721804511278194,
+            "reviewed": 4200,
+            "frauds_found": 339
+          },
+          {
+            "start": "2019-01-27",
+            "frauds": 552,
+            "pr_auc": 0.10327219414178944,
+            "recall_at_max_fpr": 0.40398550724637683,
+            "reviewed": 4200,
+            "frauds_found": 231
+          },
+          {
+            "start": "2019-04-21",
+            "frauds": 599,
+            "pr_auc": 0.19363777049083758,
+            "recall_at_max_fpr": 0.44073455759599334,
+            "reviewed": 4200,
+            "frauds_found": 268
+          },
+          {
+            "start": "2019-07-14",
+            "frauds": 552,
+            "pr_auc": 0.14868366067294367,
+            "recall_at_max_fpr": 0.41847826086956524,
+            "reviewed": 4200,
+            "frauds_found": 232
+          },
+          {
+            "start": "2019-10-06",
+            "frauds": 214,
+            "pr_auc": 0.16757988918569158,
+            "recall_at_max_fpr": 0.3691588785046729,
+            "reviewed": 1300,
+            "frauds_found": 80
+          }
+        ]
+      }
+    ]
+  },
+  "every result known": {
+    "pr_auc": {
+      "mean": 0.16711114703087052,
+      "min": 0.16535639745431777,
+      "max": 0.16868495360311897
+    },
+    "recall_at_max_fpr": {
+      "mean": 0.5311814607903993,
+      "min": 0.5296917028760604,
+      "max": 0.5327953651975998
+    },
+    "reviewed": {
+      "mean": 4880388.0,
+      "min": 4880388,
+      "max": 4880388
+    },
+    "frauds_found": {
+      "mean": 4833.0,
+      "min": 4833,
+      "max": 4833
+    },
+    "runs": [
+      {
+        "blocks": [
+          {
+            "start": "2017-01-01",
+            "frauds": 0,
+            "pr_auc": null,
+            "recall_at_max_fpr": null,
+            "reviewed": 394994,
+            "frauds_found": 0
+          },
+          {
+            "start": "2017-03-26",
+            "frauds": 0,
+            "pr_auc": null,
+            "recall_at_max_fpr": null,
+            "reviewed": 397456,
+            "frauds_found": 0
+          },
+          {
+            "start": "2017-06-18",
+            "frauds": 0,
+            "pr_auc": null,
+            "recall_at_max_fpr": null,
+            "reviewed": 398137,
+            "frauds_found": 0
+          },
+          {
+            "start": "2017-09-10",
+            "frauds": 58,
+            "pr_auc": 0.0031207215575394433,
+            "recall_at_max_fpr": 0.22413793103448276,
+            "reviewed": 396165,
+            "frauds_found": 58
+          },
+          {
+            "start": "2017-12-03",
+            "frauds": 495,
+            "pr_auc": 0.02320837126530538,
+            "recall_at_max_fpr": 0.26262626262626265,
+            "reviewed": 395671,
+            "frauds_found": 495
+          },
+          {
+            "start": "2018-02-25",
+            "frauds": 636,
+            "pr_auc": 0.06443076125398181,
+            "recall_at_max_fpr": 0.4088050314465409,
+            "reviewed": 395781,
+            "frauds_found": 636
+          },
+          {
+            "start": "2018-05-20",
+            "frauds": 453,
+            "pr_auc": 0.11501237105689097,
+            "recall_at_max_fpr": 0.5518763796909493,
+            "reviewed": 396797,
+            "frauds_found": 453
+          },
+          {
+            "start": "2018-08-12",
+            "frauds": 609,
+            "pr_auc": 0.1970463310698338,
+            "recall_at_max_fpr": 0.6174055829228243,
+            "reviewed": 396526,
+            "frauds_found": 609
+          },
+          {
+            "start": "2018-11-04",
+            "frauds": 665,
+            "pr_auc": 0.31345513795667856,
+            "recall_at_max_fpr": 0.6180451127819548,
+            "reviewed": 396347,
+            "frauds_found": 665
+          },
+          {
+            "start": "2019-01-27",
+            "frauds": 552,
+            "pr_auc": 0.15001504845109404,
+            "recall_at_max_fpr": 0.5471014492753623,
+            "reviewed": 396820,
+            "frauds_found": 552
+          },
+          {
+            "start": "2019-04-21",
+            "frauds": 599,
+            "pr_auc": 0.22318361114656302,
+            "recall_at_max_fpr": 0.5826377295492488,
+            "reviewed": 396635,
+            "frauds_found": 599
+          },
+          {
+            "start": "2019-07-14",
+            "frauds": 552,
+            "pr_auc": 0.1990394137719001,
+            "recall_at_max_fpr": 0.6068840579710145,
+            "reviewed": 397180,
+            "frauds_found": 552
+          },
+          {
+            "start": "2019-10-06",
+            "frauds": 214,
+            "pr_auc": 0.24190003750369807,
+            "recall_at_max_fpr": 0.6261682242990654,
+            "reviewed": 121879,
+            "frauds_found": 214
+          }
+        ]
+      },
+      {
+        "blocks": [
+          {
+            "start": "2017-01-01",
+            "frauds": 0,
+            "pr_auc": null,
+            "recall_at_max_fpr": null,
+            "reviewed": 394994,
+            "frauds_found": 0
+          },
+          {
+            "start": "2017-03-26",
+            "frauds": 0,
+            "pr_auc": null,
+            "recall_at_max_fpr": null,
+            "reviewed": 397456,
+            "frauds_found": 0
+          },
+          {
+            "start": "2017-06-18",
+            "frauds": 0,
+            "pr_auc": null,
+            "recall_at_max_fpr": null,
+            "reviewed": 398137,
+            "frauds_found": 0
+          },
+          {
+            "start": "2017-09-10",
+            "frauds": 58,
+            "pr_auc": 0.0024828777834269514,
+            "recall_at_max_fpr": 0.20689655172413793,
+            "reviewed": 396165,
+            "frauds_found": 58
+          },
+          {
+            "start": "2017-12-03",
+            "frauds": 495,
+            "pr_auc": 0.023193193308158354,
+            "recall_at_max_fpr": 0.27474747474747474,
+            "reviewed": 395671,
+            "frauds_found": 495
+          },
+          {
+            "start": "2018-02-25",
+            "frauds": 636,
+            "pr_auc": 0.07540075892103144,
+            "recall_at_max_fpr": 0.40723270440251574,
+            "reviewed": 395781,
+            "frauds_found": 636
+          },
+          {
+            "start": "2018-05-20",
+            "frauds": 453,
+            "pr_auc": 0.11131862318654728,
+            "recall_at_max_fpr": 0.5629139072847682,
+            "reviewed": 396797,
+            "frauds_found": 453
+          },
+          {
+            "start": "2018-08-12",
+            "frauds": 609,
+            "pr_auc": 0.19900099005744695,
+            "recall_at_max_fpr": 0.6141215106732348,
+            "reviewed": 396526,
+            "frauds_found": 609
+          },
+          {
+            "start": "2018-11-04",
+            "frauds": 665,
+            "pr_auc": 0.3097412619710908,
+            "recall_at_max_fpr": 0.6180451127819548,
+            "reviewed": 396347,
+            "frauds_found": 665
+          },
+          {
+            "start": "2019-01-27",
+            "frauds": 552,
+            "pr_auc": 0.14319919428154285,
+            "recall_at_max_fpr": 0.5416666666666666,
+            "reviewed": 396820,
+            "frauds_found": 552
+          },
+          {
+            "start": "2019-04-21",
+            "frauds": 599,
+            "pr_auc": 0.22076696925383685,
+            "recall_at_max_fpr": 0.5809682804674458,
+            "reviewed": 396635,
+            "frauds_found": 599
+          },
+          {
+            "start": "2019-07-14",
+            "frauds": 552,
+            "pr_auc": 0.19750425684051862,
+            "recall_at_max_fpr": 0.6177536231884058,
+            "reviewed": 397180,
+            "frauds_found": 552
+          },
+          {
+            "start": "2019-10-06",
+            "frauds": 214,
+            "pr_auc": 0.2269022413266368,
+            "recall_at_max_fpr": 0.616822429906542,
+            "reviewed": 121879,
+            "frauds_found": 214
+          }
+        ]
+      },
+      {
+        "blocks": [
+          {
+            "start": "2017-01-01",
+            "frauds": 0,
+            "pr_auc": null,
+            "recall_at_max_fpr": null,
+            "reviewed": 394994,
+            "frauds_found": 0
+          },
+          {
+            "start": "2017-03-26",
+            "frauds": 0,
+            "pr_auc": null,
+            "recall_at_max_fpr": null,
+            "reviewed": 397456,
+            "frauds_found": 0
+          },
+          {
+            "start": "2017-06-18",
+            "frauds": 0,
+            "pr_auc": null,
+            "recall_at_max_fpr": null,
+            "reviewed": 398137,
+            "frauds_found": 0
+          },
+          {
+            "start": "2017-09-10",
+            "frauds": 58,
+            "pr_auc": 0.0026938351481488373,
+            "recall_at_max_fpr": 0.2413793103448276,
+            "reviewed": 396165,
+            "frauds_found": 58
+          },
+          {
+            "start": "2017-12-03",
+            "frauds": 495,
+            "pr_auc": 0.024107301501147513,
+            "recall_at_max_fpr": 0.2727272727272727,
+            "reviewed": 395671,
+            "frauds_found": 495
+          },
+          {
+            "start": "2018-02-25",
+            "frauds": 636,
+            "pr_auc": 0.06906328655197821,
+            "recall_at_max_fpr": 0.42452830188679247,
+            "reviewed": 395781,
+            "frauds_found": 636
+          },
+          {
+            "start": "2018-05-20",
+            "frauds": 453,
+            "pr_auc": 0.11371648883161502,
+            "recall_at_max_fpr": 0.5673289183222958,
+            "reviewed": 396797,
+            "frauds_found": 453
+          },
+          {
+            "start": "2018-08-12",
+            "frauds": 609,
+            "pr_auc": 0.19897654132698195,
+            "recall_at_max_fpr": 0.6157635467980296,
+            "reviewed": 396526,
+            "frauds_found": 609
+          },
+          {
+            "start": "2018-11-04",
+            "frauds": 665,
+            "pr_auc": 0.30016870391881467,
+            "recall_at_max_fpr": 0.6135338345864662,
+            "reviewed": 396347,
+            "frauds_found": 665
+          },
+          {
+            "start": "2019-01-27",
+            "frauds": 552,
+            "pr_auc": 0.13757588892779715,
+            "recall_at_max_fpr": 0.5253623188405797,
+            "reviewed": 396820,
+            "frauds_found": 552
+          },
+          {
+            "start": "2019-04-21",
+            "frauds": 599,
+            "pr_auc": 0.2263257323633824,
+            "recall_at_max_fpr": 0.5909849749582637,
+            "reviewed": 396635,
+            "frauds_found": 599
+          },
+          {
+            "start": "2019-07-14",
+            "frauds": 552,
+            "pr_auc": 0.19627485575059972,
+            "recall_at_max_fpr": 0.6141304347826086,
+            "reviewed": 397180,
+            "frauds_found": 552
+          },
+          {
+            "start": "2019-10-06",
+            "frauds": 214,
+            "pr_auc": 0.23830217759342284,
+            "recall_at_max_fpr": 0.6214953271028038,
+            "reviewed": 121879,
+            "frauds_found": 214
+          }
+        ]
+      },
+      {
+        "blocks": [
+          {
+            "start": "2017-01-01",
+            "frauds": 0,
+            "pr_auc": null,
+            "recall_at_max_fpr": null,
+            "reviewed": 394994,
+            "frauds_found": 0
+          },
+          {
+            "start": "2017-03-26",
+            "frauds": 0,
+            "pr_auc": null,
+            "recall_at_max_fpr": null,
+            "reviewed": 397456,
+            "frauds_found": 0
+          },
+          {
+            "start": "2017-06-18",
+            "frauds": 0,
+            "pr_auc": null,
+            "recall_at_max_fpr": null,
+            "reviewed": 398137,
+            "frauds_found": 0
+          },
+          {
+            "start": "2017-09-10",
+            "frauds": 58,
+            "pr_auc": 0.002778331005025731,
+            "recall_at_max_fpr": 0.22413793103448276,
+            "reviewed": 396165,
+            "frauds_found": 58
+          },
+          {
+            "start": "2017-12-03",
+            "frauds": 495,
+            "pr_auc": 0.02359230006222526,
+            "recall_at_max_fpr": 0.2727272727272727,
+            "reviewed": 395671,
+            "frauds_found": 495
+          },
+          {
+            "start": "2018-02-25",
+            "frauds": 636,
+            "pr_auc": 0.0714986891797423,
+            "recall_at_max_fpr": 0.4166666666666667,
+            "reviewed": 395781,
+            "frauds_found": 636
+          },
+          {
+            "start": "2018-05-20",
+            "frauds": 453,
+            "pr_auc": 0.10933493077105315,
+            "recall_at_max_fpr": 0.565121412803532,
+            "reviewed": 396797,
+            "frauds_found": 453
+          },
+          {
+            "start": "2018-08-12",
+            "frauds": 609,
+            "pr_auc": 0.20129155244435112,
+            "recall_at_max_fpr": 0.6124794745484401,
+            "reviewed": 396526,
+            "frauds_found": 609
+          },
+          {
+            "start": "2018-11-04",
+            "frauds": 665,
+            "pr_auc": 0.30775739545129654,
+            "recall_at_max_fpr": 0.6150375939849624,
+            "reviewed": 396347,
+            "frauds_found": 665
+          },
+          {
+            "start": "2019-01-27",
+            "frauds": 552,
+            "pr_auc": 0.14353593889180852,
+            "recall_at_max_fpr": 0.532608695652174,
+            "reviewed": 396820,
+            "frauds_found": 552
+          },
+          {
+            "start": "2019-04-21",
+            "frauds": 599,
+            "pr_auc": 0.21907554736589024,
+            "recall_at_max_fpr": 0.5859766277128547,
+            "reviewed": 396635,
+            "frauds_found": 599
+          },
+          {
+            "start": "2019-07-14",
+            "frauds": 552,
+            "pr_auc": 0.19980291605468814,
+            "recall_at_max_fpr": 0.6177536231884058,
+            "reviewed": 397180,
+            "frauds_found": 552
+          },
+          {
+            "start": "2019-10-06",
+            "frauds": 214,
+            "pr_auc": 0.2411860933347335,
+            "recall_at_max_fpr": 0.6121495327102804,
+            "reviewed": 121879,
+            "frauds_found": 214
+          }
+        ]
+      },
+      {
+        "blocks": [
+          {
+            "start": "2017-01-01",
+            "frauds": 0,
+            "pr_auc": null,
+            "recall_at_max_fpr": null,
+            "reviewed": 394994,
+            "frauds_found": 0
+          },
+          {
+            "start": "2017-03-26",
+            "frauds": 0,
+            "pr_auc": null,
+            "recall_at_max_fpr": null,
+            "reviewed": 397456,
+            "frauds_found": 0
+          },
+          {
+            "start": "2017-06-18",
+            "frauds": 0,
+            "pr_auc": null,
+            "recall_at_max_fpr": null,
+            "reviewed": 398137,
+            "frauds_found": 0
+          },
+          {
+            "start": "2017-09-10",
+            "frauds": 58,
+            "pr_auc": 0.002920164832295761,
+            "recall_at_max_fpr": 0.20689655172413793,
+            "reviewed": 396165,
+            "frauds_found": 58
+          },
+          {
+            "start": "2017-12-03",
+            "frauds": 495,
+            "pr_auc": 0.024012406501633922,
+            "recall_at_max_fpr": 0.27070707070707073,
+            "reviewed": 395671,
+            "frauds_found": 495
+          },
+          {
+            "start": "2018-02-25",
+            "frauds": 636,
+            "pr_auc": 0.06821716217936394,
+            "recall_at_max_fpr": 0.4261006289308176,
+            "reviewed": 395781,
+            "frauds_found": 636
+          },
+          {
+            "start": "2018-05-20",
+            "frauds": 453,
+            "pr_auc": 0.11545804939260086,
+            "recall_at_max_fpr": 0.5673289183222958,
+            "reviewed": 396797,
+            "frauds_found": 453
+          },
+          {
+            "start": "2018-08-12",
+            "frauds": 609,
+            "pr_auc": 0.20465583025321873,
+            "recall_at_max_fpr": 0.6042692939244664,
+            "reviewed": 396526,
+            "frauds_found": 609
+          },
+          {
+            "start": "2018-11-04",
+            "frauds": 665,
+            "pr_auc": 0.30894953330480646,
+            "recall_at_max_fpr": 0.6210526315789474,
+            "reviewed": 396347,
+            "frauds_found": 665
+          },
+          {
+            "start": "2019-01-27",
+            "frauds": 552,
+            "pr_auc": 0.14437880034853948,
+            "recall_at_max_fpr": 0.5416666666666666,
+            "reviewed": 396820,
+            "frauds_found": 552
+          },
+          {
+            "start": "2019-04-21",
+            "frauds": 599,
+            "pr_auc": 0.22880570216332444,
+            "recall_at_max_fpr": 0.5726210350584308,
+            "reviewed": 396635,
+            "frauds_found": 599
+          },
+          {
+            "start": "2019-07-14",
+            "frauds": 552,
+            "pr_auc": 0.19617084949915187,
+            "recall_at_max_fpr": 0.6086956521739131,
+            "reviewed": 397180,
+            "frauds_found": 552
+          },
+          {
+            "start": "2019-10-06",
+            "frauds": 214,
+            "pr_auc": 0.24479156953600412,
+            "recall_at_max_fpr": 0.6214953271028038,
+            "reviewed": 121879,
+            "frauds_found": 214
+          }
+        ]
+      }
+    ]
+  }
+}

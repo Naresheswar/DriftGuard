@@ -1,0 +1,41 @@
+# The whole system on GENERATED data, with nothing to download:
+#   docker compose -f compose.demo.yaml up --build
+# It has its own containers and its own data. Stop `compose.yaml` first: the ports are the same.
+name: driftguard-demo
+
+include:
+  - path: compose.yaml
+    env_file: infra/demo.env
+
+services:
+  api:
+    build: .
+    image: driftguard-demo-app
+    command: ["--config", "configs/demo.yaml", "up"]
+    depends_on: &stores
+      postgres: { condition: service_healthy }
+      redis: { condition: service_healthy }
+    environment: &places
+      DRIFTGUARD_POSTGRES_URL: postgresql://driftguard:driftguard@postgres:5432/driftguard_demo
+      DRIFTGUARD_REDIS_URL: redis://redis:6379/3
+      DRIFTGUARD_PUSHGATEWAY: pushgateway:9091
+      DRIFTGUARD_API_URL: http://api:8000
+      DRIFTGUARD_HOST: 0.0.0.0 # inside the container only; the port below stays local
+    ports: ["127.0.0.1:8000:8000"]
+    volumes: ["demo-state:/app/demo-state"]
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request as u; u.urlopen('http://127.0.0.1:8000/health')"]
+      interval: 5s
+      start_period: 300s # the first start generates data and trains the models
+      retries: 5
+
+  demo:
+    image: driftguard-demo-app
+    command: ["--config", "configs/demo.yaml", "demo"]
+    depends_on:
+      api: { condition: service_healthy }
+    environment: *places
+    volumes: ["demo-state:/app/demo-state"]
+
+volumes:
+  demo-state:

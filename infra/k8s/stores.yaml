@@ -1,0 +1,75 @@
+# PostgreSQL and Redis. One copy each: enough to show scaling of the service, not for real use.
+apiVersion: v1
+kind: Secret
+metadata: { name: postgres }
+stringData:
+  password: driftguard # local default, not a secret
+---
+apiVersion: v1
+kind: Service
+metadata: { name: postgres }
+spec:
+  clusterIP: None
+  selector: { app: postgres }
+  ports: [{ port: 5432 }]
+---
+apiVersion: apps/v1
+kind: StatefulSet
+metadata: { name: postgres }
+spec:
+  serviceName: postgres
+  selector: { matchLabels: { app: postgres } }
+  template:
+    metadata: { labels: { app: postgres } }
+    spec:
+      containers:
+        - name: postgres
+          image: postgres:17-alpine
+          imagePullPolicy: IfNotPresent
+          env:
+            - { name: POSTGRES_USER, value: driftguard }
+            - { name: POSTGRES_DB, value: driftguard_demo }
+            - { name: PGDATA, value: /var/lib/postgresql/data/db }
+            - name: POSTGRES_PASSWORD
+              valueFrom: { secretKeyRef: { name: postgres, key: password } }
+          readinessProbe:
+            exec: { command: [pg_isready, -U, driftguard, -h, 127.0.0.1] }
+            periodSeconds: 3
+          resources:
+            requests: { cpu: 500m, memory: 256Mi }
+            limits: { memory: 1Gi }
+          volumeMounts: [{ name: data, mountPath: /var/lib/postgresql/data }]
+  volumeClaimTemplates:
+    - metadata: { name: data }
+      spec:
+        accessModes: [ReadWriteOnce]
+        resources: { requests: { storage: 2Gi } }
+---
+apiVersion: v1
+kind: Service
+metadata: { name: redis }
+spec:
+  clusterIP: None
+  selector: { app: redis }
+  ports: [{ port: 6379 }]
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata: { name: redis }
+spec:
+  selector: { matchLabels: { app: redis } }
+  template:
+    metadata: { labels: { app: redis } }
+    spec:
+      containers:
+        - name: redis
+          image: redis:8-alpine
+          imagePullPolicy: IfNotPresent
+          # No saving to disk: missing customers are rebuilt from PostgreSQL.
+          args: [redis-server, --save, "", --appendonly, "no"]
+          readinessProbe:
+            exec: { command: [redis-cli, ping] }
+            periodSeconds: 3
+          resources:
+            requests: { cpu: 100m, memory: 64Mi }
+            limits: { memory: 256Mi }

@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Payment review - DriftGuard</title>
+<style>
+:root {
+  --page: #f4f6f5; --card: #ffffff; --ink: #17211d; --soft: #5a6963; --line: #d9e0dc;
+  --up: #a63a1e; --down: #1f6f55; --focus: #1c5fbf; --bar: #d3dbd7; --mark: #17211d;
+  color-scheme: light dark;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --page: #121715; --card: #1b2220; --ink: #e8eeeb; --soft: #9dada6; --line: #313b37;
+    --up: #ef8a6c; --down: #6cc7a4; --focus: #7fb2ff; --bar: #37433e; --mark: #e8eeeb; }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--page); color: var(--ink);
+  font: 16px/1.5 system-ui, "Segoe UI", sans-serif; }
+main { max-width: 46rem; margin: 0 auto; padding: 1.5rem 1rem 4rem; }
+header { display: flex; flex-wrap: wrap; gap: .5rem 1.5rem; align-items: baseline;
+  justify-content: space-between; }
+h1 { font-size: 1.35rem; margin: 0; }
+p { margin: 0; }
+.soft { color: var(--soft); font-size: .9rem; }
+label { font-size: .9rem; }
+select, button { font: inherit; color: inherit; background: var(--card);
+  border: 1px solid var(--line); border-radius: 6px; padding: .5rem .9rem; min-height: 44px; }
+button { cursor: pointer; font-weight: 600; }
+button:hover:not(:disabled) { border-color: var(--ink); }
+button:disabled { opacity: .5; cursor: default; }
+:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
+article { background: var(--card); border: 1px solid var(--line); border-radius: 10px;
+  padding: 1.5rem; margin: 1.25rem 0; }
+.amount { font-size: 2.2rem; font-weight: 650; line-height: 1.15; font-variant-numeric: tabular-nums; }
+.where { margin-top: .25rem; }
+.risk { margin: 1.5rem 0; }
+.track { position: relative; height: 10px; border-radius: 5px; background: var(--bar);
+  margin: .5rem 0 .35rem; }
+.fill { position: absolute; inset: 0 auto 0 0; border-radius: 5px; background: var(--soft); }
+.line { position: absolute; top: -5px; bottom: -5px; width: 3px; background: var(--mark); }
+h2 { font-size: 1rem; margin: 0 0 .5rem; }
+ul { list-style: none; margin: 0; padding: 0; }
+li { display: flex; justify-content: space-between; gap: 1rem; padding: .55rem 0;
+  border-top: 1px solid var(--line); }
+li span:last-child { white-space: nowrap; font-size: .9rem; }
+.up { color: var(--up); } .down { color: var(--down); }
+.answers { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 1.5rem; }
+.answers button { flex: 1 1 10rem; }
+kbd { font: inherit; font-weight: 400; color: var(--soft); }
+#message { min-height: 1.5rem; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Payment review</h1>
+    <label>Show first
+      <select id="order">
+        <option value="uncertain">Most uncertain</option>
+        <option value="riskiest">Riskiest</option>
+        <option value="random">Random</option>
+      </select>
+    </label>
+  </header>
+  <p class="soft" id="done"></p>
+  <article id="card" hidden>
+    <p class="amount" id="amount"></p>
+    <p class="where" id="where"></p>
+    <p class="soft" id="when"></p>
+    <div class="risk">
+      <p id="risk"></p>
+      <div class="track" aria-hidden="true">
+        <div class="fill" id="fill"></div><div class="line" id="line"></div>
+      </div>
+      <p class="soft" id="limit"></p>
+    </div>
+    <h2>Main reasons</h2>
+    <ul id="reasons"></ul>
+    <div class="answers">
+      <button id="fraud">Fraud <kbd>F</kbd></button>
+      <button id="honest">Honest <kbd>H</kbd></button>
+    </div>
+  </article>
+  <p id="message" role="status"></p>
+  <button id="undo" hidden>Undo last answer <kbd>U</kbd></button>
+</main>
+<script>
+const $ = id => document.getElementById(id);
+let payments = [], last = null, busy = false;
+
+async function ask(path, options) {
+  const answer = await fetch("/review" + path, options);
+  const body = await answer.json();
+  if (!answer.ok) throw Object.assign(new Error(body.detail || "Something went wrong"),
+                                      { status: answer.status });
+  return body;
+}
+const percent = p => p < 0.001 ? "under 0.1%" : (p * 100).toFixed(1) + "%";
+// Risks run from 0.01% to 100%, so equal steps on the bar mean ten times the risk.
+const place = p => Math.min(100, Math.max(0, (Math.log10(Math.max(p, 1e-4)) + 4) * 25)) + "%";
+
+function count(reviewed) {
+  $("done").textContent = `Reviewed so far: ${reviewed.fraud + reviewed.honest} ` +
+    `(${reviewed.fraud} fraud, ${reviewed.honest} honest)`;
+}
+function show() {
+  const p = payments[0];
+  $("card").hidden = !p;
+  $("undo").hidden = !last;
+  if (!p) { $("message").textContent = "Nothing is waiting for review."; return; }
+  $("amount").textContent = p.amount.toLocaleString("en-US", { style: "currency", currency: "USD" });
+  const online = p.channel === "Online Transaction";
+  $("where").textContent = online ? "Online payment"
+    : `${p.channel.replace(" Transaction", "")} payment in ${[p.city, p.state].filter(Boolean).join(", ")}`;
+  $("when").textContent = new Date(p.event_time).toLocaleString("en-GB",
+    { dateStyle: "medium", timeStyle: "short" }) +
+    ` · customer ${p.customer_id} · merchant category ${p.mcc}`;
+  $("risk").textContent = `Fraud risk ${percent(p.score)}. The model ` +
+    (p.decision === "flag" ? "flagged this payment." : "allowed this payment.");
+  $("limit").textContent = `The line marks ${percent(p.threshold)}, where the model starts to flag.`;
+  $("fill").style.width = place(p.score);
+  $("line").style.left = place(p.threshold);
+  $("reasons").replaceChildren(...p.reasons.map(r => {
+    const row = document.createElement("li"), text = document.createElement("span"),
+          effect = document.createElement("span"), up = r.effect === "raises risk";
+    text.textContent = r.text;
+    effect.textContent = (up ? "▲ " : "▼ ") + r.effect;
+    effect.className = up ? "up" : "down";
+    row.append(text, effect);
+    return row;
+  }));
+}
+async function load() {
+  const found = await ask("/queue?limit=20&order=" + $("order").value);
+  payments = found.payments;
+  count(found.reviewed);
+  show();
+}
+async function run(work) {
+  if (busy) return;
+  busy = true;
+  document.querySelectorAll("button").forEach(b => b.disabled = true);
+  $("message").textContent = "";
+  try { await work(); }
+  catch (error) {
+    // Someone else, or the bank, was first: get a fresh list.
+    if (error.status === 409) await load().catch(() => {});
+    $("message").textContent = error.status ? error.message : "Cannot reach the service. Try again.";
+  }
+  document.querySelectorAll("button").forEach(b => b.disabled = false);
+  busy = false;
+}
+const answer = is_fraud => run(async () => {
+  const p = payments[0];
+  if (!p) return;
+  const found = await ask("/" + p.transaction_id, { method: "PUT",
+    headers: { "Content-Type": "application/json" }, body: JSON.stringify({ is_fraud }) });
+  last = p;
+  payments.shift();
+  if (payments.length) { count(found.reviewed); show(); } else await load();
+});
+const undo = () => run(async () => {
+  if (!last) return;
+  const found = await ask("/" + last.transaction_id, { method: "DELETE" });
+  payments.unshift(last);
+  last = null;
+  count(found.reviewed);
+  show();
+});
+$("fraud").onclick = () => answer(true);
+$("honest").onclick = () => answer(false);
+$("undo").onclick = undo;
+$("order").onchange = () => run(load);
+document.addEventListener("keydown", event => {
+  if (event.repeat || event.ctrlKey || event.altKey || event.metaKey) return;
+  if (event.target.tagName === "SELECT") return;
+  const action = { f: () => answer(true), h: () => answer(false), u: undo }[event.key.toLowerCase()];
+  if (action) action();
+});
+run(load);
+</script>
+</body>
+</html>

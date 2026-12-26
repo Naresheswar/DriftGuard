@@ -1,0 +1,133 @@
+# Kafka, Flink and Feast. Start compose.yaml first: this uses its PostgreSQL and Redis.
+# Run `driftguard feast-export` once before the first start.
+# It is a separate project, so `down -v` here never touches the main database.
+name: driftguard-streaming
+
+services:
+  kafka:
+    image: apache/kafka:4.3.2
+    environment:
+      KAFKA_NODE_ID: 1
+      KAFKA_PROCESS_ROLES: broker,controller
+      KAFKA_CONTROLLER_QUORUM_VOTERS: 1@localhost:9093
+      KAFKA_CONTROLLER_LISTENER_NAMES: CONTROLLER
+      KAFKA_LISTENERS: INSIDE://:19092,OUTSIDE://:9092,CONTROLLER://:9093
+      KAFKA_ADVERTISED_LISTENERS: INSIDE://kafka:19092,OUTSIDE://127.0.0.1:9092
+      KAFKA_LISTENER_SECURITY_PROTOCOL_MAP: INSIDE:PLAINTEXT,OUTSIDE:PLAINTEXT,CONTROLLER:PLAINTEXT
+      KAFKA_INTER_BROKER_LISTENER_NAME: INSIDE
+      KAFKA_OFFSETS_TOPIC_REPLICATION_FACTOR: 1 # one broker, so no copies
+      KAFKA_TRANSACTION_STATE_LOG_REPLICATION_FACTOR: 1
+      KAFKA_TRANSACTION_STATE_LOG_MIN_ISR: 1
+      KAFKA_GROUP_INITIAL_REBALANCE_DELAY_MS: 0
+      KAFKA_AUTO_CREATE_TOPICS_ENABLE: "false" # a misspelt topic must be an error
+      KAFKA_LOG_DIRS: /var/lib/kafka/data
+      KAFKA_HEAP_OPTS: -Xms512m -Xmx512m
+    ports: ["127.0.0.1:9092:9092"]
+    volumes: ["kafka-data:/var/lib/kafka/data"]
+    healthcheck:
+      test: ["CMD-SHELL", "/opt/kafka/bin/kafka-topics.sh --bootstrap-server 127.0.0.1:9092 --list"]
+      interval: 5s
+      timeout: 10s
+      retries: 20
+
+  topics:
+    image: apache/kafka:4.3.2
+    command: ["bash", "/topics.sh"]
+    depends_on: { kafka: { condition: service_healthy } }
+    environment: { KAFKA: "kafka:19092" }
+    volumes: ["./infra/kafka/topics.sh:/topics.sh:ro"]
+
+  jobmanager:
+    build: infra/flink
+    image: driftguard-flink
+    command:
+      - jobmanager.sh
+      - start-foreground
+      - jobmanager # its address, then the web port
+      - "8081"
+      - -Djobmanager.rpc.address=jobmanager
+      - -Djobmanager.bind-host=0.0.0.0
+      - -Drest.address=jobmanager
+      - -Drest.bind-address=0.0.0.0
+      - -Djobmanager.memory.process.size=1024m
+    environment: &flink
+      KAFKA: kafka:19092
+      PYTHONPATH: /app/src
+    ports: ["127.0.0.1:8081:8081"]
+    volumes: &flink-files
+      - ./src:/app/src:ro
+      - checkpoints:/checkpoints
+    healthcheck:
+      test: ["CMD", "curl", "--fail", "--silent", "http://127.0.0.1:8081/overview"]
+      interval: 3s
+      retries: 30
+
+  taskmanager:
+    image: driftguard-flink
+    command:
+      - taskmanager.sh
+      - start-foreground
+      - -Djobmanager.rpc.address=jobmanager
+      - -Dtaskmanager.bind-host=0.0.0.0
+      - -Dtaskmanager.numberOfTaskSlots=4
+      - -Dtaskmanager.memory.process.size=2560m
+    depends_on: { jobmanager: { condition: service_healthy } }
+    environment: *flink
+    volumes: *flink-files
+    restart: always # Flink then continues from the last checkpoint
+
+  # Sends the job to Flink once, unless it is already running.
+  flink-job:
+    image: driftguard-flink
+    command: ["bash", "/submit.sh"]
+    depends_on:
+      jobmanager: { condition: service_healthy }
+      topics: { condition: service_completed_successfully }
+    environment:
+      <<: *flink
+      JOBMANAGER: jobmanager:8081
+    volumes:
+      - ./src:/app/src:ro
+      - ./infra/flink/submit.sh:/submit.sh:ro
+
+  feast:
+    build: infra/feast
+    image: driftguard-feast
+    command: ["bash", "/start.sh"]
+    environment: &feast
+      KAFKA: kafka:19092
+      FEAST_REDIS: redis:6379,db=5
+      FEAST_HOST: 0.0.0.0
+      PYTHONPATH: /app/src
+    ports: ["127.0.0.1:6566:6566"]
+    volumes: &feast-files
+      - ./src:/app/src:ro
+      - ./infra/feast/repo:/repo:ro
+      - ./infra/feast/start.sh:/start.sh:ro
+      - ./data/processed/feast:/history
+      - feast-state:/state
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request as u; u.urlopen('http://127.0.0.1:6566/health')"]
+      interval: 5s
+      start_period: 600s # the first start copies every customer's history into Redis
+      retries: 5
+
+  # Copies each new history from Kafka into Feast's online store.
+  feast-writer:
+    image: driftguard-feast
+    command: ["python", "-m", "driftguard.feature_store.writer"]
+    depends_on:
+      feast: { condition: service_healthy }
+      topics: { condition: service_completed_successfully }
+    environment: *feast
+    volumes: *feast-files
+
+networks:
+  default:
+    name: driftguard_default # made by compose.yaml
+    external: true
+
+volumes:
+  kafka-data:
+  checkpoints:
+  feast-state:

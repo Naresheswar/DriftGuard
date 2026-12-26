@@ -1,0 +1,109 @@
+{
+  "dataset": "IBM TabFormer (synthetic)",
+  "current": {
+    "frauds": 1613,
+    "caught_unchanged": 1470,
+    "changes": {
+      "amount -10%": {
+        "got_through": 0.006802721088435374,
+        "money_taken": 0.004446992378527958
+      },
+      "amount -25%": {
+        "got_through": 0.02108843537414966,
+        "money_taken": 0.021090710461359293
+      },
+      "amount -50%": {
+        "got_through": 0.04965986394557823,
+        "money_taken": 0.023477534951071074
+      },
+      "1 h later": {
+        "got_through": 0.044897959183673466,
+        "money_taken": 0.0453948066805114
+      },
+      "2 h later": {
+        "got_through": 0.07210884353741497,
+        "money_taken": 0.06724905568982309
+      },
+      "3 h later": {
+        "got_through": 0.11360544217687076,
+        "money_taken": 0.10957868049078365
+      },
+      "a merchant the customer knows": {
+        "got_through": 0.5918367346938775,
+        "money_taken": 0.49118140546334327
+      },
+      "up to 1 random mixtures": {
+        "got_through": 0.3707482993197279,
+        "money_taken": 0.25572362759395434
+      },
+      "up to 3 random mixtures": {
+        "got_through": 0.6707482993197279,
+        "money_taken": 0.46071092514055145
+      },
+      "up to 10 random mixtures": {
+        "got_through": 0.8421768707482993,
+        "money_taken": 0.6057229576876897
+      }
+    },
+    "ordinary": {
+      "pr_auc": 0.8300445607347207,
+      "recall_at_max_fpr": 0.9448233106013639,
+      "alerts": 5161,
+      "frauds_caught": 1470,
+      "total_cost": 33546.25
+    }
+  },
+  "trained on evasions": {
+    "frauds": 1613,
+    "caught_unchanged": 1452,
+    "changes": {
+      "amount -10%": {
+        "got_through": 0.010330578512396695,
+        "money_taken": 0.008639029076824668
+      },
+      "amount -25%": {
+        "got_through": 0.02203856749311295,
+        "money_taken": 0.019210101841918372
+      },
+      "amount -50%": {
+        "got_through": 0.05165289256198347,
+        "money_taken": 0.022554465531396214
+      },
+      "1 h later": {
+        "got_through": 0.01928374655647383,
+        "money_taken": 0.0138192146453581
+      },
+      "2 h later": {
+        "got_through": 0.03305785123966942,
+        "money_taken": 0.02584054000057083
+      },
+      "3 h later": {
+        "got_through": 0.06060606060606061,
+        "money_taken": 0.05071324809571059
+      },
+      "a merchant the customer knows": {
+        "got_through": 0.4256198347107438,
+        "money_taken": 0.3576019006797856
+      },
+      "up to 1 random mixtures": {
+        "got_through": 0.2727272727272727,
+        "money_taken": 0.1892491487990007
+      },
+      "up to 3 random mixtures": {
+        "got_through": 0.5103305785123967,
+        "money_taken": 0.35900624591818064
+      },
+      "up to 10 random mixtures": {
+        "got_through": 0.6818181818181818,
+        "money_taken": 0.5126672811431275
+      }
+    },
+    "ordinary": {
+      "pr_auc": 0.8280984562296847,
+      "recall_at_max_fpr": 0.9404835709857409,
+      "alerts": 5095,
+      "frauds_caught": 1452,
+      "total_cost": 36761.97
+    }
+  }
+}

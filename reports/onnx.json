@@ -1,0 +1,56 @@
+{
+  "dataset": "IBM TabFormer (synthetic)",
+  "conversion_seconds": 0.3393957000080263,
+  "latest_history": {
+    "rows": 1000000,
+    "largest_difference": 1.556484876874542e-06,
+    "different_decisions": 0
+  },
+  "hard_rows": {
+    "rows": 50000,
+    "largest_difference": 2.168992303486217e-06,
+    "different_decisions": 0
+  },
+  "speed": {
+    "1": {
+      "xgboost": {
+        "median_ms": 0.2767999976640567,
+        "p95_ms": 0.3469099930953234
+      },
+      "onnx": {
+        "median_ms": 0.013700002455152571,
+        "p95_ms": 0.01479999627918005
+      }
+    },
+    "500": {
+      "xgboost": {
+        "median_ms": 2.178099995944649,
+        "p95_ms": 2.447459990798961
+      },
+      "onnx": {
+        "median_ms": 2.8172499951324426,
+        "p95_ms": 3.111379996698815
+      }
+    },
+    "100000": {
+      "xgboost": {
+        "median_ms": 331.04699999967124,
+        "p95_ms": 334.91194000525866
+      },
+      "onnx": {
+        "median_ms": 537.8155000071274,
+        "p95_ms": 554.2185400030576
+      }
+    }
+  },
+  "one_answer_with_reasons": {
+    "xgboost": {
+      "median_ms": 2.0303999990574084,
+      "p95_ms": 2.393369990750216
+    },
+    "onnx": {
+      "median_ms": 1.7883500040625222,
+      "p95_ms": 2.0748449947859626
+    }
+  }
+}

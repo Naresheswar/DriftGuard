@@ -1,0 +1,29 @@
+{
+  "dataset": "IBM TabFormer (synthetic)",
+  "errors": [],
+  "warnings": [
+    "1,264,896 amounts are zero or negative"
+  ],
+  "stats": {
+    "rows": 24386900,
+    "null_transaction_id": 0,
+    "null_customer_id": 0,
+    "null_card_id": 0,
+    "null_event_time": 0,
+    "null_amount": 0,
+    "null_merchant_id": 0,
+    "null_mcc": 0,
+    "null_channel": 0,
+    "null_is_fraud": 0,
+    "non_finite_amounts": 0,
+    "zero_or_negative_amounts": 1264896,
+    "frauds": 29757,
+    "first_event": "1991-01-02 07:10:00",
+    "last_event": "2020-02-28 23:58:00",
+    "customers": 2000,
+    "cards": 6139
+  },
+  "window_rows": 9963026,
+  "window_repeated_rows": 20,
+  "raw_sha256": "b01fa323c98522f8c710c7f7242581860c97c50183f1c5fa9e772e5c674a7f15"
+}

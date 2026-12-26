@@ -1,0 +1,2331 @@
+{
+  "dataset": "IBM TabFormer (synthetic)",
+  "splits": [
+    {
+      "period": "warmup",
+      "transactions": 1672343,
+      "frauds": 1052
+    },
+    {
+      "period": "train",
+      "transactions": 2548238,
+      "frauds": 5247
+    },
+    {
+      "period": "valid",
+      "transactions": 862057,
+      "frauds": 1613
+    },
+    {
+      "period": "stream",
+      "transactions": 4880388,
+      "frauds": 4833
+    }
+  ],
+  "months_without_fraud": [
+    "2014-05",
+    "2014-06",
+    "2014-07",
+    "2014-08",
+    "2014-09",
+    "2014-10",
+    "2014-11",
+    "2014-12",
+    "2015-01",
+    "2015-02",
+    "2017-01",
+    "2017-02",
+    "2017-03",
+    "2017-04",
+    "2017-05",
+    "2017-06",
+    "2017-07",
+    "2017-08",
+    "2017-09",
+    "2017-10"
+  ],
+  "yearly": [
+    {
+      "period": "1991-01-01 00:00:00",
+      "transactions": 1585,
+      "frauds": 0,
+      "fraud_pct": 0.0
+    },
+    {
+      "period": "1992-01-01 00:00:00",
+      "transactions": 5134,
+      "frauds": 0,
+      "fraud_pct": 0.0
+    },
+    {
+      "period": "1993-01-01 00:00:00",
+      "transactions": 8378,
+      "frauds": 0,
+      "fraud_pct": 0.0
+    },
+    {
+      "period": "1994-01-01 00:00:00",
+      "transactions": 14316,
+      "frauds": 0,
+      "fraud_pct": 0.0
+    },
+    {
+      "period": "1995-01-01 00:00:00",
+      "transactions": 20928,
+      "frauds": 0,
+      "fraud_pct": 0.0
+    },
+    {
+      "period": "1996-01-01 00:00:00",
+      "transactions": 29945,
+      "frauds": 10,
+      "fraud_pct": 0.03339455668725998
+    },
+    {
+      "period": "1997-01-01 00:00:00",
+      "transactions": 49753,
+      "frauds": 32,
+      "fraud_pct": 0.06431772958414568
+    },
+    {
+      "period": "1998-01-01 00:00:00",
+      "transactions": 78345,
+      "frauds": 32,
+      "fraud_pct": 0.04084498053481397
+    },
+    {
+      "period": "1999-01-01 00:00:00",
+      "transactions": 118250,
+      "frauds": 24,
+      "fraud_pct": 0.02029598308668076
+    },
+    {
+      "period": "2000-01-01 00:00:00",
+      "transactions": 177729,
+      "frauds": 171,
+      "fraud_pct": 0.09621389868845265
+    },
+    {
+      "period": "2001-01-01 00:00:00",
+      "transactions": 257998,
+      "frauds": 354,
+      "fraud_pct": 0.13721036597182923
+    },
+    {
+      "period": "2002-01-01 00:00:00",
+      "transactions": 350732,
+      "frauds": 139,
+      "fraud_pct": 0.03963139947310197
+    },
+    {
+      "period": "2003-01-01 00:00:00",
+      "transactions": 466408,
+      "frauds": 311,
+      "fraud_pct": 0.06667981681274764
+    },
+    {
+      "period": "2004-01-01 00:00:00",
+      "transactions": 597003,
+      "frauds": 620,
+      "fraud_pct": 0.10385207444518704
+    },
+    {
+      "period": "2005-01-01 00:00:00",
+      "transactions": 746653,
+      "frauds": 229,
+      "fraud_pct": 0.030670204231416736
+    },
+    {
+      "period": "2006-01-01 00:00:00",
+      "transactions": 908793,
+      "frauds": 1118,
+      "fraud_pct": 0.12302031375681811
+    },
+    {
+      "period": "2007-01-01 00:00:00",
+      "transactions": 1064483,
+      "frauds": 1881,
+      "fraud_pct": 0.17670549928932636
+    },
+    {
+      "period": "2008-01-01 00:00:00",
+      "transactions": 1223460,
+      "frauds": 3710,
+      "fraud_pct": 0.3032383567913949
+    },
+    {
+      "period": "2009-01-01 00:00:00",
+      "transactions": 1355434,
+      "frauds": 1140,
+      "fraud_pct": 0.08410590261126695
+    },
+    {
+      "period": "2010-01-01 00:00:00",
+      "transactions": 1491225,
+      "frauds": 3835,
+      "fraud_pct": 0.2571711177052423
+    },
+    {
+      "period": "2011-01-01 00:00:00",
+      "transactions": 1570551,
+      "frauds": 55,
+      "fraud_pct": 0.0035019556830691904
+    },
+    {
+      "period": "2012-01-01 00:00:00",
+      "transactions": 1610829,
+      "frauds": 1333,
+      "fraud_pct": 0.0827524212688001
+    },
+    {
+      "period": "2013-01-01 00:00:00",
+      "transactions": 1650917,
+      "frauds": 2018,
+      "fraud_pct": 0.12223509722172586
+    },
+    {
+      "period": "2014-01-01 00:00:00",
+      "transactions": 1672343,
+      "frauds": 1052,
+      "fraud_pct": 0.06290575557765363
+    },
+    {
+      "period": "2015-01-01 00:00:00",
+      "transactions": 1701371,
+      "frauds": 3281,
+      "fraud_pct": 0.19284447660151724
+    },
+    {
+      "period": "2016-01-01 00:00:00",
+      "transactions": 1708924,
+      "frauds": 3579,
+      "fraud_pct": 0.20943002731543356
+    },
+    {
+      "period": "2017-01-01 00:00:00",
+      "transactions": 1723360,
+      "frauds": 255,
+      "fraud_pct": 0.01479667626032866
+    },
+    {
+      "period": "2018-01-01 00:00:00",
+      "transactions": 1721615,
+      "frauds": 2491,
+      "fraud_pct": 0.14468972447382256
+    },
+    {
+      "period": "2019-01-01 00:00:00",
+      "transactions": 1723938,
+      "frauds": 2087,
+      "fraud_pct": 0.12106003812202062
+    },
+    {
+      "period": "2020-01-01 00:00:00",
+      "transactions": 336500,
+      "frauds": 0,
+      "fraud_pct": 0.0
+    }
+  ],
+  "monthly": [
+    {
+      "period": "1991-01-01 00:00:00",
+      "transactions": 55,
+      "frauds": 0,
+      "fraud_pct": 0.0
+    },
+    {
+      "period": "1991-02-01 00:00:00",
+      "transactions": 48,
+      "frauds": 0,
+      "fraud_pct": 0.0
+    },
+    {
+      "period": "1991-03-01 00:00:00",
+      "transactions": 45,
+      "frauds": 0,
+      "fraud_pct": 0.0
+    },
+    {
+      "period": "1991-04-01 00:00:00",
+      "transactions": 48,
+      "frauds": 0,
+      "fraud_pct": 0.0
+    },
+    {
+      "period": "1991-05-01 00:00:00",
+      "transactions": 45,
+      "frauds": 0,
+      "fraud_pct": 0.0
+    },
+    {
+      "period": "1991-06-01 00:00:00",
+      "transactions": 52,
+      "frauds": 0,
+      "fraud_pct": 0.0
+    },
+    {
+      "period": "1991-07-01 00:00:00",
+      "transactions": 178,
+      "frauds": 0,
+      "fraud_pct": 0.0
+    },
+    {
+      "period": "1991-08-01 00:00:00",
+      "transactions": 164,
+      "frauds": 0,
+      "fraud_pct": 0.0
+    },
+    {
+      "period": "1991-09-01 00:00:00",
+      "transactions": 190,
+      "frauds": 0,
+      "fraud_pct": 0.0
+    },
+    {
+      "period": "1991-10-01 00:00:00",
+      "transactions": 155,
+      "frauds": 0,
+      "fraud_pct": 0.0
+    },
+    {
+      "period": "1991-11-01 00:00:00",
+      "transactions": 179,
+      "frauds": 0,
+      "fraud_pct": 0.0
+    },
+    {
+      "period": "1991-12-01 00:00:00",
+      "transactions": 426,
+      "frauds": 0,
+      "fraud_pct": 0.0
+    },
+    {
+      "period": "1992-01-01 00:00:00",
+      "transactions": 418,
+      "frauds": 0,
+      "fraud_pct": 0.0
+    },
+    {
+      "period": "1992-02-01 00:00:00",
+      "transactions": 367,
+      "frauds": 0,
+      "fraud_pct": 0.0
+    },
+    {
+      "period": "1992-03-01 00:00:00",
+      "transactions": 426,
+      "frauds": 0,
+      "fraud_pct": 0.0
+    },
+    {
+      "period": "1992-04-01 00:00:00",
+      "transactions": 427,
+      "frauds": 0,
+      "fraud_pct": 0.0
+    },
+    {
+      "period": "1992-05-01 00:00:00",
+      "transactions": 441,
+      "frauds": 0,
+      "fraud_pct": 0.0
+    },
+    {
+      "period": "1992-06-01 00:00:00",
+      "transactions": 366,
+      "frauds": 0,
+      "fraud_pct": 0.0
+    },
+    {
+      "period": "1992-07-01 00:00:00",
+      "transactions": 406,
+      "frauds": 0,
+      "fraud_pct": 0.0
+    },
+    {
+      "period": "1992-08-01 00:00:00",
+      "transactions": 415,
+      "frauds": 0,
+      "fraud_pct": 0.0
+    },
+    {
+      "period": "1992-09-01 00:00:00",
+      "transactions": 376,
+      "frauds": 0,
+      "fraud_pct": 0.0
+    },
+    {
+      "period": "1992-10-01 00:00:00",
+      "transactions": 375,
+      "frauds": 0,
+      "fraud_pct": 0.0
+    },
+    {
+      "period": "1992-11-01 00:00:00",
+      "transactions": 519,
+      "frauds": 0,
+      "fraud_pct": 0.0
+    },
+    {
+      "period": "1992-12-01 00:00:00",
+      "transactions": 598,
+      "frauds": 0,
+      "fraud_pct": 0.0
+    },
+    {
+      "period": "1993-01-01 00:00:00",
+      "transactions": 627,
+      "frauds": 0,
+      "fraud_pct": 0.0
+    },
+    {
+      "period": "1993-02-01 00:00:00",
+      "transactions": 553,
+      "frauds": 0,
+      "fraud_pct": 0.0
+    },
+    {
+      "period": "1993-03-01 00:00:00",
+      "transactions": 607,
+      "frauds": 0,
+      "fraud_pct": 0.0
+    },
+    {
+      "period": "1993-04-01 00:00:00",
+      "transactions": 590,
+      "frauds": 0,
+      "fraud_pct": 0.0
+    },
+    {
+      "period": "1993-05-01 00:00:00",
+      "transactions": 690,
+      "frauds": 0,
+      "fraud_pct": 0.0
+    },
+    {
+      "period": "1993-06-01 00:00:00",
+      "transactions": 694,
+      "frauds": 0,
+      "fraud_pct": 0.0
+    },
+    {
+      "period": "1993-07-01 00:00:00",
+      "transactions": 727,
+      "frauds": 0,
+      "fraud_pct": 0.0
+    },
+    {
+      "period": "1993-08-01 00:00:00",
+      "transactions": 767,
+      "frauds": 0,
+      "fraud_pct": 0.0
+    },
+    {
+      "period": "1993-09-01 00:00:00",
+      "transactions": 755,
+      "frauds": 0,
+      "fraud_pct": 0.0
+    },
+    {
+      "period": "1993-10-01 00:00:00",
+      "transactions": 753,
+      "frauds": 0,
+      "fraud_pct": 0.0
+    },
+    {
+      "period": "1993-11-01 00:00:00",
+      "transactions": 782,
+      "frauds": 0,
+      "fraud_pct": 0.0
+    },
+    {
+      "period": "1993-12-01 00:00:00",
+      "transactions": 833,
+      "frauds": 0,
+      "fraud_pct": 0.0
+    },
+    {
+      "period": "1994-01-01 00:00:00",
+      "transactions": 863,
+      "frauds": 0,
+      "fraud_pct": 0.0
+    },
+    {
+      "period": "1994-02-01 00:00:00",
+      "transactions": 736,
+      "frauds": 0,
+      "fraud_pct": 0.0
+    },
+    {
+      "period": "1994-03-01 00:00:00",
+      "transactions": 865,
+      "frauds": 0,
+      "fraud_pct": 0.0
+    },
+    {
+      "period": "1994-04-01 00:00:00",
+      "transactions": 1180,
+      "frauds": 0,
+      "fraud_pct": 0.0
+    },
+    {
+      "period": "1994-05-01 00:00:00",
+      "transactions": 1200,
+      "frauds": 0,
+      "fraud_pct": 0.0
+    },
+    {
+      "period": "1994-06-01 00:00:00",
+      "transactions": 1187,
+      "frauds": 0,
+      "fraud_pct": 0.0
+    },
+    {
+      "period": "1994-07-01 00:00:00",
+      "transactions": 1182,
+      "frauds": 0,
+      "fraud_pct": 0.0
+    },
+    {
+      "period": "1994-08-01 00:00:00",
+      "transactions": 1367,
+      "frauds": 0,
+      "fraud_pct": 0.0
+    },
+    {
+      "period": "1994-09-01 00:00:00",
+      "transactions": 1396,
+      "frauds": 0,
+      "fraud_pct": 0.0
+    },
+    {
+      "period": "1994-10-01 00:00:00",
+      "transactions": 1358,
+      "frauds": 0,
+      "fraud_pct": 0.0
+    },
+    {
+      "period": "1994-11-01 00:00:00",
+      "transactions": 1429,
+      "frauds": 0,
+      "fraud_pct": 0.0
+    },
+    {
+      "period": "1994-12-01 00:00:00",
+      "transactions": 1553,
+      "frauds": 0,
+      "fraud_pct": 0.0
+    },
+    {
+      "period": "1995-01-01 00:00:00",
+      "transactions": 1624,
+      "frauds": 0,
+      "fraud_pct": 0.0
+    },
+    {
+      "period": "1995-02-01 00:00:00",
+      "transactions": 1621,
+      "frauds": 0,
+      "fraud_pct": 0.0
+    },
+    {
+      "period": "1995-03-01 00:00:00",
+      "transactions": 1700,
+      "frauds": 0,
+      "fraud_pct": 0.0
+    },
+    {
+      "period": "1995-04-01 00:00:00",
+      "transactions": 1694,
+      "frauds": 0,
+      "fraud_pct": 0.0
+    },
+    {
+      "period": "1995-05-01 00:00:00",
+      "transactions": 1690,
+      "frauds": 0,
+      "fraud_pct": 0.0
+    },
+    {
+      "period": "1995-06-01 00:00:00",
+      "transactions": 1622,
+      "frauds": 0,
+      "fraud_pct": 0.0
+    },
+    {
+      "period": "1995-07-01 00:00:00",
+      "transactions": 1716,
+      "frauds": 0,
+      "fraud_pct": 0.0
+    },
+    {
+      "period": "1995-08-01 00:00:00",
+      "transactions": 1831,
+      "frauds": 0,
+      "fraud_pct": 0.0
+    },
+    {
+      "period": "1995-09-01 00:00:00",
+      "transactions": 1757,
+      "frauds": 0,
+      "fraud_pct": 0.0
+    },
+    {
+      "period": "1995-10-01 00:00:00",
+      "transactions": 1773,
+      "frauds": 0,
+      "fraud_pct": 0.0
+    },
+    {
+      "period": "1995-11-01 00:00:00",
+      "transactions": 1918,
+      "frauds": 0,
+      "fraud_pct": 0.0
+    },
+    {
+      "period": "1995-12-01 00:00:00",
+      "transactions": 1982,
+      "frauds": 0,
+      "fraud_pct": 0.0
+    },
+    {
+      "period": "1996-01-01 00:00:00",
+      "transactions": 1897,
+      "frauds": 0,
+      "fraud_pct": 0.0
+    },
+    {
+      "period": "1996-02-01 00:00:00",
+      "transactions": 1941,
+      "frauds": 0,
+      "fraud_pct": 0.0
+    },
+    {
+      "period": "1996-03-01 00:00:00",
+      "transactions": 2206,
+      "frauds": 0,
+      "fraud_pct": 0.0
+    },
+    {
+      "period": "1996-04-01 00:00:00",
+      "transactions": 2083,
+      "frauds": 0,
+      "fraud_pct": 0.0
+    },
+    {
+      "period": "1996-05-01 00:00:00",
+      "transactions": 2427,
+      "frauds": 0,
+      "fraud_pct": 0.0
+    },
+    {
+      "period": "1996-06-01 00:00:00",
+      "transactions": 2474,
+      "frauds": 0,
+      "fraud_pct": 0.0
+    },
+    {
+      "period": "1996-07-01 00:00:00",
+      "transactions": 2587,
+      "frauds": 10,
+      "fraud_pct": 0.3865481252415926
+    },
+    {
+      "period": "1996-08-01 00:00:00",
+      "transactions": 2720,
+      "frauds": 0,
+      "fraud_pct": 0.0
+    },
+    {
+      "period": "1996-09-01 00:00:00",
+      "transactions": 2624,
+      "frauds": 0,
+      "fraud_pct": 0.0
+    },
+    {
+      "period": "1996-10-01 00:00:00",
+      "transactions": 2977,
+      "frauds": 0,
+      "fraud_pct": 0.0
+    },
+    {
+      "period": "1996-11-01 00:00:00",
+      "transactions": 2822,
+      "frauds": 0,
+      "fraud_pct": 0.0
+    },
+    {
+      "period": "1996-12-01 00:00:00",
+      "transactions": 3187,
+      "frauds": 0,
+      "fraud_pct": 0.0
+    },
+    {
+      "period": "1997-01-01 00:00:00",
+      "transactions": 3380,
+      "frauds": 0,
+      "fraud_pct": 0.0
+    },
+    {
+      "period": "1997-02-01 00:00:00",
+      "transactions": 3070,
+      "frauds": 0,
+      "fraud_pct": 0.0
+    },
+    {
+      "period": "1997-03-01 00:00:00",
+      "transactions": 3898,
+      "frauds": 8,
+      "fraud_pct": 0.20523345305284763
+    },
+    {
+      "period": "1997-04-01 00:00:00",
+      "transactions": 3693,
+      "frauds": 0,
+      "fraud_pct": 0.0
+    },
+    {
+      "period": "1997-05-01 00:00:00",
+      "transactions": 4289,
+      "frauds": 0,
+      "fraud_pct": 0.0
+    },
+    {
+      "period": "1997-06-01 00:00:00",
+      "transactions": 4108,
+      "frauds": 7,
+      "fraud_pct": 0.17039922103213243
+    },
+    {
+      "period": "1997-07-01 00:00:00",
+      "transactions": 4379,
+      "frauds": 9,
+      "fraud_pct": 0.20552637588490522
+    },
+    {
+      "period": "1997-08-01 00:00:00",
+      "transactions": 4462,
+      "frauds": 0,
+      "fraud_pct": 0.0
+    },
+    {
+      "period": "1997-09-01 00:00:00",
+      "transactions": 4136,
+      "frauds": 4,
+      "fraud_pct": 0.09671179883945841
+    },
+    {
+      "period": "1997-10-01 00:00:00",
+      "transactions": 4693,
+      "frauds": 0,
+      "fraud_pct": 0.0
+    },
+    {
+      "period": "1997-11-01 00:00:00",
+      "transactions": 4631,
+      "frauds": 4,
+      "fraud_pct": 0.08637443316778233
+    },
+    {
+      "period": "1997-12-01 00:00:00",
+      "transactions": 5014,
+      "frauds": 0,
+      "fraud_pct": 0.0
+    },
+    {
+      "period": "1998-01-01 00:00:00",
+      "transactions": 5287,
+      "frauds": 0,
+      "fraud_pct": 0.0
+    },
+    {
+      "period": "1998-02-01 00:00:00",
+      "transactions": 5084,
+      "frauds": 0,
+      "fraud_pct": 0.0
+    },
+    {
+      "period": "1998-03-01 00:00:00",
+      "transactions": 5544,
+      "frauds": 0,
+      "fraud_pct": 0.0
+    },
+    {
+      "period": "1998-04-01 00:00:00",
+      "transactions": 5623,
+      "frauds": 4,
+      "fraud_pct": 0.07113640405477503
+    },
+    {
+      "period": "1998-05-01 00:00:00",
+      "transactions": 6310,
+      "frauds": 5,
+      "fraud_pct": 0.07923930269413629
+    },
+    {
+      "period": "1998-06-01 00:00:00",
+      "transactions": 6364,
+      "frauds": 0,
+      "fraud_pct": 0.0
+    },
+    {
+      "period": "1998-07-01 00:00:00",
+      "transactions": 7078,
+      "frauds": 0,
+      "fraud_pct": 0.0
+    },
+    {
+      "period": "1998-08-01 00:00:00",
+      "transactions": 6972,
+      "frauds": 8,
+      "fraud_pct": 0.11474469305794607
+    },
+    {
+      "period": "1998-09-01 00:00:00",
+      "transactions": 7119,
+      "frauds": 7,
+      "fraud_pct": 0.09832841691248771
+    },
+    {
+      "period": "1998-10-01 00:00:00",
+      "transactions": 7716,
+      "frauds": 1,
+      "fraud_pct": 0.012960082944530845
+    },
+    {
+      "period": "1998-11-01 00:00:00",
+      "transactions": 7427,
+      "frauds": 6,
+      "fraud_pct": 0.08078632018311566
+    },
+    {
+      "period": "1998-12-01 00:00:00",
+      "transactions": 7821,
+      "frauds": 1,
+      "fraud_pct": 0.012786088735455824
+    },
+    {
+      "period": "1999-01-01 00:00:00",
+      "transactions": 8192,
+      "frauds": 0,
+      "fraud_pct": 0.0
+    },
+    {
+      "period": "1999-02-01 00:00:00",
+      "transactions": 7914,
+      "frauds": 0,
+      "fraud_pct": 0.0
+    },
+    {
+      "period": "1999-03-01 00:00:00",
+      "transactions": 8951,
+      "frauds": 6,
+      "fraud_pct": 0.06703161657915317
+    },
+    {
+      "period": "1999-04-01 00:00:00",
+      "transactions": 8891,
+      "frauds": 7,
+      "fraud_pct": 0.07873130131593746
+    },
+    {
+      "period": "1999-05-01 00:00:00",
+      "transactions": 9532,
+      "frauds": 9,
+      "fraud_pct": 0.09441879983214435
+    },
+    {
+      "period": "1999-06-01 00:00:00",
+      "transactions": 9520,
+      "frauds": 0,
+      "fraud_pct": 0.0
+    },
+    {
+      "period": "1999-07-01 00:00:00",
+      "transactions": 10006,
+      "frauds": 0,
+      "fraud_pct": 0.0
+    },
+    {
+      "period": "1999-08-01 00:00:00",
+      "transactions": 10217,
+      "frauds": 0,
+      "fraud_pct": 0.0
+    },
+    {
+      "period": "1999-09-01 00:00:00",
+      "transactions": 10322,
+      "frauds": 0,
+      "fraud_pct": 0.0
+    },
+    {
+      "period": "1999-10-01 00:00:00",
+      "transactions": 11252,
+      "frauds": 0,
+      "fraud_pct": 0.0
+    },
+    {
+      "period": "1999-11-01 00:00:00",
+      "transactions": 11194,
+      "frauds": 0,
+      "fraud_pct": 0.0
+    },
+    {
+      "period": "1999-12-01 00:00:00",
+      "transactions": 12259,
+      "frauds": 2,
+      "fraud_pct": 0.016314544416347172
+    },
+    {
+      "period": "2000-01-01 00:00:00",
+      "transactions": 12547,
+      "frauds": 14,
+      "fraud_pct": 0.11158045747987566
+    },
+    {
+      "period": "2000-02-01 00:00:00",
+      "transactions": 12012,
+      "frauds": 9,
+      "fraud_pct": 0.07492507492507493
+    },
+    {
+      "period": "2000-03-01 00:00:00",
+      "transactions": 13983,
+      "frauds": 7,
+      "fraud_pct": 0.05006078809983552
+    },
+    {
+      "period": "2000-04-01 00:00:00",
+      "transactions": 13735,
+      "frauds": 13,
+      "fraud_pct": 0.09464870768110666
+    },
+    {
+      "period": "2000-05-01 00:00:00",
+      "transactions": 14554,
+      "frauds": 22,
+      "fraud_pct": 0.15116119279923046
+    },
+    {
+      "period": "2000-06-01 00:00:00",
+      "transactions": 14907,
+      "frauds": 25,
+      "fraud_pct": 0.1677064466358087
+    },
+    {
+      "period": "2000-07-01 00:00:00",
+      "transactions": 15729,
+      "frauds": 19,
+      "fraud_pct": 0.12079598194417954
+    },
+    {
+      "period": "2000-08-01 00:00:00",
+      "transactions": 15704,
+      "frauds": 2,
+      "fraud_pct": 0.01273560876209883
+    },
+    {
+      "period": "2000-09-01 00:00:00",
+      "transactions": 15637,
+      "frauds": 11,
+      "fraud_pct": 0.07034597429174394
+    },
+    {
+      "period": "2000-10-01 00:00:00",
+      "transactions": 16187,
+      "frauds": 16,
+      "fraud_pct": 0.09884475196145055
+    },
+    {
+      "period": "2000-11-01 00:00:00",
+      "transactions": 15938,
+      "frauds": 19,
+      "fraud_pct": 0.11921194629188103
+    },
+    {
+      "period": "2000-12-01 00:00:00",
+      "transactions": 16796,
+      "frauds": 14,
+      "fraud_pct": 0.08335317932841152
+    },
+    {
+      "period": "2001-01-01 00:00:00",
+      "transactions": 17841,
+      "frauds": 16,
+      "fraud_pct": 0.08968107168880668
+    },
+    {
+      "period": "2001-02-01 00:00:00",
+      "transactions": 16640,
+      "frauds": 18,
+      "fraud_pct": 0.10817307692307693
+    },
+    {
+      "period": "2001-03-01 00:00:00",
+      "transactions": 19536,
+      "frauds": 40,
+      "fraud_pct": 0.20475020475020475
+    },
+    {
+      "period": "2001-04-01 00:00:00",
+      "transactions": 19677,
+      "frauds": 22,
+      "fraud_pct": 0.11180566143212887
+    },
+    {
+      "period": "2001-05-01 00:00:00",
+      "transactions": 21115,
+      "frauds": 34,
+      "fraud_pct": 0.1610229694529955
+    },
+    {
+      "period": "2001-06-01 00:00:00",
+      "transactions": 21568,
+      "frauds": 42,
+      "fraud_pct": 0.19473293768545993
+    },
+    {
+      "period": "2001-07-01 00:00:00",
+      "transactions": 22609,
+      "frauds": 52,
+      "fraud_pct": 0.22999690388783228
+    },
+    {
+      "period": "2001-08-01 00:00:00",
+      "transactions": 23541,
+      "frauds": 29,
+      "fraud_pct": 0.12318932925534175
+    },
+    {
+      "period": "2001-09-01 00:00:00",
+      "transactions": 22638,
+      "frauds": 20,
+      "fraud_pct": 0.08834702712253732
+    },
+    {
+      "period": "2001-10-01 00:00:00",
+      "transactions": 24196,
+      "frauds": 32,
+      "fraud_pct": 0.13225326500247975
+    },
+    {
+      "period": "2001-11-01 00:00:00",
+      "transactions": 23721,
+      "frauds": 20,
+      "fraud_pct": 0.08431347750937987
+    },
+    {
+      "period": "2001-12-01 00:00:00",
+      "transactions": 24916,
+      "frauds": 29,
+      "fraud_pct": 0.11639107400866913
+    },
+    {
+      "period": "2002-01-01 00:00:00",
+      "transactions": 25434,
+      "frauds": 19,
+      "fraud_pct": 0.07470315325941652
+    },
+    {
+      "period": "2002-02-01 00:00:00",
+      "transactions": 23629,
+      "frauds": 0,
+      "fraud_pct": 0.0
+    },
+    {
+      "period": "2002-03-01 00:00:00",
+      "transactions": 26788,
+      "frauds": 0,
+      "fraud_pct": 0.0
+    },
+    {
+      "period": "2002-04-01 00:00:00",
+      "transactions": 26765,
+      "frauds": 0,
+      "fraud_pct": 0.0
+    },
+    {
+      "period": "2002-05-01 00:00:00",
+      "transactions": 28656,
+      "frauds": 0,
+      "fraud_pct": 0.0
+    },
+    {
+      "period": "2002-06-01 00:00:00",
+      "transactions": 28826,
+      "frauds": 0,
+      "fraud_pct": 0.0
+    },
+    {
+      "period": "2002-07-01 00:00:00",
+      "transactions": 30111,
+      "frauds": 0,
+      "fraud_pct": 0.0
+    },
+    {
+      "period": "2002-08-01 00:00:00",
+      "transactions": 31110,
+      "frauds": 0,
+      "fraud_pct": 0.0
+    },
+    {
+      "period": "2002-09-01 00:00:00",
+      "transactions": 30568,
+      "frauds": 0,
+      "fraud_pct": 0.0
+    },
+    {
+      "period": "2002-10-01 00:00:00",
+      "transactions": 32610,
+      "frauds": 0,
+      "fraud_pct": 0.0
+    },
+    {
+      "period": "2002-11-01 00:00:00",
+      "transactions": 31981,
+      "frauds": 53,
+      "fraud_pct": 0.16572339826772145
+    },
+    {
+      "period": "2002-12-01 00:00:00",
+      "transactions": 34254,
+      "frauds": 67,
+      "fraud_pct": 0.19559759444152508
+    },
+    {
+      "period": "2003-01-01 00:00:00",
+      "transactions": 34594,
+      "frauds": 21,
+      "fraud_pct": 0.060704168352893564
+    },
+    {
+      "period": "2003-02-01 00:00:00",
+      "transactions": 32845,
+      "frauds": 48,
+      "fraud_pct": 0.14614096513929062
+    },
+    {
+      "period": "2003-03-01 00:00:00",
+      "transactions": 36916,
+      "frauds": 34,
+      "fraud_pct": 0.09210098602232095
+    },
+    {
+      "period": "2003-04-01 00:00:00",
+      "transactions": 36289,
+      "frauds": 26,
+      "fraud_pct": 0.0716470555815812
+    },
+    {
+      "period": "2003-05-01 00:00:00",
+      "transactions": 38140,
+      "frauds": 89,
+      "fraud_pct": 0.23335081279496592
+    },
+    {
+      "period": "2003-06-01 00:00:00",
+      "transactions": 37770,
+      "frauds": 45,
+      "fraud_pct": 0.11914217633042097
+    },
+    {
+      "period": "2003-07-01 00:00:00",
+      "transactions": 40022,
+      "frauds": 12,
+      "fraud_pct": 0.029983509070011495
+    },
+    {
+      "period": "2003-08-01 00:00:00",
+      "transactions": 40856,
+      "frauds": 0,
+      "fraud_pct": 0.0
+    },
+    {
+      "period": "2003-09-01 00:00:00",
+      "transactions": 40278,
+      "frauds": 0,
+      "fraud_pct": 0.0
+    },
+    {
+      "period": "2003-10-01 00:00:00",
+      "transactions": 42703,
+      "frauds": 0,
+      "fraud_pct": 0.0
+    },
+    {
+      "period": "2003-11-01 00:00:00",
+      "transactions": 41884,
+      "frauds": 0,
+      "fraud_pct": 0.0
+    },
+    {
+      "period": "2003-12-01 00:00:00",
+      "transactions": 44111,
+      "frauds": 36,
+      "fraud_pct": 0.0816122962526354
+    },
+    {
+      "period": "2004-01-01 00:00:00",
+      "transactions": 45473,
+      "frauds": 42,
+      "fraud_pct": 0.09236250082466518
+    },
+    {
+      "period": "2004-02-01 00:00:00",
+      "transactions": 41400,
+      "frauds": 43,
+      "fraud_pct": 0.10386473429951691
+    },
+    {
+      "period": "2004-03-01 00:00:00",
+      "transactions": 46940,
+      "frauds": 68,
+      "fraud_pct": 0.14486578610992756
+    },
+    {
+      "period": "2004-04-01 00:00:00",
+      "transactions": 45930,
+      "frauds": 47,
+      "fraud_pct": 0.10232963204876987
+    },
+    {
+      "period": "2004-05-01 00:00:00",
+      "transactions": 48590,
+      "frauds": 22,
+      "fraud_pct": 0.0452768059271455
+    },
+    {
+      "period": "2004-06-01 00:00:00",
+      "transactions": 48657,
+      "frauds": 78,
+      "fraud_pct": 0.16030581416856773
+    },
+    {
+      "period": "2004-07-01 00:00:00",
+      "transactions": 51084,
+      "frauds": 44,
+      "fraud_pct": 0.08613264427217916
+    },
+    {
+      "period": "2004-08-01 00:00:00",
+      "transactions": 52429,
+      "frauds": 76,
+      "fraud_pct": 0.14495794312308075
+    },
+    {
+      "period": "2004-09-01 00:00:00",
+      "transactions": 51756,
+      "frauds": 19,
+      "fraud_pct": 0.03671071953010279
+    },
+    {
+      "period": "2004-10-01 00:00:00",
+      "transactions": 54871,
+      "frauds": 78,
+      "fraud_pct": 0.14215159191558382
+    },
+    {
+      "period": "2004-11-01 00:00:00",
+      "transactions": 53890,
+      "frauds": 71,
+      "fraud_pct": 0.1317498608276118
+    },
+    {
+      "period": "2004-12-01 00:00:00",
+      "transactions": 55983,
+      "frauds": 32,
+      "fraud_pct": 0.057160209349266744
+    },
+    {
+      "period": "2005-01-01 00:00:00",
+      "transactions": 57690,
+      "frauds": 0,
+      "fraud_pct": 0.0
+    },
+    {
+      "period": "2005-02-01 00:00:00",
+      "transactions": 52900,
+      "frauds": 0,
+      "fraud_pct": 0.0
+    },
+    {
+      "period": "2005-03-01 00:00:00",
+      "transactions": 59734,
+      "frauds": 0,
+      "fraud_pct": 0.0
+    },
+    {
+      "period": "2005-04-01 00:00:00",
+      "transactions": 58629,
+      "frauds": 0,
+      "fraud_pct": 0.0
+    },
+    {
+      "period": "2005-05-01 00:00:00",
+      "transactions": 62110,
+      "frauds": 22,
+      "fraud_pct": 0.03542102720978908
+    },
+    {
+      "period": "2005-06-01 00:00:00",
+      "transactions": 61007,
+      "frauds": 5,
+      "fraud_pct": 0.008195780812037963
+    },
+    {
+      "period": "2005-07-01 00:00:00",
+      "transactions": 64103,
+      "frauds": 0,
+      "fraud_pct": 0.0
+    },
+    {
+      "period": "2005-08-01 00:00:00",
+      "transactions": 65610,
+      "frauds": 8,
+      "fraud_pct": 0.012193263222069806
+    },
+    {
+      "period": "2005-09-01 00:00:00",
+      "transactions": 63825,
+      "frauds": 19,
+      "fraud_pct": 0.029768899334116725
+    },
+    {
+      "period": "2005-10-01 00:00:00",
+      "transactions": 66643,
+      "frauds": 29,
+      "fraud_pct": 0.04351544798403433
+    },
+    {
+      "period": "2005-11-01 00:00:00",
+      "transactions": 65405,
+      "frauds": 62,
+      "fraud_pct": 0.09479397599571898
+    },
+    {
+      "period": "2005-12-01 00:00:00",
+      "transactions": 68997,
+      "frauds": 84,
+      "fraud_pct": 0.12174442367059438
+    },
+    {
+      "period": "2006-01-01 00:00:00",
+      "transactions": 70913,
+      "frauds": 124,
+      "fraud_pct": 0.17486215503504293
+    },
+    {
+      "period": "2006-02-01 00:00:00",
+      "transactions": 65680,
+      "frauds": 183,
+      "fraud_pct": 0.2786236297198538
+    },
+    {
+      "period": "2006-03-01 00:00:00",
+      "transactions": 73917,
+      "frauds": 158,
+      "fraud_pct": 0.21375326379587917
+    },
+    {
+      "period": "2006-04-01 00:00:00",
+      "transactions": 71613,
+      "frauds": 122,
+      "fraud_pct": 0.17036013014396828
+    },
+    {
+      "period": "2006-05-01 00:00:00",
+      "transactions": 75235,
+      "frauds": 120,
+      "fraud_pct": 0.15950023260450588
+    },
+    {
+      "period": "2006-06-01 00:00:00",
+      "transactions": 74459,
+      "frauds": 149,
+      "fraud_pct": 0.20011012772129627
+    },
+    {
+      "period": "2006-07-01 00:00:00",
+      "transactions": 77466,
+      "frauds": 141,
+      "fraud_pct": 0.18201533576020448
+    },
+    {
+      "period": "2006-08-01 00:00:00",
+      "transactions": 79142,
+      "frauds": 83,
+      "fraud_pct": 0.10487478203735058
+    },
+    {
+      "period": "2006-09-01 00:00:00",
+      "transactions": 78059,
+      "frauds": 38,
+      "fraud_pct": 0.048681125815088586
+    },
+    {
+      "period": "2006-10-01 00:00:00",
+      "transactions": 80736,
+      "frauds": 0,
+      "fraud_pct": 0.0
+    },
+    {
+      "period": "2006-11-01 00:00:00",
+      "transactions": 79187,
+      "frauds": 0,
+      "fraud_pct": 0.0
+    },
+    {
+      "period": "2006-12-01 00:00:00",
+      "transactions": 82386,
+      "frauds": 0,
+      "fraud_pct": 0.0
+    },
+    {
+      "period": "2007-01-01 00:00:00",
+      "transactions": 83209,
+      "frauds": 3,
+      "fraud_pct": 0.003605379225804901
+    },
+    {
+      "period": "2007-02-01 00:00:00",
+      "transactions": 76790,
+      "frauds": 74,
+      "fraud_pct": 0.09636671441593958
+    },
+    {
+      "period": "2007-03-01 00:00:00",
+      "transactions": 86436,
+      "frauds": 97,
+      "fraud_pct": 0.11222175945208016
+    },
+    {
+      "period": "2007-04-01 00:00:00",
+      "transactions": 84792,
+      "frauds": 147,
+      "fraud_pct": 0.17336541183130483
+    },
+    {
+      "period": "2007-05-01 00:00:00",
+      "transactions": 88843,
+      "frauds": 92,
+      "fraud_pct": 0.10355345947345317
+    },
+    {
+      "period": "2007-06-01 00:00:00",
+      "transactions": 87720,
+      "frauds": 134,
+      "fraud_pct": 0.15275877792977657
+    },
+    {
+      "period": "2007-07-01 00:00:00",
+      "transactions": 91501,
+      "frauds": 103,
+      "fraud_pct": 0.11256707576966372
+    },
+    {
+      "period": "2007-08-01 00:00:00",
+      "transactions": 93206,
+      "frauds": 124,
+      "fraud_pct": 0.1330386455807566
+    },
+    {
+      "period": "2007-09-01 00:00:00",
+      "transactions": 90235,
+      "frauds": 257,
+      "fraud_pct": 0.2848118800908738
+    },
+    {
+      "period": "2007-10-01 00:00:00",
+      "transactions": 93019,
+      "frauds": 251,
+      "fraud_pct": 0.2698373450585364
+    },
+    {
+      "period": "2007-11-01 00:00:00",
+      "transactions": 92288,
+      "frauds": 318,
+      "fraud_pct": 0.3445735090152566
+    },
+    {
+      "period": "2007-12-01 00:00:00",
+      "transactions": 96444,
+      "frauds": 281,
+      "fraud_pct": 0.29136078968105844
+    },
+    {
+      "period": "2008-01-01 00:00:00",
+      "transactions": 98404,
+      "frauds": 240,
+      "fraud_pct": 0.24389252469411812
+    },
+    {
+      "period": "2008-02-01 00:00:00",
+      "transactions": 88859,
+      "frauds": 189,
+      "fraud_pct": 0.21269651920458255
+    },
+    {
+      "period": "2008-03-01 00:00:00",
+      "transactions": 100001,
+      "frauds": 319,
+      "fraud_pct": 0.31899681003189967
+    },
+    {
+      "period": "2008-04-01 00:00:00",
+      "transactions": 96943,
+      "frauds": 232,
+      "fraud_pct": 0.23931588665504472
+    },
+    {
+      "period": "2008-05-01 00:00:00",
+      "transactions": 102974,
+      "frauds": 341,
+      "fraud_pct": 0.33115155281915826
+    },
+    {
+      "period": "2008-06-01 00:00:00",
+      "transactions": 99973,
+      "frauds": 272,
+      "fraud_pct": 0.2720734598341552
+    },
+    {
+      "period": "2008-07-01 00:00:00",
+      "transactions": 104929,
+      "frauds": 300,
+      "fraud_pct": 0.2859076137197534
+    },
+    {
+      "period": "2008-08-01 00:00:00",
+      "transactions": 106075,
+      "frauds": 346,
+      "fraud_pct": 0.32618430355880274
+    },
+    {
+      "period": "2008-09-01 00:00:00",
+      "transactions": 103129,
+      "frauds": 280,
+      "fraud_pct": 0.27150462042684403
+    },
+    {
+      "period": "2008-10-01 00:00:00",
+      "transactions": 107942,
+      "frauds": 452,
+      "fraud_pct": 0.41874339923292137
+    },
+    {
+      "period": "2008-11-01 00:00:00",
+      "transactions": 105409,
+      "frauds": 416,
+      "fraud_pct": 0.39465320798034326
+    },
+    {
+      "period": "2008-12-01 00:00:00",
+      "transactions": 108822,
+      "frauds": 323,
+      "fraud_pct": 0.2968149822646156
+    },
+    {
+      "period": "2009-01-01 00:00:00",
+      "transactions": 110208,
+      "frauds": 317,
+      "fraud_pct": 0.28763792102206737
+    },
+    {
+      "period": "2009-02-01 00:00:00",
+      "transactions": 100741,
+      "frauds": 262,
+      "fraud_pct": 0.26007286010661
+    },
+    {
+      "period": "2009-03-01 00:00:00",
+      "transactions": 112198,
+      "frauds": 131,
+      "fraud_pct": 0.11675787447191573
+    },
+    {
+      "period": "2009-04-01 00:00:00",
+      "transactions": 109143,
+      "frauds": 35,
+      "fraud_pct": 0.032068020853375845
+    },
+    {
+      "period": "2009-05-01 00:00:00",
+      "transactions": 113286,
+      "frauds": 76,
+      "fraud_pct": 0.06708684215172218
+    },
+    {
+      "period": "2009-06-01 00:00:00",
+      "transactions": 110739,
+      "frauds": 72,
+      "fraud_pct": 0.06501774442608295
+    },
+    {
+      "period": "2009-07-01 00:00:00",
+      "transactions": 115433,
+      "frauds": 43,
+      "fraud_pct": 0.03725104606135161
+    },
+    {
+      "period": "2009-08-01 00:00:00",
+      "transactions": 116954,
+      "frauds": 69,
+      "fraud_pct": 0.058997554594113925
+    },
+    {
+      "period": "2009-09-01 00:00:00",
+      "transactions": 113553,
+      "frauds": 14,
+      "fraud_pct": 0.012329044587109103
+    },
+    {
+      "period": "2009-10-01 00:00:00",
+      "transactions": 118458,
+      "frauds": 54,
+      "fraud_pct": 0.0455857772375019
+    },
+    {
+      "period": "2009-11-01 00:00:00",
+      "transactions": 115071,
+      "frauds": 27,
+      "fraud_pct": 0.02346377453919754
+    },
+    {
+      "period": "2009-12-01 00:00:00",
+      "transactions": 119650,
+      "frauds": 40,
+      "fraud_pct": 0.03343083994985374
+    },
+    {
+      "period": "2010-01-01 00:00:00",
+      "transactions": 120871,
+      "frauds": 153,
+      "fraud_pct": 0.126581231229989
+    },
+    {
+      "period": "2010-02-01 00:00:00",
+      "transactions": 111571,
+      "frauds": 391,
+      "fraud_pct": 0.3504494895627
+    },
+    {
+      "period": "2010-03-01 00:00:00",
+      "transactions": 123935,
+      "frauds": 386,
+      "fraud_pct": 0.3114535845402832
+    },
+    {
+      "period": "2010-04-01 00:00:00",
+      "transactions": 119991,
+      "frauds": 343,
+      "fraud_pct": 0.28585477244126645
+    },
+    {
+      "period": "2010-05-01 00:00:00",
+      "transactions": 125746,
+      "frauds": 408,
+      "fraud_pct": 0.32446360122787204
+    },
+    {
+      "period": "2010-06-01 00:00:00",
+      "transactions": 122995,
+      "frauds": 285,
+      "fraud_pct": 0.23171673645270133
+    },
+    {
+      "period": "2010-07-01 00:00:00",
+      "transactions": 127184,
+      "frauds": 337,
+      "fraud_pct": 0.2649704365328972
+    },
+    {
+      "period": "2010-08-01 00:00:00",
+      "transactions": 129221,
+      "frauds": 345,
+      "fraud_pct": 0.26698446846874735
+    },
+    {
+      "period": "2010-09-01 00:00:00",
+      "transactions": 125042,
+      "frauds": 301,
+      "fraud_pct": 0.2407191183762256
+    },
+    {
+      "period": "2010-10-01 00:00:00",
+      "transactions": 128209,
+      "frauds": 316,
+      "fraud_pct": 0.24647255652879282
+    },
+    {
+      "period": "2010-11-01 00:00:00",
+      "transactions": 125574,
+      "frauds": 341,
+      "fraud_pct": 0.27155302849315943
+    },
+    {
+      "period": "2010-12-01 00:00:00",
+      "transactions": 130886,
+      "frauds": 229,
+      "fraud_pct": 0.1749614168054643
+    },
+    {
+      "period": "2011-01-01 00:00:00",
+      "transactions": 130821,
+      "frauds": 55,
+      "fraud_pct": 0.04204217977236071
+    },
+    {
+      "period": "2011-02-01 00:00:00",
+      "transactions": 118318,
+      "frauds": 0,
+      "fraud_pct": 0.0
+    },
+    {
+      "period": "2011-03-01 00:00:00",
+      "transactions": 132054,
+      "frauds": 0,
+      "fraud_pct": 0.0
+    },
+    {
+      "period": "2011-04-01 00:00:00",
+      "transactions": 128700,
+      "frauds": 0,
+      "fraud_pct": 0.0
+    },
+    {
+      "period": "2011-05-01 00:00:00",
+      "transactions": 132073,
+      "frauds": 0,
+      "fraud_pct": 0.0
+    },
+    {
+      "period": "2011-06-01 00:00:00",
+      "transactions": 129652,
+      "frauds": 0,
+      "fraud_pct": 0.0
+    },
+    {
+      "period": "2011-07-01 00:00:00",
+      "transactions": 133495,
+      "frauds": 0,
+      "fraud_pct": 0.0
+    },
+    {
+      "period": "2011-08-01 00:00:00",
+      "transactions": 135257,
+      "frauds": 0,
+      "fraud_pct": 0.0
+    },
+    {
+      "period": "2011-09-01 00:00:00",
+      "transactions": 130089,
+      "frauds": 0,
+      "fraud_pct": 0.0
+    },
+    {
+      "period": "2011-10-01 00:00:00",
+      "transactions": 134366,
+      "frauds": 0,
+      "fraud_pct": 0.0
+    },
+    {
+      "period": "2011-11-01 00:00:00",
+      "transactions": 130439,
+      "frauds": 0,
+      "fraud_pct": 0.0
+    },
+    {
+      "period": "2011-12-01 00:00:00",
+      "transactions": 135287,
+      "frauds": 0,
+      "fraud_pct": 0.0
+    },
+    {
+      "period": "2012-01-01 00:00:00",
+      "transactions": 135996,
+      "frauds": 178,
+      "fraud_pct": 0.1308862025353687
+    },
+    {
+      "period": "2012-02-01 00:00:00",
+      "transactions": 122875,
+      "frauds": 164,
+      "fraud_pct": 0.13346897253306206
+    },
+    {
+      "period": "2012-03-01 00:00:00",
+      "transactions": 136476,
+      "frauds": 163,
+      "fraud_pct": 0.1194349189601102
+    },
+    {
+      "period": "2012-04-01 00:00:00",
+      "transactions": 130860,
+      "frauds": 177,
+      "fraud_pct": 0.13525905547913802
+    },
+    {
+      "period": "2012-05-01 00:00:00",
+      "transactions": 136953,
+      "frauds": 204,
+      "fraud_pct": 0.1489562112549561
+    },
+    {
+      "period": "2012-06-01 00:00:00",
+      "transactions": 133544,
+      "frauds": 148,
+      "fraud_pct": 0.11082489666327203
+    },
+    {
+      "period": "2012-07-01 00:00:00",
+      "transactions": 136740,
+      "frauds": 156,
+      "fraud_pct": 0.11408512505484862
+    },
+    {
+      "period": "2012-08-01 00:00:00",
+      "transactions": 137250,
+      "frauds": 143,
+      "fraud_pct": 0.10418943533697632
+    },
+    {
+      "period": "2012-09-01 00:00:00",
+      "transactions": 132917,
+      "frauds": 0,
+      "fraud_pct": 0.0
+    },
+    {
+      "period": "2012-10-01 00:00:00",
+      "transactions": 136973,
+      "frauds": 0,
+      "fraud_pct": 0.0
+    },
+    {
+      "period": "2012-11-01 00:00:00",
+      "transactions": 133029,
+      "frauds": 0,
+      "fraud_pct": 0.0
+    },
+    {
+      "period": "2012-12-01 00:00:00",
+      "transactions": 137216,
+      "frauds": 0,
+      "fraud_pct": 0.0
+    },
+    {
+      "period": "2013-01-01 00:00:00",
+      "transactions": 137144,
+      "frauds": 0,
+      "fraud_pct": 0.0
+    },
+    {
+      "period": "2013-02-01 00:00:00",
+      "transactions": 125540,
+      "frauds": 41,
+      "fraud_pct": 0.032658913493707184
+    },
+    {
+      "period": "2013-03-01 00:00:00",
+      "transactions": 139859,
+      "frauds": 55,
+      "fraud_pct": 0.03932532050136209
+    },
+    {
+      "period": "2013-04-01 00:00:00",
+      "transactions": 134925,
+      "frauds": 0,
+      "fraud_pct": 0.0
+    },
+    {
+      "period": "2013-05-01 00:00:00",
+      "transactions": 140146,
+      "frauds": 0,
+      "fraud_pct": 0.0
+    },
+    {
+      "period": "2013-06-01 00:00:00",
+      "transactions": 136457,
+      "frauds": 0,
+      "fraud_pct": 0.0
+    },
+    {
+      "period": "2013-07-01 00:00:00",
+      "transactions": 141391,
+      "frauds": 114,
+      "fraud_pct": 0.08062747982544857
+    },
+    {
+      "period": "2013-08-01 00:00:00",
+      "transactions": 141217,
+      "frauds": 351,
+      "fraud_pct": 0.24855364439125602
+    },
+    {
+      "period": "2013-09-01 00:00:00",
+      "transactions": 136426,
+      "frauds": 400,
+      "fraud_pct": 0.29319924354595167
+    },
+    {
+      "period": "2013-10-01 00:00:00",
+      "transactions": 140486,
+      "frauds": 433,
+      "fraud_pct": 0.3082157652719844
+    },
+    {
+      "period": "2013-11-01 00:00:00",
+      "transactions": 136137,
+      "frauds": 281,
+      "fraud_pct": 0.20640971962067622
+    },
+    {
+      "period": "2013-12-01 00:00:00",
+      "transactions": 141189,
+      "frauds": 343,
+      "fraud_pct": 0.24293677269475666
+    },
+    {
+      "period": "2014-01-01 00:00:00",
+      "transactions": 141847,
+      "frauds": 313,
+      "fraud_pct": 0.22066028890283193
+    },
+    {
+      "period": "2014-02-01 00:00:00",
+      "transactions": 128101,
+      "frauds": 274,
+      "fraud_pct": 0.2138937244830251
+    },
+    {
+      "period": "2014-03-01 00:00:00",
+      "transactions": 141642,
+      "frauds": 358,
+      "fraud_pct": 0.25274989056918146
+    },
+    {
+      "period": "2014-04-01 00:00:00",
+      "transactions": 136518,
+      "frauds": 107,
+      "fraud_pct": 0.07837794283537702
+    },
+    {
+      "period": "2014-05-01 00:00:00",
+      "transactions": 141021,
+      "frauds": 0,
+      "fraud_pct": 0.0
+    },
+    {
+      "period": "2014-06-01 00:00:00",
+      "transactions": 137648,
+      "frauds": 0,
+      "fraud_pct": 0.0
+    },
+    {
+      "period": "2014-07-01 00:00:00",
+      "transactions": 141464,
+      "frauds": 0,
+      "fraud_pct": 0.0
+    },
+    {
+      "period": "2014-08-01 00:00:00",
+      "transactions": 142829,
+      "frauds": 0,
+      "fraud_pct": 0.0
+    },
+    {
+      "period": "2014-09-01 00:00:00",
+      "transactions": 138146,
+      "frauds": 0,
+      "fraud_pct": 0.0
+    },
+    {
+      "period": "2014-10-01 00:00:00",
+      "transactions": 141364,
+      "frauds": 0,
+      "fraud_pct": 0.0
+    },
+    {
+      "period": "2014-11-01 00:00:00",
+      "transactions": 138288,
+      "frauds": 0,
+      "fraud_pct": 0.0
+    },
+    {
+      "period": "2014-12-01 00:00:00",
+      "transactions": 143475,
+      "frauds": 0,
+      "fraud_pct": 0.0
+    },
+    {
+      "period": "2015-01-01 00:00:00",
+      "transactions": 143002,
+      "frauds": 0,
+      "fraud_pct": 0.0
+    },
+    {
+      "period": "2015-02-01 00:00:00",
+      "transactions": 129109,
+      "frauds": 0,
+      "fraud_pct": 0.0
+    },
+    {
+      "period": "2015-03-01 00:00:00",
+      "transactions": 144297,
+      "frauds": 15,
+      "fraud_pct": 0.010395226511985696
+    },
+    {
+      "period": "2015-04-01 00:00:00",
+      "transactions": 139027,
+      "frauds": 349,
+      "fraud_pct": 0.2510303753947075
+    },
+    {
+      "period": "2015-05-01 00:00:00",
+      "transactions": 144288,
+      "frauds": 283,
+      "fraud_pct": 0.1961355067642493
+    },
+    {
+      "period": "2015-06-01 00:00:00",
+      "transactions": 140534,
+      "frauds": 271,
+      "fraud_pct": 0.19283589736291573
+    },
+    {
+      "period": "2015-07-01 00:00:00",
+      "transactions": 145189,
+      "frauds": 416,
+      "fraud_pct": 0.2865230837046884
+    },
+    {
+      "period": "2015-08-01 00:00:00",
+      "transactions": 144993,
+      "frauds": 358,
+      "fraud_pct": 0.246908471443449
+    },
+    {
+      "period": "2015-09-01 00:00:00",
+      "transactions": 140114,
+      "frauds": 277,
+      "fraud_pct": 0.19769616169690396
+    },
+    {
+      "period": "2015-10-01 00:00:00",
+      "transactions": 144104,
+      "frauds": 317,
+      "fraud_pct": 0.21998001443401988
+    },
+    {
+      "period": "2015-11-01 00:00:00",
+      "transactions": 140387,
+      "frauds": 353,
+      "fraud_pct": 0.25144778362668907
+    },
+    {
+      "period": "2015-12-01 00:00:00",
+      "transactions": 146327,
+      "frauds": 642,
+      "fraud_pct": 0.4387433624689907
+    },
+    {
+      "period": "2016-01-01 00:00:00",
+      "transactions": 145038,
+      "frauds": 459,
+      "fraud_pct": 0.316468787490175
+    },
+    {
+      "period": "2016-02-01 00:00:00",
+      "transactions": 131055,
+      "frauds": 285,
+      "fraud_pct": 0.21746594941055283
+    },
+    {
+      "period": "2016-03-01 00:00:00",
+      "transactions": 144685,
+      "frauds": 319,
+      "fraud_pct": 0.22047897155890384
+    },
+    {
+      "period": "2016-04-01 00:00:00",
+      "transactions": 139128,
+      "frauds": 312,
+      "fraud_pct": 0.22425392444367775
+    },
+    {
+      "period": "2016-05-01 00:00:00",
+      "transactions": 145431,
+      "frauds": 327,
+      "fraud_pct": 0.2248488974152691
+    },
+    {
+      "period": "2016-06-01 00:00:00",
+      "transactions": 141530,
+      "frauds": 264,
+      "fraud_pct": 0.1865328905532396
+    },
+    {
+      "period": "2016-07-01 00:00:00",
+      "transactions": 145180,
+      "frauds": 264,
+      "fraud_pct": 0.18184322909491665
+    },
+    {
+      "period": "2016-08-01 00:00:00",
+      "transactions": 145353,
+      "frauds": 316,
+      "fraud_pct": 0.21740177361320373
+    },
+    {
+      "period": "2016-09-01 00:00:00",
+      "transactions": 140056,
+      "frauds": 322,
+      "fraud_pct": 0.22990803678528587
+    },
+    {
+      "period": "2016-10-01 00:00:00",
+      "transactions": 145162,
+      "frauds": 231,
+      "fraud_pct": 0.15913255535195162
+    },
+    {
+      "period": "2016-11-01 00:00:00",
+      "transactions": 141364,
+      "frauds": 306,
+      "fraud_pct": 0.2164624656914066
+    },
+    {
+      "period": "2016-12-01 00:00:00",
+      "transactions": 144942,
+      "frauds": 174,
+      "fraud_pct": 0.12004801920768307
+    },
+    {
+      "period": "2017-01-01 00:00:00",
+      "transactions": 145660,
+      "frauds": 0,
+      "fraud_pct": 0.0
+    },
+    {
+      "period": "2017-02-01 00:00:00",
+      "transactions": 131865,
+      "frauds": 0,
+      "fraud_pct": 0.0
+    },
+    {
+      "period": "2017-03-01 00:00:00",
+      "transactions": 145754,
+      "frauds": 0,
+      "fraud_pct": 0.0
+    },
+    {
+      "period": "2017-04-01 00:00:00",
+      "transactions": 141815,
+      "frauds": 0,
+      "fraud_pct": 0.0
+    },
+    {
+      "period": "2017-05-01 00:00:00",
+      "transactions": 146541,
+      "frauds": 0,
+      "fraud_pct": 0.0
+    },
+    {
+      "period": "2017-06-01 00:00:00",
+      "transactions": 142631,
+      "frauds": 0,
+      "fraud_pct": 0.0
+    },
+    {
+      "period": "2017-07-01 00:00:00",
+      "transactions": 146659,
+      "frauds": 0,
+      "fraud_pct": 0.0
+    },
+    {
+      "period": "2017-08-01 00:00:00",
+      "transactions": 146623,
+      "frauds": 0,
+      "fraud_pct": 0.0
+    },
+    {
+      "period": "2017-09-01 00:00:00",
+      "transactions": 141863,
+      "frauds": 0,
+      "fraud_pct": 0.0
+    },
+    {
+      "period": "2017-10-01 00:00:00",
+      "transactions": 145560,
+      "frauds": 0,
+      "fraud_pct": 0.0
+    },
+    {
+      "period": "2017-11-01 00:00:00",
+      "transactions": 142150,
+      "frauds": 58,
+      "fraud_pct": 0.0408019697502638
+    },
+    {
+      "period": "2017-12-01 00:00:00",
+      "transactions": 146239,
+      "frauds": 197,
+      "fraud_pct": 0.1347109868092643
+    },
+    {
+      "period": "2018-01-01 00:00:00",
+      "transactions": 146357,
+      "frauds": 145,
+      "fraud_pct": 0.09907281510279659
+    },
+    {
+      "period": "2018-02-01 00:00:00",
+      "transactions": 131276,
+      "frauds": 183,
+      "fraud_pct": 0.13940095676285078
+    },
+    {
+      "period": "2018-03-01 00:00:00",
+      "transactions": 146272,
+      "frauds": 229,
+      "fraud_pct": 0.15655764602931524
+    },
+    {
+      "period": "2018-04-01 00:00:00",
+      "transactions": 141688,
+      "frauds": 269,
+      "fraud_pct": 0.18985376319801253
+    },
+    {
+      "period": "2018-05-01 00:00:00",
+      "transactions": 145438,
+      "frauds": 167,
+      "fraud_pct": 0.11482556140761012
+    },
+    {
+      "period": "2018-06-01 00:00:00",
+      "transactions": 141827,
+      "frauds": 154,
+      "fraud_pct": 0.10858299195498741
+    },
+    {
+      "period": "2018-07-01 00:00:00",
+      "transactions": 146638,
+      "frauds": 156,
+      "fraud_pct": 0.10638442968398369
+    },
+    {
+      "period": "2018-08-01 00:00:00",
+      "transactions": 146983,
+      "frauds": 216,
+      "fraud_pct": 0.14695577039521576
+    },
+    {
+      "period": "2018-09-01 00:00:00",
+      "transactions": 141557,
+      "frauds": 262,
+      "fraud_pct": 0.18508445361232578
+    },
+    {
+      "period": "2018-10-01 00:00:00",
+      "transactions": 145473,
+      "frauds": 181,
+      "fraud_pct": 0.12442171399503688
+    },
+    {
+      "period": "2018-11-01 00:00:00",
+      "transactions": 141843,
+      "frauds": 300,
+      "fraud_pct": 0.2115014487849242
+    },
+    {
+      "period": "2018-12-01 00:00:00",
+      "transactions": 146263,
+      "frauds": 229,
+      "fraud_pct": 0.15656727948968638
+    },
+    {
+      "period": "2019-01-01 00:00:00",
+      "transactions": 146097,
+      "frauds": 203,
+      "fraud_pct": 0.13894878060466676
+    },
+    {
+      "period": "2019-02-01 00:00:00",
+      "transactions": 132102,
+      "frauds": 156,
+      "fraud_pct": 0.11809056638052413
+    },
+    {
+      "period": "2019-03-01 00:00:00",
+      "transactions": 147202,
+      "frauds": 215,
+      "fraud_pct": 0.14605779812774283
+    },
+    {
+      "period": "2019-04-01 00:00:00",
+      "transactions": 141409,
+      "frauds": 218,
+      "fraud_pct": 0.15416274777418693
+    },
+    {
+      "period": "2019-05-01 00:00:00",
+      "transactions": 145648,
+      "frauds": 260,
+      "fraud_pct": 0.1785125782708997
+    },
+    {
+      "period": "2019-06-01 00:00:00",
+      "transactions": 142399,
+      "frauds": 215,
+      "fraud_pct": 0.1509842063497637
+    },
+    {
+      "period": "2019-07-01 00:00:00",
+      "transactions": 146599,
+      "frauds": 156,
+      "fraud_pct": 0.10641273132831738
+    },
+    {
+      "period": "2019-08-01 00:00:00",
+      "transactions": 147139,
+      "frauds": 247,
+      "fraud_pct": 0.16786847810573674
+    },
+    {
+      "period": "2019-09-01 00:00:00",
+      "transactions": 141744,
+      "frauds": 142,
+      "fraud_pct": 0.10018060729201941
+    },
+    {
+      "period": "2019-10-01 00:00:00",
+      "transactions": 145074,
+      "frauds": 275,
+      "fraud_pct": 0.1895584322483698
+    },
+    {
+      "period": "2019-11-01 00:00:00",
+      "transactions": 141946,
+      "frauds": 0,
+      "fraud_pct": 0.0
+    },
+    {
+      "period": "2019-12-01 00:00:00",
+      "transactions": 146579,
+      "frauds": 0,
+      "fraud_pct": 0.0
+    },
+    {
+      "period": "2020-01-01 00:00:00",
+      "transactions": 170731,
+      "frauds": 0,
+      "fraud_pct": 0.0
+    },
+    {
+      "period": "2020-02-01 00:00:00",
+      "transactions": 165769,
+      "frauds": 0,
+      "fraud_pct": 0.0
+    }
+  ]
+}

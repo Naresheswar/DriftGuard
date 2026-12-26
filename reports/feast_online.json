@@ -1,0 +1,51 @@
+{
+  "dataset": "IBM TabFormer (synthetic)",
+  "results": [
+    {
+      "rate": 10.0,
+      "transactions": 3000,
+      "rows_with_different_features": 0,
+      "rows_with_only_rounding_differences": 0,
+      "by_feature": {},
+      "per_second": 10.0010136494048,
+      "p50_ms": 52.734950000740355,
+      "p95_ms": 59.91783500176098,
+      "p99_ms": 63.46366400633988
+    },
+    {
+      "rate": 50.0,
+      "transactions": 3000,
+      "rows_with_different_features": 20,
+      "rows_with_only_rounding_differences": 0,
+      "by_feature": {
+        "amount_vs_usual": 14,
+        "amount_z": 10,
+        "tx_last_hour": 20,
+        "spend_last_hour": 14,
+        "minutes_since_last": 20
+      },
+      "per_second": 49.96956853276274,
+      "p50_ms": 53.045799999381416,
+      "p95_ms": 69.0908999986277,
+      "p99_ms": 92.59872099923075
+    },
+    {
+      "rate": 100.0,
+      "transactions": 3000,
+      "rows_with_different_features": 52,
+      "rows_with_only_rounding_differences": 0,
+      "by_feature": {
+        "amount_vs_usual": 42,
+        "amount_z": 31,
+        "tx_last_hour": 52,
+        "spend_last_hour": 42,
+        "minutes_since_last": 51,
+        "is_new_location": 1
+      },
+      "per_second": 99.75682279308603,
+      "p50_ms": 53.637749999325024,
+      "p95_ms": 91.76121499403962,
+      "p99_ms": 115.38467399754141
+    }
+  ]
+}

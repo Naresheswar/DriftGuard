@@ -1,0 +1,7 @@
+# The Kafka and Flink version of live scoring. It has its own database, because Flink keeps the
+# customer histories itself and must see every payment. Mixing it with the HTTP service would
+# leave each one unaware of payments the other scored.
+extends: base.yaml
+serving:
+  postgres_url: postgresql://driftguard:driftguard@127.0.0.1:55432/driftguard_stream
+  redis_url: redis://127.0.0.1:56379/4

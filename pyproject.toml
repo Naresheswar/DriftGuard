@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "driftguard"
+version = "0.1.0"
+description = "Fraud detection that handles drift and delayed labels"
+requires-python = ">=3.12,<3.13"
+dependencies = ["polars>=2.2,<3", "numpy>=2.5,<3", "scikit-learn>=1.10,<2", "pyyaml>=6,<7", "xgboost-cpu>=3.5,<4", "optuna>=5.1,<6", "mlflow>=3.19,<4",
+    "fastapi>=0.165,<1", "uvicorn>=0.58,<1", "psycopg[binary,pool]>=3.3,<4", "redis>=8.2,<9",
+    "httpx>=0.29,<1", "prefect>=3.9,<4", "prometheus-client>=0.27,<1", "matplotlib>=3.11,<4",
+    "confluent-kafka>=2.16,<3", "onnx>=1.24,<2", "onnxruntime>=1.32,<2", "onnxmltools>=1.17,<2"]
+
+[project.optional-dependencies]
+dev = ["pytest>=9,<10", "ruff>=0.17,<1"]
+# Only for `driftguard graph-compare`. PyTorch Geometric 2.8 does not work with PyTorch 2.16.
+graph = ["torch>=2.12,<2.13", "torch-geometric>=2.8,<3"]
+
+[project.scripts]
+driftguard = "driftguard.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+driftguard = ["serving/schema.sql", "review/page.html"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["tests"]
+
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]

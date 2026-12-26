@@ -1,0 +1,51 @@
+name: CI
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    services:
+      postgres:
+        image: postgres:17-alpine
+        env:
+          POSTGRES_USER: driftguard
+          POSTGRES_PASSWORD: driftguard
+          POSTGRES_DB: driftguard
+        ports: ["55432:5432"]
+        options: --health-cmd "pg_isready -U driftguard" --health-interval 2s --health-retries 30
+      redis:
+        image: redis:8-alpine
+        ports: ["56379:6379"]
+        options: --health-cmd "redis-cli ping" --health-interval 2s --health-retries 30
+    env:
+      DRIFTGUARD_REQUIRE_SERVICES: "1" # a missing database must fail, not skip
+      MLFLOW_DISABLE_AGENT_HINT: "1"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: constraints.txt
+      - run: pip install -c constraints.txt -e ".[dev]"
+      - run: ruff check .
+      - run: ruff format --check .
+      - run: pytest
+
+  image:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - run: docker compose -f compose.demo.yaml build
+      # Generates data, trains, starts the API and waits until it is healthy.
+      - run: docker compose -f compose.demo.yaml up --detach --wait --wait-timeout 600 api
+      - run: curl --fail http://127.0.0.1:8000/health
+      - if: failure()
+        run: docker compose -f compose.demo.yaml logs --tail 100

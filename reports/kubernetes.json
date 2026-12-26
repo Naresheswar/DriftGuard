@@ -1,0 +1,320 @@
+{
+  "dataset": "GENERATED DEMO DATA (results mean nothing)",
+  "measured_from": "due time",
+  "service_workers": 1,
+  "system": "Linux-6.18.40.1-microsoft-standard-WSL2+-x86_64-with-glibc2.41",
+  "cpus": 16,
+  "client_connections": 32,
+  "results": [
+    {
+      "target_rate": 150,
+      "silent_model": null,
+      "sent": 36000,
+      "new": 36000,
+      "repeated": 0,
+      "flag": 494,
+      "allow": 35506,
+      "seconds": 240.0059489769992,
+      "per_second": 149.99628198153553,
+      "p50_ms": 8.009829499314947,
+      "p95_ms": 79.53719413271409,
+      "p99_ms": 1081.032973149729
+    },
+    {
+      "target_rate": 150,
+      "silent_model": null,
+      "sent": 36000,
+      "new": 36000,
+      "repeated": 0,
+      "flag": 363,
+      "allow": 35637,
+      "seconds": 240.003187661001,
+      "per_second": 149.99800773833545,
+      "p50_ms": 9.748526667863189,
+      "p95_ms": 87.76598460035522,
+      "p99_ms": 1267.8777663409537
+    }
+  ],
+  "payments_sent_including_warm_up": 108000,
+  "payments_recorded": 108000,
+  "recorded_twice": 0,
+  "note": "The computer was also running model evaluations, so response times are not a fair measure and part of the scaling comes from that.",
+  "watch": [
+    {
+      "second": 0,
+      "ready": 2,
+      "wanted": 2,
+      "cpu_percent_of_request": null
+    },
+    {
+      "second": 16,
+      "ready": 2,
+      "wanted": 2,
+      "cpu_percent_of_request": null
+    },
+    {
+      "second": 36,
+      "ready": 2,
+      "wanted": 2,
+      "cpu_percent_of_request": 77
+    },
+    {
+      "second": 52,
+      "ready": 2,
+      "wanted": 2,
+      "cpu_percent_of_request": 75
+    },
+    {
+      "second": 71,
+      "ready": 2,
+      "wanted": 2,
+      "cpu_percent_of_request": 63
+    },
+    {
+      "second": 88,
+      "ready": 2,
+      "wanted": 2,
+      "cpu_percent_of_request": 75
+    },
+    {
+      "second": 107,
+      "ready": 2,
+      "wanted": 2,
+      "cpu_percent_of_request": 63
+    },
+    {
+      "second": 124,
+      "ready": 2,
+      "wanted": 2,
+      "cpu_percent_of_request": 77
+    },
+    {
+      "second": 143,
+      "ready": 2,
+      "wanted": 2,
+      "cpu_percent_of_request": 62
+    },
+    {
+      "second": 159,
+      "ready": 2,
+      "wanted": 2,
+      "cpu_percent_of_request": 73
+    },
+    {
+      "second": 179,
+      "ready": 2,
+      "wanted": 2,
+      "cpu_percent_of_request": 64
+    },
+    {
+      "second": 195,
+      "ready": 2,
+      "wanted": 2,
+      "cpu_percent_of_request": 67
+    },
+    {
+      "killed": "pod/api-6fd4c48d56-f992c"
+    },
+    {
+      "second": 215,
+      "ready": 2,
+      "wanted": 2,
+      "cpu_percent_of_request": 71
+    },
+    {
+      "second": 232,
+      "ready": 2,
+      "wanted": 2,
+      "cpu_percent_of_request": 71
+    },
+    {
+      "second": 251,
+      "ready": 2,
+      "wanted": 2,
+      "cpu_percent_of_request": 134
+    },
+    {
+      "second": 268,
+      "ready": 2,
+      "wanted": 2,
+      "cpu_percent_of_request": 71
+    },
+    {
+      "second": 287,
+      "ready": 2,
+      "wanted": 2,
+      "cpu_percent_of_request": 65
+    },
+    {
+      "second": 303,
+      "ready": 2,
+      "wanted": 2,
+      "cpu_percent_of_request": 71
+    },
+    {
+      "second": 323,
+      "ready": 2,
+      "wanted": 2,
+      "cpu_percent_of_request": 61
+    },
+    {
+      "second": 339,
+      "ready": 2,
+      "wanted": 2,
+      "cpu_percent_of_request": 68
+    },
+    {
+      "second": 359,
+      "ready": 2,
+      "wanted": 2,
+      "cpu_percent_of_request": 67
+    },
+    {
+      "second": 375,
+      "ready": 2,
+      "wanted": 2,
+      "cpu_percent_of_request": 67
+    },
+    {
+      "killed": "pod/api-6fd4c48d56-cp972"
+    },
+    {
+      "second": 395,
+      "ready": 2,
+      "wanted": 2,
+      "cpu_percent_of_request": 62
+    },
+    {
+      "second": 412,
+      "ready": 2,
+      "wanted": 2,
+      "cpu_percent_of_request": 110
+    },
+    {
+      "second": 431,
+      "ready": 2,
+      "wanted": 2,
+      "cpu_percent_of_request": 75
+    },
+    {
+      "second": 447,
+      "ready": 2,
+      "wanted": 2,
+      "cpu_percent_of_request": 69
+    },
+    {
+      "second": 467,
+      "ready": 2,
+      "wanted": 2,
+      "cpu_percent_of_request": 70
+    },
+    {
+      "second": 483,
+      "ready": 2,
+      "wanted": 2,
+      "cpu_percent_of_request": 70
+    },
+    {
+      "second": 500,
+      "ready": 2,
+      "wanted": 2,
+      "cpu_percent_of_request": 62
+    },
+    {
+      "second": 517,
+      "ready": 2,
+      "wanted": 2,
+      "cpu_percent_of_request": 71
+    },
+    {
+      "second": 535,
+      "ready": 2,
+      "wanted": 3,
+      "cpu_percent_of_request": 78
+    },
+    {
+      "second": 552,
+      "ready": 3,
+      "wanted": 3,
+      "cpu_percent_of_request": 76
+    },
+    {
+      "second": 570,
+      "ready": 3,
+      "wanted": 3,
+      "cpu_percent_of_request": 77
+    },
+    {
+      "second": 587,
+      "ready": 4,
+      "wanted": 4,
+      "cpu_percent_of_request": 83
+    },
+    {
+      "second": 603,
+      "ready": 4,
+      "wanted": 4,
+      "cpu_percent_of_request": 57
+    },
+    {
+      "second": 620,
+      "ready": 4,
+      "wanted": 4,
+      "cpu_percent_of_request": 42
+    },
+    {
+      "second": 637,
+      "ready": 4,
+      "wanted": 4,
+      "cpu_percent_of_request": 33
+    },
+    {
+      "second": 654,
+      "ready": 4,
+      "wanted": 4,
+      "cpu_percent_of_request": 40
+    },
+    {
+      "second": 671,
+      "ready": 4,
+      "wanted": 5,
+      "cpu_percent_of_request": 78
+    },
+    {
+      "second": 689,
+      "ready": 5,
+      "wanted": 6,
+      "cpu_percent_of_request": 102
+    },
+    {
+      "second": 707,
+      "ready": 6,
+      "wanted": 6,
+      "cpu_percent_of_request": 97
+    },
+    {
+      "second": 724,
+      "ready": 6,
+      "wanted": 6,
+      "cpu_percent_of_request": 92
+    },
+    {
+      "second": 741,
+      "ready": 6,
+      "wanted": 6,
+      "cpu_percent_of_request": 58
+    },
+    {
+      "second": 758,
+      "ready": 6,
+      "wanted": 6,
+      "cpu_percent_of_request": 29
+    },
+    {
+      "second": 774,
+      "ready": 6,
+      "wanted": 6,
+      "cpu_percent_of_request": 22
+    }
+  ]
+}

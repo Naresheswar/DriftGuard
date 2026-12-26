@@ -1,0 +1,36 @@
+# Extra settings for a WSL kernel without Docker bridge networking ("failed to create network").
+# Use: docker compose -f compose.yaml -f compose.hostnet.yaml up
+# The containers share WSL's network, so each server is told its port and to stay local.
+services:
+  postgres:
+    network_mode: host
+    ports: !reset []
+    command: ["postgres", "-c", "port=55432", "-c", "listen_addresses=127.0.0.1"]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U driftguard -h 127.0.0.1 -p 55432"]
+
+  redis:
+    network_mode: host
+    ports: !reset []
+    command: ["redis-server", "--save", "", "--appendonly", "no", "--port", "56379", "--bind", "127.0.0.1"]
+    healthcheck:
+      test: ["CMD", "redis-cli", "-p", "56379", "ping"]
+
+  pushgateway:
+    network_mode: host
+    ports: !reset []
+    command: ["--web.listen-address=127.0.0.1:9091"]
+
+  prometheus:
+    network_mode: host
+    ports: !reset []
+    extra_hosts: ["pushgateway:127.0.0.1"]
+    command: ["--config.file=/etc/prometheus/prometheus.yml", "--storage.tsdb.path=/prometheus", "--web.listen-address=127.0.0.1:9090"]
+
+  grafana:
+    network_mode: host
+    ports: !reset []
+    extra_hosts: ["prometheus:127.0.0.1"]
+    environment:
+      GF_SERVER_HTTP_ADDR: 127.0.0.1
+      POSTGRES_ADDRESS: 127.0.0.1:55432

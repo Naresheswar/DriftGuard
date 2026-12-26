@@ -1,0 +1,28 @@
+# compose.demo.yaml for a WSL kernel without Docker bridge networking:
+#   docker compose -f compose.demo.hostnet.yaml up --build
+name: driftguard-demo
+
+include:
+  - path: [compose.yaml, compose.hostnet.yaml]
+    env_file: infra/demo.env
+
+services:
+  api:
+    extends: { file: compose.demo.yaml, service: api }
+    build: { network: host }
+    network_mode: host
+    ports: !reset []
+    environment: &places
+      DRIFTGUARD_POSTGRES_URL: postgresql://driftguard:driftguard@127.0.0.1:55432/driftguard_demo
+      DRIFTGUARD_REDIS_URL: redis://127.0.0.1:56379/3
+      DRIFTGUARD_PUSHGATEWAY: 127.0.0.1:9091
+      DRIFTGUARD_API_URL: http://127.0.0.1:8000
+      DRIFTGUARD_HOST: 127.0.0.1
+
+  demo:
+    extends: { file: compose.demo.yaml, service: demo }
+    network_mode: host
+    environment: *places
+
+volumes:
+  demo-state:

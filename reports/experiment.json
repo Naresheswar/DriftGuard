@@ -1,0 +1,3404 @@
+{
+  "dataset": "IBM TabFormer (synthetic)",
+  "seeds": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "scenarios": {
+    "none (real stream)": {
+      "whole stream": {
+        "strategies": {
+          "never retrain": {
+            "frauds": {
+              "mean": 4833.0,
+              "min": 4833.0,
+              "max": 4833.0
+            },
+            "pr_auc": {
+              "mean": 0.01932751601015873,
+              "min": 0.018788147733649185,
+              "max": 0.019816843517680892
+            },
+            "recall_at_max_fpr": {
+              "mean": 0.18237119801365612,
+              "min": 0.17008069522036,
+              "max": 0.19180633147113593
+            },
+            "predicted_to_actual": {
+              "mean": 0.5888002011652748,
+              "min": 0.5611253134807175,
+              "max": 0.6238498705038177
+            },
+            "total_cost": {
+              "mean": 426476.25599999994,
+              "min": 407873.61,
+              "max": 451769.48
+            },
+            "cost_if_never_alerting": {
+              "mean": 410698.39999999997,
+              "min": 410698.39999999997,
+              "max": 410698.39999999997
+            },
+            "alerts": {
+              "mean": 10274.4,
+              "min": 5043.0,
+              "max": 17494.0
+            },
+            "frauds_caught": {
+              "mean": 316.8,
+              "min": 221.0,
+              "max": 420.0
+            },
+            "replacements": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "trainings": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "refusals": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "rejections": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            }
+          },
+          "on schedule": {
+            "frauds": {
+              "mean": 4833.0,
+              "min": 4833.0,
+              "max": 4833.0
+            },
+            "pr_auc": {
+              "mean": 0.17345030362446273,
+              "min": 0.17006196692481207,
+              "max": 0.17691300862683898
+            },
+            "recall_at_max_fpr": {
+              "mean": 0.5763707841920132,
+              "min": 0.5725222429133043,
+              "max": 0.5799710324849989
+            },
+            "predicted_to_actual": {
+              "mean": 0.9038994341704554,
+              "min": 0.8453195150442823,
+              "max": 0.942508784883176
+            },
+            "total_cost": {
+              "mean": 281804.21,
+              "min": 276905.80000000005,
+              "max": 288128.02999999997
+            },
+            "cost_if_never_alerting": {
+              "mean": 410698.39999999997,
+              "min": 410698.39999999997,
+              "max": 410698.39999999997
+            },
+            "alerts": {
+              "mean": 13437.2,
+              "min": 11189.0,
+              "max": 15233.0
+            },
+            "frauds_caught": {
+              "mean": 1867.0,
+              "min": 1756.0,
+              "max": 1967.0
+            },
+            "replacements": {
+              "mean": 12.0,
+              "min": 12.0,
+              "max": 12.0
+            },
+            "trainings": {
+              "mean": 12.0,
+              "min": 12.0,
+              "max": 12.0
+            },
+            "refusals": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "rejections": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            }
+          },
+          "on alert": {
+            "frauds": {
+              "mean": 4833.0,
+              "min": 4833.0,
+              "max": 4833.0
+            },
+            "pr_auc": {
+              "mean": 0.13189774588153635,
+              "min": 0.1114472119632962,
+              "max": 0.14409519411924251
+            },
+            "recall_at_max_fpr": {
+              "mean": 0.5665218290916615,
+              "min": 0.5394165114835506,
+              "max": 0.585143803020898
+            },
+            "predicted_to_actual": {
+              "mean": 0.7457368761933031,
+              "min": 0.6235096239838877,
+              "max": 0.8502799253291314
+            },
+            "total_cost": {
+              "mean": 301589.414,
+              "min": 277410.57,
+              "max": 326432.17000000004
+            },
+            "cost_if_never_alerting": {
+              "mean": 410698.39999999997,
+              "min": 410698.39999999997,
+              "max": 410698.39999999997
+            },
+            "alerts": {
+              "mean": 11677.0,
+              "min": 9605.0,
+              "max": 14712.0
+            },
+            "frauds_caught": {
+              "mean": 1640.0,
+              "min": 1457.0,
+              "max": 1972.0
+            },
+            "replacements": {
+              "mean": 8.8,
+              "min": 8.0,
+              "max": 10.0
+            },
+            "trainings": {
+              "mean": 8.8,
+              "min": 8.0,
+              "max": 10.0
+            },
+            "refusals": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "rejections": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            }
+          },
+          "on alert + rules": {
+            "frauds": {
+              "mean": 4833.0,
+              "min": 4833.0,
+              "max": 4833.0
+            },
+            "pr_auc": {
+              "mean": 0.11235217035904803,
+              "min": 0.10145199294862271,
+              "max": 0.12138209920060328
+            },
+            "recall_at_max_fpr": {
+              "mean": 0.48276432857438445,
+              "min": 0.47403269190978686,
+              "max": 0.49079246844609975
+            },
+            "predicted_to_actual": {
+              "mean": 0.9473800502344327,
+              "min": 0.749665330191678,
+              "max": 1.0777185897462427
+            },
+            "total_cost": {
+              "mean": 315721.41400000005,
+              "min": 300973.85,
+              "max": 329632.92000000004
+            },
+            "cost_if_never_alerting": {
+              "mean": 410698.39999999997,
+              "min": 410698.39999999997,
+              "max": 410698.39999999997
+            },
+            "alerts": {
+              "mean": 14757.0,
+              "min": 9554.0,
+              "max": 19885.0
+            },
+            "frauds_caught": {
+              "mean": 1600.4,
+              "min": 1467.0,
+              "max": 1744.0
+            },
+            "replacements": {
+              "mean": 2.2,
+              "min": 2.0,
+              "max": 3.0
+            },
+            "trainings": {
+              "mean": 13.8,
+              "min": 10.0,
+              "max": 18.0
+            },
+            "refusals": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "rejections": {
+              "mean": 11.0,
+              "min": 7.0,
+              "max": 16.0
+            }
+          }
+        },
+        "cost_differences": {
+          "on alert + rules against never retrain": {
+            "change": -110754.842,
+            "low": -132696.9088,
+            "high": -90240.76570000003,
+            "seeds_cheaper": 5,
+            "seeds": 5
+          },
+          "on alert + rules against on schedule": {
+            "change": 33917.204,
+            "low": 26138.27505,
+            "high": 41638.45334999999,
+            "seeds_cheaper": 0,
+            "seeds": 5
+          },
+          "on alert + rules against on alert": {
+            "change": 14132.000000000002,
+            "low": 5063.911299999999,
+            "high": 23242.5582,
+            "seeds_cheaper": 0,
+            "seeds": 5
+          },
+          "on schedule against never retrain": {
+            "change": -144672.046,
+            "low": -168053.36114999998,
+            "high": -121659.81635,
+            "seeds_cheaper": 5,
+            "seeds": 5
+          }
+        }
+      },
+      "before the change": {
+        "strategies": {
+          "never retrain": {
+            "frauds": {
+              "mean": 1402.0,
+              "min": 1402.0,
+              "max": 1402.0
+            },
+            "pr_auc": {
+              "mean": 0.0051252085513893535,
+              "min": 0.004899237094854745,
+              "max": 0.005310265721303908
+            },
+            "recall_at_max_fpr": {
+              "mean": 0.17004279600570613,
+              "min": 0.16119828815977175,
+              "max": 0.1783166904422254
+            },
+            "predicted_to_actual": {
+              "mean": 1.0866929352631247,
+              "min": 1.0331590554433114,
+              "max": 1.1537346687508612
+            },
+            "total_cost": {
+              "mean": 141599.096,
+              "min": 129985.54000000001,
+              "max": 157347.1
+            },
+            "cost_if_never_alerting": {
+              "mean": 121897.68999999999,
+              "min": 121897.69,
+              "max": 121897.69
+            },
+            "alerts": {
+              "mean": 5556.6,
+              "min": 2704.0,
+              "max": 9504.0
+            },
+            "frauds_caught": {
+              "mean": 72.8,
+              "min": 45.0,
+              "max": 105.0
+            },
+            "replacements": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "trainings": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "refusals": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "rejections": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            }
+          },
+          "on schedule": {
+            "frauds": {
+              "mean": 1402.0,
+              "min": 1402.0,
+              "max": 1402.0
+            },
+            "pr_auc": {
+              "mean": 0.030561994529812304,
+              "min": 0.02905305717331732,
+              "max": 0.03335775608269903
+            },
+            "recall_at_max_fpr": {
+              "mean": 0.418830242510699,
+              "min": 0.39942938659058486,
+              "max": 0.43366619115549215
+            },
+            "predicted_to_actual": {
+              "mean": 0.780454009436328,
+              "min": 0.7631435927054319,
+              "max": 0.8012460411841101
+            },
+            "total_cost": {
+              "mean": 119087.41200000001,
+              "min": 115310.70000000001,
+              "max": 123283.12000000001
+            },
+            "cost_if_never_alerting": {
+              "mean": 121897.68999999999,
+              "min": 121897.69,
+              "max": 121897.69
+            },
+            "alerts": {
+              "mean": 3576.0,
+              "min": 3085.0,
+              "max": 4154.0
+            },
+            "frauds_caught": {
+              "mean": 199.6,
+              "min": 171.0,
+              "max": 215.0
+            },
+            "replacements": {
+              "mean": 6.0,
+              "min": 6.0,
+              "max": 6.0
+            },
+            "trainings": {
+              "mean": 6.0,
+              "min": 6.0,
+              "max": 6.0
+            },
+            "refusals": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "rejections": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            }
+          },
+          "on alert": {
+            "frauds": {
+              "mean": 1402.0,
+              "min": 1402.0,
+              "max": 1402.0
+            },
+            "pr_auc": {
+              "mean": 0.03559480075901621,
+              "min": 0.03332956682272116,
+              "max": 0.040046501634254016
+            },
+            "recall_at_max_fpr": {
+              "mean": 0.4737517831669044,
+              "min": 0.4629101283880171,
+              "max": 0.48502139800285304
+            },
+            "predicted_to_actual": {
+              "mean": 1.0116468924819821,
+              "min": 0.9730628913420308,
+              "max": 1.0401009176458929
+            },
+            "total_cost": {
+              "mean": 118988.63399999999,
+              "min": 107855.0,
+              "max": 131804.36
+            },
+            "cost_if_never_alerting": {
+              "mean": 121897.68999999999,
+              "min": 121897.69,
+              "max": 121897.69
+            },
+            "alerts": {
+              "mean": 4834.2,
+              "min": 3045.0,
+              "max": 7293.0
+            },
+            "frauds_caught": {
+              "mean": 279.8,
+              "min": 249.0,
+              "max": 316.0
+            },
+            "replacements": {
+              "mean": 6.4,
+              "min": 6.0,
+              "max": 7.0
+            },
+            "trainings": {
+              "mean": 6.4,
+              "min": 6.0,
+              "max": 7.0
+            },
+            "refusals": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "rejections": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            }
+          },
+          "on alert + rules": {
+            "frauds": {
+              "mean": 1402.0,
+              "min": 1402.0,
+              "max": 1402.0
+            },
+            "pr_auc": {
+              "mean": 0.005438231012355035,
+              "min": 0.004899237094854745,
+              "max": 0.0066811286567641055
+            },
+            "recall_at_max_fpr": {
+              "mean": 0.17503566333808845,
+              "min": 0.16690442225392296,
+              "max": 0.1861626248216833
+            },
+            "predicted_to_actual": {
+              "mean": 1.0882597900992717,
+              "min": 1.0409933296240461,
+              "max": 1.1537346687508612
+            },
+            "total_cost": {
+              "mean": 141108.612,
+              "min": 127533.12,
+              "max": 157347.1
+            },
+            "cost_if_never_alerting": {
+              "mean": 121897.68999999999,
+              "min": 121897.69,
+              "max": 121897.69
+            },
+            "alerts": {
+              "mean": 5576.4,
+              "min": 2803.0,
+              "max": 9504.0
+            },
+            "frauds_caught": {
+              "mean": 78.0,
+              "min": 68.0,
+              "max": 105.0
+            },
+            "replacements": {
+              "mean": 0.2,
+              "min": 0.0,
+              "max": 1.0
+            },
+            "trainings": {
+              "mean": 7.8,
+              "min": 7.0,
+              "max": 8.0
+            },
+            "refusals": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "rejections": {
+              "mean": 6.8,
+              "min": 6.0,
+              "max": 7.0
+            }
+          }
+        },
+        "cost_differences": {
+          "on alert + rules against never retrain": {
+            "change": -490.48400000000004,
+            "low": -997.8940499999999,
+            "high": -109.1548000000001,
+            "seeds_cheaper": 1,
+            "seeds": 5
+          },
+          "on alert + rules against on schedule": {
+            "change": 22021.2,
+            "low": 16858.093950000002,
+            "high": 27488.287849999997,
+            "seeds_cheaper": 0,
+            "seeds": 5
+          },
+          "on alert + rules against on alert": {
+            "change": 22119.978000000003,
+            "low": 16707.999350000002,
+            "high": 28272.576950000002,
+            "seeds_cheaper": 0,
+            "seeds": 5
+          },
+          "on schedule against never retrain": {
+            "change": -22511.684,
+            "low": -28043.001650000002,
+            "high": -17260.157450000002,
+            "seeds_cheaper": 5,
+            "seeds": 5
+          }
+        }
+      },
+      "after the change": {
+        "strategies": {
+          "never retrain": {
+            "frauds": {
+              "mean": 3431.0,
+              "min": 3431.0,
+              "max": 3431.0
+            },
+            "pr_auc": {
+              "mean": 0.031292277247641706,
+              "min": 0.030672433173021492,
+              "max": 0.03218729043060592
+            },
+            "recall_at_max_fpr": {
+              "mean": 0.18921597201981932,
+              "min": 0.1740017487612941,
+              "max": 0.19935878752550276
+            },
+            "predicted_to_actual": {
+              "mean": 0.3853476761856228,
+              "min": 0.3682394766309487,
+              "max": 0.4073245172125454
+            },
+            "total_cost": {
+              "mean": 284877.16000000003,
+              "min": 277888.07000000007,
+              "max": 294422.38
+            },
+            "cost_if_never_alerting": {
+              "mean": 288800.70999999996,
+              "min": 288800.70999999996,
+              "max": 288800.70999999996
+            },
+            "alerts": {
+              "mean": 4717.8,
+              "min": 2339.0,
+              "max": 7990.0
+            },
+            "frauds_caught": {
+              "mean": 244.0,
+              "min": 176.0,
+              "max": 315.0
+            },
+            "replacements": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "trainings": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "refusals": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "rejections": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            }
+          },
+          "on schedule": {
+            "frauds": {
+              "mean": 3431.0,
+              "min": 3431.0,
+              "max": 3431.0
+            },
+            "pr_auc": {
+              "mean": 0.26856998881890637,
+              "min": 0.26114181139309767,
+              "max": 0.2734403235104669
+            },
+            "recall_at_max_fpr": {
+              "mean": 0.6279801807053337,
+              "min": 0.6248907024191198,
+              "max": 0.6321772078111337
+            },
+            "predicted_to_actual": {
+              "mean": 0.9543425951955926,
+              "min": 0.8685720400243531,
+              "max": 1.0002325874672888
+            },
+            "total_cost": {
+              "mean": 162716.798,
+              "min": 161595.1,
+              "max": 164844.91
+            },
+            "cost_if_never_alerting": {
+              "mean": 288800.70999999996,
+              "min": 288800.70999999996,
+              "max": 288800.70999999996
+            },
+            "alerts": {
+              "mean": 9861.2,
+              "min": 8083.0,
+              "max": 11636.0
+            },
+            "frauds_caught": {
+              "mean": 1667.4,
+              "min": 1585.0,
+              "max": 1752.0
+            },
+            "replacements": {
+              "mean": 6.0,
+              "min": 6.0,
+              "max": 6.0
+            },
+            "trainings": {
+              "mean": 6.0,
+              "min": 6.0,
+              "max": 6.0
+            },
+            "refusals": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "rejections": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            }
+          },
+          "on alert": {
+            "frauds": {
+              "mean": 3431.0,
+              "min": 3431.0,
+              "max": 3431.0
+            },
+            "pr_auc": {
+              "mean": 0.23265688825128547,
+              "min": 0.22174012792248432,
+              "max": 0.24267254576266684
+            },
+            "recall_at_max_fpr": {
+              "mean": 0.5904401049256777,
+              "min": 0.5607694549693967,
+              "max": 0.6158554357330225
+            },
+            "predicted_to_actual": {
+              "mean": 0.6370788048331374,
+              "min": 0.45327908078536483,
+              "max": 0.7792050883855357
+            },
+            "total_cost": {
+              "mean": 182600.77999999997,
+              "min": 164968.06,
+              "max": 194627.81
+            },
+            "cost_if_never_alerting": {
+              "mean": 288800.70999999996,
+              "min": 288800.70999999996,
+              "max": 288800.70999999996
+            },
+            "alerts": {
+              "mean": 6842.8,
+              "min": 4636.0,
+              "max": 9892.0
+            },
+            "frauds_caught": {
+              "mean": 1360.2,
+              "min": 1171.0,
+              "max": 1656.0
+            },
+            "replacements": {
+              "mean": 2.4,
+              "min": 1.0,
+              "max": 4.0
+            },
+            "trainings": {
+              "mean": 2.4,
+              "min": 1.0,
+              "max": 4.0
+            },
+            "refusals": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "rejections": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            }
+          },
+          "on alert + rules": {
+            "frauds": {
+              "mean": 3431.0,
+              "min": 3431.0,
+              "max": 3431.0
+            },
+            "pr_auc": {
+              "mean": 0.23586819682248633,
+              "min": 0.2272330441555293,
+              "max": 0.24528814249559602
+            },
+            "recall_at_max_fpr": {
+              "mean": 0.5870591664237832,
+              "min": 0.5692218012241329,
+              "max": 0.6006995045176333
+            },
+            "predicted_to_actual": {
+              "mean": 0.8898127534432627,
+              "min": 0.6306207789809,
+              "max": 1.0576864966013666
+            },
+            "total_cost": {
+              "mean": 174612.80200000003,
+              "min": 170238.16,
+              "max": 180401.13
+            },
+            "cost_if_never_alerting": {
+              "mean": 288800.70999999996,
+              "min": 288800.70999999996,
+              "max": 288800.70999999996
+            },
+            "alerts": {
+              "mean": 9180.6,
+              "min": 6751.0,
+              "max": 12745.0
+            },
+            "frauds_caught": {
+              "mean": 1522.4,
+              "min": 1399.0,
+              "max": 1671.0
+            },
+            "replacements": {
+              "mean": 2.0,
+              "min": 1.0,
+              "max": 3.0
+            },
+            "trainings": {
+              "mean": 6.0,
+              "min": 3.0,
+              "max": 10.0
+            },
+            "refusals": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "rejections": {
+              "mean": 4.2,
+              "min": 1.0,
+              "max": 9.0
+            }
+          }
+        },
+        "cost_differences": {
+          "on alert + rules against never retrain": {
+            "change": -110264.35800000001,
+            "low": -132045.58945,
+            "high": -89665.40145000002,
+            "seeds_cheaper": 5,
+            "seeds": 5
+          },
+          "on alert + rules against on schedule": {
+            "change": 11896.003999999999,
+            "low": 6684.280199999999,
+            "high": 17046.2628,
+            "seeds_cheaper": 0,
+            "seeds": 5
+          },
+          "on alert + rules against on alert": {
+            "change": -7987.978,
+            "low": -14983.664299999999,
+            "high": -1393.5139499999989,
+            "seeds_cheaper": 3,
+            "seeds": 5
+          },
+          "on schedule against never retrain": {
+            "change": -122160.362,
+            "low": -145654.43115,
+            "high": -100369.87375000001,
+            "seeds_cheaper": 5,
+            "seeds": 5
+          }
+        }
+      }
+    },
+    "sudden (simulated)": {
+      "whole stream": {
+        "strategies": {
+          "never retrain": {
+            "frauds": {
+              "mean": 4833.0,
+              "min": 4833.0,
+              "max": 4833.0
+            },
+            "pr_auc": {
+              "mean": 0.37689683407108576,
+              "min": 0.3722557553480515,
+              "max": 0.38182091535353463
+            },
+            "recall_at_max_fpr": {
+              "mean": 0.6351334574798262,
+              "min": 0.6294227188081937,
+              "max": 0.638733705772812
+            },
+            "predicted_to_actual": {
+              "mean": 0.8717613619717113,
+              "min": 0.8359624653966756,
+              "max": 0.9164418533932122
+            },
+            "total_cost": {
+              "mean": 231384.44,
+              "min": 218630.15,
+              "max": 252122.13
+            },
+            "cost_if_never_alerting": {
+              "mean": 410698.39999999997,
+              "min": 410698.39999999997,
+              "max": 410698.39999999997
+            },
+            "alerts": {
+              "mean": 12261.0,
+              "min": 6956.0,
+              "max": 19585.0
+            },
+            "frauds_caught": {
+              "mean": 2303.4,
+              "min": 2134.0,
+              "max": 2511.0
+            },
+            "replacements": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "trainings": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "refusals": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "rejections": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            }
+          },
+          "on schedule": {
+            "frauds": {
+              "mean": 4833.0,
+              "min": 4833.0,
+              "max": 4833.0
+            },
+            "pr_auc": {
+              "mean": 0.5103004438160996,
+              "min": 0.5037576709527396,
+              "max": 0.5168543918941443
+            },
+            "recall_at_max_fpr": {
+              "mean": 0.7420235878336436,
+              "min": 0.7330850403476101,
+              "max": 0.7469480653838195
+            },
+            "predicted_to_actual": {
+              "mean": 0.9190075404563103,
+              "min": 0.8881547547704784,
+              "max": 0.9382907687356518
+            },
+            "total_cost": {
+              "mean": 196262.208,
+              "min": 192009.07,
+              "max": 199477.49
+            },
+            "cost_if_never_alerting": {
+              "mean": 410698.39999999997,
+              "min": 410698.39999999997,
+              "max": 410698.39999999997
+            },
+            "alerts": {
+              "mean": 10332.6,
+              "min": 9097.0,
+              "max": 11673.0
+            },
+            "frauds_caught": {
+              "mean": 2756.8,
+              "min": 2656.0,
+              "max": 2805.0
+            },
+            "replacements": {
+              "mean": 12.0,
+              "min": 12.0,
+              "max": 12.0
+            },
+            "trainings": {
+              "mean": 12.0,
+              "min": 12.0,
+              "max": 12.0
+            },
+            "refusals": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "rejections": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            }
+          },
+          "on alert": {
+            "frauds": {
+              "mean": 4833.0,
+              "min": 4833.0,
+              "max": 4833.0
+            },
+            "pr_auc": {
+              "mean": 0.20922844361939444,
+              "min": 0.10418839940550824,
+              "max": 0.36500554892130327
+            },
+            "recall_at_max_fpr": {
+              "mean": 0.5699565487274985,
+              "min": 0.5013449203393338,
+              "max": 0.6722532588454376
+            },
+            "predicted_to_actual": {
+              "mean": 0.6590996211015516,
+              "min": 0.6065930800498399,
+              "max": 0.7810502963788684
+            },
+            "total_cost": {
+              "mean": 269776.542,
+              "min": 240448.94,
+              "max": 315349.43000000005
+            },
+            "cost_if_never_alerting": {
+              "mean": 410698.39999999997,
+              "min": 410698.39999999997,
+              "max": 410698.39999999997
+            },
+            "alerts": {
+              "mean": 10335.0,
+              "min": 8085.0,
+              "max": 14663.0
+            },
+            "frauds_caught": {
+              "mean": 1697.2,
+              "min": 1305.0,
+              "max": 2172.0
+            },
+            "replacements": {
+              "mean": 6.6,
+              "min": 6.0,
+              "max": 8.0
+            },
+            "trainings": {
+              "mean": 6.6,
+              "min": 6.0,
+              "max": 8.0
+            },
+            "refusals": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "rejections": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            }
+          },
+          "on alert + rules": {
+            "frauds": {
+              "mean": 4833.0,
+              "min": 4833.0,
+              "max": 4833.0
+            },
+            "pr_auc": {
+              "mean": 0.4228911132641828,
+              "min": 0.32283500226454487,
+              "max": 0.45189185678336297
+            },
+            "recall_at_max_fpr": {
+              "mean": 0.6417132216014897,
+              "min": 0.5574177529484792,
+              "max": 0.6670804883095386
+            },
+            "predicted_to_actual": {
+              "mean": 0.9462915221523911,
+              "min": 0.8253870111372037,
+              "max": 1.0653407003300077
+            },
+            "total_cost": {
+              "mean": 222853.76200000002,
+              "min": 205107.31,
+              "max": 242517.49
+            },
+            "cost_if_never_alerting": {
+              "mean": 410698.39999999997,
+              "min": 410698.39999999997,
+              "max": 410698.39999999997
+            },
+            "alerts": {
+              "mean": 12166.6,
+              "min": 7966.0,
+              "max": 18888.0
+            },
+            "frauds_caught": {
+              "mean": 2473.8,
+              "min": 1931.0,
+              "max": 2694.0
+            },
+            "replacements": {
+              "mean": 1.6,
+              "min": 1.0,
+              "max": 2.0
+            },
+            "trainings": {
+              "mean": 13.4,
+              "min": 8.0,
+              "max": 16.0
+            },
+            "refusals": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "rejections": {
+              "mean": 11.8,
+              "min": 6.0,
+              "max": 15.0
+            }
+          }
+        },
+        "cost_differences": {
+          "on alert + rules against never retrain": {
+            "change": -8530.678,
+            "low": -15392.84965,
+            "high": -1891.2184500000033,
+            "seeds_cheaper": 4,
+            "seeds": 5
+          },
+          "on alert + rules against on schedule": {
+            "change": 26591.554,
+            "low": 19386.339050000002,
+            "high": 34617.20384999997,
+            "seeds_cheaper": 0,
+            "seeds": 5
+          },
+          "on alert + rules against on alert": {
+            "change": -46922.78,
+            "low": -58668.447499999995,
+            "high": -35638.162449999996,
+            "seeds_cheaper": 5,
+            "seeds": 5
+          },
+          "on schedule against never retrain": {
+            "change": -35122.232,
+            "low": -46449.16775,
+            "high": -24538.847650000007,
+            "seeds_cheaper": 5,
+            "seeds": 5
+          }
+        }
+      },
+      "before the change": {
+        "strategies": {
+          "never retrain": {
+            "frauds": {
+              "mean": 1402.0,
+              "min": 1402.0,
+              "max": 1402.0
+            },
+            "pr_auc": {
+              "mean": 0.0051252085513893535,
+              "min": 0.004899237094854745,
+              "max": 0.005310265721303908
+            },
+            "recall_at_max_fpr": {
+              "mean": 0.17004279600570613,
+              "min": 0.16119828815977175,
+              "max": 0.1783166904422254
+            },
+            "predicted_to_actual": {
+              "mean": 1.0866929352631247,
+              "min": 1.0331590554433114,
+              "max": 1.1537346687508612
+            },
+            "total_cost": {
+              "mean": 141599.096,
+              "min": 129985.54000000001,
+              "max": 157347.1
+            },
+            "cost_if_never_alerting": {
+              "mean": 121897.68999999999,
+              "min": 121897.69,
+              "max": 121897.69
+            },
+            "alerts": {
+              "mean": 5556.6,
+              "min": 2704.0,
+              "max": 9504.0
+            },
+            "frauds_caught": {
+              "mean": 72.8,
+              "min": 45.0,
+              "max": 105.0
+            },
+            "replacements": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "trainings": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "refusals": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "rejections": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            }
+          },
+          "on schedule": {
+            "frauds": {
+              "mean": 1402.0,
+              "min": 1402.0,
+              "max": 1402.0
+            },
+            "pr_auc": {
+              "mean": 0.030561994529812304,
+              "min": 0.02905305717331732,
+              "max": 0.03335775608269903
+            },
+            "recall_at_max_fpr": {
+              "mean": 0.418830242510699,
+              "min": 0.39942938659058486,
+              "max": 0.43366619115549215
+            },
+            "predicted_to_actual": {
+              "mean": 0.780454009436328,
+              "min": 0.7631435927054319,
+              "max": 0.8012460411841101
+            },
+            "total_cost": {
+              "mean": 119087.41200000001,
+              "min": 115310.70000000001,
+              "max": 123283.12000000001
+            },
+            "cost_if_never_alerting": {
+              "mean": 121897.68999999999,
+              "min": 121897.69,
+              "max": 121897.69
+            },
+            "alerts": {
+              "mean": 3576.0,
+              "min": 3085.0,
+              "max": 4154.0
+            },
+            "frauds_caught": {
+              "mean": 199.6,
+              "min": 171.0,
+              "max": 215.0
+            },
+            "replacements": {
+              "mean": 6.0,
+              "min": 6.0,
+              "max": 6.0
+            },
+            "trainings": {
+              "mean": 6.0,
+              "min": 6.0,
+              "max": 6.0
+            },
+            "refusals": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "rejections": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            }
+          },
+          "on alert": {
+            "frauds": {
+              "mean": 1402.0,
+              "min": 1402.0,
+              "max": 1402.0
+            },
+            "pr_auc": {
+              "mean": 0.03559480075901621,
+              "min": 0.03332956682272116,
+              "max": 0.040046501634254016
+            },
+            "recall_at_max_fpr": {
+              "mean": 0.4737517831669044,
+              "min": 0.4629101283880171,
+              "max": 0.48502139800285304
+            },
+            "predicted_to_actual": {
+              "mean": 1.0116468924819821,
+              "min": 0.9730628913420308,
+              "max": 1.0401009176458929
+            },
+            "total_cost": {
+              "mean": 118988.63399999999,
+              "min": 107855.0,
+              "max": 131804.36
+            },
+            "cost_if_never_alerting": {
+              "mean": 121897.68999999999,
+              "min": 121897.69,
+              "max": 121897.69
+            },
+            "alerts": {
+              "mean": 4834.2,
+              "min": 3045.0,
+              "max": 7293.0
+            },
+            "frauds_caught": {
+              "mean": 279.8,
+              "min": 249.0,
+              "max": 316.0
+            },
+            "replacements": {
+              "mean": 6.4,
+              "min": 6.0,
+              "max": 7.0
+            },
+            "trainings": {
+              "mean": 6.4,
+              "min": 6.0,
+              "max": 7.0
+            },
+            "refusals": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "rejections": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            }
+          },
+          "on alert + rules": {
+            "frauds": {
+              "mean": 1402.0,
+              "min": 1402.0,
+              "max": 1402.0
+            },
+            "pr_auc": {
+              "mean": 0.005438231012355035,
+              "min": 0.004899237094854745,
+              "max": 0.0066811286567641055
+            },
+            "recall_at_max_fpr": {
+              "mean": 0.17503566333808845,
+              "min": 0.16690442225392296,
+              "max": 0.1861626248216833
+            },
+            "predicted_to_actual": {
+              "mean": 1.0882597900992717,
+              "min": 1.0409933296240461,
+              "max": 1.1537346687508612
+            },
+            "total_cost": {
+              "mean": 141108.612,
+              "min": 127533.12,
+              "max": 157347.1
+            },
+            "cost_if_never_alerting": {
+              "mean": 121897.68999999999,
+              "min": 121897.69,
+              "max": 121897.69
+            },
+            "alerts": {
+              "mean": 5576.4,
+              "min": 2803.0,
+              "max": 9504.0
+            },
+            "frauds_caught": {
+              "mean": 78.0,
+              "min": 68.0,
+              "max": 105.0
+            },
+            "replacements": {
+              "mean": 0.2,
+              "min": 0.0,
+              "max": 1.0
+            },
+            "trainings": {
+              "mean": 7.8,
+              "min": 7.0,
+              "max": 8.0
+            },
+            "refusals": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "rejections": {
+              "mean": 6.8,
+              "min": 6.0,
+              "max": 7.0
+            }
+          }
+        },
+        "cost_differences": {
+          "on alert + rules against never retrain": {
+            "change": -490.48400000000004,
+            "low": -997.8940499999999,
+            "high": -109.1548000000001,
+            "seeds_cheaper": 1,
+            "seeds": 5
+          },
+          "on alert + rules against on schedule": {
+            "change": 22021.2,
+            "low": 16858.093950000002,
+            "high": 27488.287849999997,
+            "seeds_cheaper": 0,
+            "seeds": 5
+          },
+          "on alert + rules against on alert": {
+            "change": 22119.978000000003,
+            "low": 16707.999350000002,
+            "high": 28272.576950000002,
+            "seeds_cheaper": 0,
+            "seeds": 5
+          },
+          "on schedule against never retrain": {
+            "change": -22511.684,
+            "low": -28043.001650000002,
+            "high": -17260.157450000002,
+            "seeds_cheaper": 5,
+            "seeds": 5
+          }
+        }
+      },
+      "after the change": {
+        "strategies": {
+          "never retrain": {
+            "frauds": {
+              "mean": 3431.0,
+              "min": 3431.0,
+              "max": 3431.0
+            },
+            "pr_auc": {
+              "mean": 0.5939719830459612,
+              "min": 0.5878035423030396,
+              "max": 0.6023556492513698
+            },
+            "recall_at_max_fpr": {
+              "mean": 0.8274555523171087,
+              "min": 0.8227921888662197,
+              "max": 0.8353249781404838
+            },
+            "predicted_to_actual": {
+              "mean": 0.783934470174987,
+              "min": 0.755382570542294,
+              "max": 0.8194775493619022
+            },
+            "total_cost": {
+              "mean": 89785.344,
+              "min": 85825.94,
+              "max": 94775.03
+            },
+            "cost_if_never_alerting": {
+              "mean": 288800.70999999996,
+              "min": 288800.70999999996,
+              "max": 288800.70999999996
+            },
+            "alerts": {
+              "mean": 6704.4,
+              "min": 4252.0,
+              "max": 10081.0
+            },
+            "frauds_caught": {
+              "mean": 2230.6,
+              "min": 2089.0,
+              "max": 2406.0
+            },
+            "replacements": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "trainings": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "refusals": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "rejections": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            }
+          },
+          "on schedule": {
+            "frauds": {
+              "mean": 3431.0,
+              "min": 3431.0,
+              "max": 3431.0
+            },
+            "pr_auc": {
+              "mean": 0.7140000483548343,
+              "min": 0.7082637931690623,
+              "max": 0.7242488605149652
+            },
+            "recall_at_max_fpr": {
+              "mean": 0.8772369571553483,
+              "min": 0.8723404255319149,
+              "max": 0.8828329932964151
+            },
+            "predicted_to_actual": {
+              "mean": 0.9756242849885209,
+              "min": 0.9289109247800238,
+              "max": 1.0034942257174626
+            },
+            "total_cost": {
+              "mean": 77174.796,
+              "min": 73103.14,
+              "max": 80658.51000000001
+            },
+            "cost_if_never_alerting": {
+              "mean": 288800.70999999996,
+              "min": 288800.70999999996,
+              "max": 288800.70999999996
+            },
+            "alerts": {
+              "mean": 6756.6,
+              "min": 5991.0,
+              "max": 7735.0
+            },
+            "frauds_caught": {
+              "mean": 2557.2,
+              "min": 2485.0,
+              "max": 2608.0
+            },
+            "replacements": {
+              "mean": 6.0,
+              "min": 6.0,
+              "max": 6.0
+            },
+            "trainings": {
+              "mean": 6.0,
+              "min": 6.0,
+              "max": 6.0
+            },
+            "refusals": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "rejections": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            }
+          },
+          "on alert": {
+            "frauds": {
+              "mean": 3431.0,
+              "min": 3431.0,
+              "max": 3431.0
+            },
+            "pr_auc": {
+              "mean": 0.34790939491990003,
+              "min": 0.215436275695022,
+              "max": 0.539084594883151
+            },
+            "recall_at_max_fpr": {
+              "mean": 0.604663363450889,
+              "min": 0.5077236957155349,
+              "max": 0.7429320897697465
+            },
+            "predicted_to_actual": {
+              "mean": 0.515039208838257,
+              "min": 0.43309381380484985,
+              "max": 0.7025887230362994
+            },
+            "total_cost": {
+              "mean": 150787.908,
+              "min": 122090.23,
+              "max": 183545.07
+            },
+            "cost_if_never_alerting": {
+              "mean": 288800.70999999996,
+              "min": 288800.70999999996,
+              "max": 288800.70999999996
+            },
+            "alerts": {
+              "mean": 5500.8,
+              "min": 3248.0,
+              "max": 9843.0
+            },
+            "frauds_caught": {
+              "mean": 1417.4,
+              "min": 1019.0,
+              "max": 1910.0
+            },
+            "replacements": {
+              "mean": 0.2,
+              "min": 0.0,
+              "max": 1.0
+            },
+            "trainings": {
+              "mean": 0.2,
+              "min": 0.0,
+              "max": 1.0
+            },
+            "refusals": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "rejections": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            }
+          },
+          "on alert + rules": {
+            "frauds": {
+              "mean": 3431.0,
+              "min": 3431.0,
+              "max": 3431.0
+            },
+            "pr_auc": {
+              "mean": 0.6556135759304004,
+              "min": 0.5060295949217535,
+              "max": 0.7006921996582818
+            },
+            "recall_at_max_fpr": {
+              "mean": 0.8275138443602448,
+              "min": 0.7047508015155931,
+              "max": 0.8665112212183037
+            },
+            "predicted_to_actual": {
+              "mean": 0.8882794231545692,
+              "min": 0.7372844000854539,
+              "max": 1.0292205185386827
+            },
+            "total_cost": {
+              "mean": 81745.15,
+              "min": 66462.16,
+              "max": 114925.16
+            },
+            "cost_if_never_alerting": {
+              "mean": 288800.70999999996,
+              "min": 288800.70999999996,
+              "max": 288800.70999999996
+            },
+            "alerts": {
+              "mean": 6590.2,
+              "min": 5163.0,
+              "max": 9384.0
+            },
+            "frauds_caught": {
+              "mean": 2395.8,
+              "min": 1860.0,
+              "max": 2589.0
+            },
+            "replacements": {
+              "mean": 1.4,
+              "min": 1.0,
+              "max": 2.0
+            },
+            "trainings": {
+              "mean": 5.6,
+              "min": 1.0,
+              "max": 8.0
+            },
+            "refusals": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "rejections": {
+              "mean": 5.0,
+              "min": 0.0,
+              "max": 8.0
+            }
+          }
+        },
+        "cost_differences": {
+          "on alert + rules against never retrain": {
+            "change": -8040.194,
+            "low": -14866.415300000002,
+            "high": -1416.2017500000022,
+            "seeds_cheaper": 4,
+            "seeds": 5
+          },
+          "on alert + rules against on schedule": {
+            "change": 4570.354,
+            "low": -165.6390000000006,
+            "high": 10100.460700000001,
+            "seeds_cheaper": 3,
+            "seeds": 5
+          },
+          "on alert + rules against on alert": {
+            "change": -69042.758,
+            "low": -79327.50060000001,
+            "high": -59359.18245,
+            "seeds_cheaper": 5,
+            "seeds": 5
+          },
+          "on schedule against never retrain": {
+            "change": -12610.547999999999,
+            "low": -21732.25245,
+            "high": -3763.654499999999,
+            "seeds_cheaper": 5,
+            "seeds": 5
+          }
+        }
+      }
+    },
+    "gradual (simulated)": {
+      "whole stream": {
+        "strategies": {
+          "never retrain": {
+            "frauds": {
+              "mean": 4833.0,
+              "min": 4833.0,
+              "max": 4833.0
+            },
+            "pr_auc": {
+              "mean": 0.30328559075743594,
+              "min": 0.3001132216293831,
+              "max": 0.30672893731052797
+            },
+            "recall_at_max_fpr": {
+              "mean": 0.5536519759983447,
+              "min": 0.5462445685909373,
+              "max": 0.5580384854127871
+            },
+            "predicted_to_actual": {
+              "mean": 0.8175917727109212,
+              "min": 0.7831632739648811,
+              "max": 0.8603542707562096
+            },
+            "total_cost": {
+              "mean": 266834.98199999996,
+              "min": 253247.73,
+              "max": 287939.80999999994
+            },
+            "cost_if_never_alerting": {
+              "mean": 410698.39999999997,
+              "min": 410698.39999999997,
+              "max": 410698.39999999997
+            },
+            "alerts": {
+              "mean": 11885.8,
+              "min": 6590.0,
+              "max": 19193.0
+            },
+            "frauds_caught": {
+              "mean": 1928.2,
+              "min": 1768.0,
+              "max": 2119.0
+            },
+            "replacements": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "trainings": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "refusals": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "rejections": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            }
+          },
+          "on schedule": {
+            "frauds": {
+              "mean": 4833.0,
+              "min": 4833.0,
+              "max": 4833.0
+            },
+            "pr_auc": {
+              "mean": 0.42326158281924675,
+              "min": 0.41979343043672745,
+              "max": 0.42673822982099924
+            },
+            "recall_at_max_fpr": {
+              "mean": 0.6943927167390855,
+              "min": 0.6838402648458515,
+              "max": 0.7012207738464722
+            },
+            "predicted_to_actual": {
+              "mean": 0.9137967504332835,
+              "min": 0.8764677397215517,
+              "max": 0.9425093191748978
+            },
+            "total_cost": {
+              "mean": 223578.8,
+              "min": 220236.38999999998,
+              "max": 229099.11
+            },
+            "cost_if_never_alerting": {
+              "mean": 410698.39999999997,
+              "min": 410698.39999999997,
+              "max": 410698.39999999997
+            },
+            "alerts": {
+              "mean": 11653.2,
+              "min": 10561.0,
+              "max": 12291.0
+            },
+            "frauds_caught": {
+              "mean": 2520.0,
+              "min": 2456.0,
+              "max": 2573.0
+            },
+            "replacements": {
+              "mean": 12.0,
+              "min": 12.0,
+              "max": 12.0
+            },
+            "trainings": {
+              "mean": 12.0,
+              "min": 12.0,
+              "max": 12.0
+            },
+            "refusals": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "rejections": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            }
+          },
+          "on alert": {
+            "frauds": {
+              "mean": 4833.0,
+              "min": 4833.0,
+              "max": 4833.0
+            },
+            "pr_auc": {
+              "mean": 0.19597687458181115,
+              "min": 0.10838695379308837,
+              "max": 0.3225169545971357
+            },
+            "recall_at_max_fpr": {
+              "mean": 0.5742602938133665,
+              "min": 0.5135526588040554,
+              "max": 0.6705979722739499
+            },
+            "predicted_to_actual": {
+              "mean": 0.6700797173492875,
+              "min": 0.599432042603864,
+              "max": 0.8554963274584583
+            },
+            "total_cost": {
+              "mean": 276819.44,
+              "min": 250992.88999999998,
+              "max": 315614.80000000005
+            },
+            "cost_if_never_alerting": {
+              "mean": 410698.39999999997,
+              "min": 410698.39999999997,
+              "max": 410698.39999999997
+            },
+            "alerts": {
+              "mean": 10420.4,
+              "min": 8050.0,
+              "max": 14674.0
+            },
+            "frauds_caught": {
+              "mean": 1696.8,
+              "min": 1364.0,
+              "max": 2143.0
+            },
+            "replacements": {
+              "mean": 6.6,
+              "min": 6.0,
+              "max": 8.0
+            },
+            "trainings": {
+              "mean": 6.6,
+              "min": 6.0,
+              "max": 8.0
+            },
+            "refusals": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "rejections": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            }
+          },
+          "on alert + rules": {
+            "frauds": {
+              "mean": 4833.0,
+              "min": 4833.0,
+              "max": 4833.0
+            },
+            "pr_auc": {
+              "mean": 0.2692278399009652,
+              "min": 0.23664414852446114,
+              "max": 0.30057239048073
+            },
+            "recall_at_max_fpr": {
+              "mean": 0.5493068487481895,
+              "min": 0.5220360024829298,
+              "max": 0.5661080074487895
+            },
+            "predicted_to_actual": {
+              "mean": 0.990994352958273,
+              "min": 0.912367907042121,
+              "max": 1.0912869038525161
+            },
+            "total_cost": {
+              "mean": 278604.668,
+              "min": 250038.0,
+              "max": 302066.9
+            },
+            "cost_if_never_alerting": {
+              "mean": 410698.39999999997,
+              "min": 410698.39999999997,
+              "max": 410698.39999999997
+            },
+            "alerts": {
+              "mean": 14733.8,
+              "min": 11192.0,
+              "max": 19248.0
+            },
+            "frauds_caught": {
+              "mean": 2062.6,
+              "min": 1907.0,
+              "max": 2215.0
+            },
+            "replacements": {
+              "mean": 3.2,
+              "min": 2.0,
+              "max": 4.0
+            },
+            "trainings": {
+              "mean": 11.2,
+              "min": 8.0,
+              "max": 12.0
+            },
+            "refusals": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "rejections": {
+              "mean": 8.0,
+              "min": 6.0,
+              "max": 9.0
+            }
+          }
+        },
+        "cost_differences": {
+          "on alert + rules against never retrain": {
+            "change": 11769.686000000002,
+            "low": 1392.3079000000037,
+            "high": 22482.905700000003,
+            "seeds_cheaper": 1,
+            "seeds": 5
+          },
+          "on alert + rules against on schedule": {
+            "change": 55025.868,
+            "low": 46467.06925,
+            "high": 63844.11809999997,
+            "seeds_cheaper": 0,
+            "seeds": 5
+          },
+          "on alert + rules against on alert": {
+            "change": 1785.2280000000037,
+            "low": -8232.924849999998,
+            "high": 11808.410800000003,
+            "seeds_cheaper": 2,
+            "seeds": 5
+          },
+          "on schedule against never retrain": {
+            "change": -43256.182,
+            "low": -55636.96519999999,
+            "high": -30994.346800000003,
+            "seeds_cheaper": 5,
+            "seeds": 5
+          }
+        }
+      },
+      "before the change": {
+        "strategies": {
+          "never retrain": {
+            "frauds": {
+              "mean": 1402.0,
+              "min": 1402.0,
+              "max": 1402.0
+            },
+            "pr_auc": {
+              "mean": 0.0051252085513893535,
+              "min": 0.004899237094854745,
+              "max": 0.005310265721303908
+            },
+            "recall_at_max_fpr": {
+              "mean": 0.17004279600570613,
+              "min": 0.16119828815977175,
+              "max": 0.1783166904422254
+            },
+            "predicted_to_actual": {
+              "mean": 1.0866929352631247,
+              "min": 1.0331590554433114,
+              "max": 1.1537346687508612
+            },
+            "total_cost": {
+              "mean": 141599.096,
+              "min": 129985.54000000001,
+              "max": 157347.1
+            },
+            "cost_if_never_alerting": {
+              "mean": 121897.68999999999,
+              "min": 121897.69,
+              "max": 121897.69
+            },
+            "alerts": {
+              "mean": 5556.6,
+              "min": 2704.0,
+              "max": 9504.0
+            },
+            "frauds_caught": {
+              "mean": 72.8,
+              "min": 45.0,
+              "max": 105.0
+            },
+            "replacements": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "trainings": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "refusals": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "rejections": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            }
+          },
+          "on schedule": {
+            "frauds": {
+              "mean": 1402.0,
+              "min": 1402.0,
+              "max": 1402.0
+            },
+            "pr_auc": {
+              "mean": 0.030561994529812304,
+              "min": 0.02905305717331732,
+              "max": 0.03335775608269903
+            },
+            "recall_at_max_fpr": {
+              "mean": 0.418830242510699,
+              "min": 0.39942938659058486,
+              "max": 0.43366619115549215
+            },
+            "predicted_to_actual": {
+              "mean": 0.780454009436328,
+              "min": 0.7631435927054319,
+              "max": 0.8012460411841101
+            },
+            "total_cost": {
+              "mean": 119087.41200000001,
+              "min": 115310.70000000001,
+              "max": 123283.12000000001
+            },
+            "cost_if_never_alerting": {
+              "mean": 121897.68999999999,
+              "min": 121897.69,
+              "max": 121897.69
+            },
+            "alerts": {
+              "mean": 3576.0,
+              "min": 3085.0,
+              "max": 4154.0
+            },
+            "frauds_caught": {
+              "mean": 199.6,
+              "min": 171.0,
+              "max": 215.0
+            },
+            "replacements": {
+              "mean": 6.0,
+              "min": 6.0,
+              "max": 6.0
+            },
+            "trainings": {
+              "mean": 6.0,
+              "min": 6.0,
+              "max": 6.0
+            },
+            "refusals": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "rejections": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            }
+          },
+          "on alert": {
+            "frauds": {
+              "mean": 1402.0,
+              "min": 1402.0,
+              "max": 1402.0
+            },
+            "pr_auc": {
+              "mean": 0.03559480075901621,
+              "min": 0.03332956682272116,
+              "max": 0.040046501634254016
+            },
+            "recall_at_max_fpr": {
+              "mean": 0.4737517831669044,
+              "min": 0.4629101283880171,
+              "max": 0.48502139800285304
+            },
+            "predicted_to_actual": {
+              "mean": 1.0116468924819821,
+              "min": 0.9730628913420308,
+              "max": 1.0401009176458929
+            },
+            "total_cost": {
+              "mean": 118988.63399999999,
+              "min": 107855.0,
+              "max": 131804.36
+            },
+            "cost_if_never_alerting": {
+              "mean": 121897.68999999999,
+              "min": 121897.69,
+              "max": 121897.69
+            },
+            "alerts": {
+              "mean": 4834.2,
+              "min": 3045.0,
+              "max": 7293.0
+            },
+            "frauds_caught": {
+              "mean": 279.8,
+              "min": 249.0,
+              "max": 316.0
+            },
+            "replacements": {
+              "mean": 6.4,
+              "min": 6.0,
+              "max": 7.0
+            },
+            "trainings": {
+              "mean": 6.4,
+              "min": 6.0,
+              "max": 7.0
+            },
+            "refusals": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "rejections": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            }
+          },
+          "on alert + rules": {
+            "frauds": {
+              "mean": 1402.0,
+              "min": 1402.0,
+              "max": 1402.0
+            },
+            "pr_auc": {
+              "mean": 0.005438231012355035,
+              "min": 0.004899237094854745,
+              "max": 0.0066811286567641055
+            },
+            "recall_at_max_fpr": {
+              "mean": 0.17503566333808845,
+              "min": 0.16690442225392296,
+              "max": 0.1861626248216833
+            },
+            "predicted_to_actual": {
+              "mean": 1.0882597900992717,
+              "min": 1.0409933296240461,
+              "max": 1.1537346687508612
+            },
+            "total_cost": {
+              "mean": 141108.612,
+              "min": 127533.12,
+              "max": 157347.1
+            },
+            "cost_if_never_alerting": {
+              "mean": 121897.68999999999,
+              "min": 121897.69,
+              "max": 121897.69
+            },
+            "alerts": {
+              "mean": 5576.4,
+              "min": 2803.0,
+              "max": 9504.0
+            },
+            "frauds_caught": {
+              "mean": 78.0,
+              "min": 68.0,
+              "max": 105.0
+            },
+            "replacements": {
+              "mean": 0.2,
+              "min": 0.0,
+              "max": 1.0
+            },
+            "trainings": {
+              "mean": 7.8,
+              "min": 7.0,
+              "max": 8.0
+            },
+            "refusals": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "rejections": {
+              "mean": 6.8,
+              "min": 6.0,
+              "max": 7.0
+            }
+          }
+        },
+        "cost_differences": {
+          "on alert + rules against never retrain": {
+            "change": -490.48400000000004,
+            "low": -997.8940499999999,
+            "high": -109.1548000000001,
+            "seeds_cheaper": 1,
+            "seeds": 5
+          },
+          "on alert + rules against on schedule": {
+            "change": 22021.2,
+            "low": 16858.093950000002,
+            "high": 27488.287849999997,
+            "seeds_cheaper": 0,
+            "seeds": 5
+          },
+          "on alert + rules against on alert": {
+            "change": 22119.978000000003,
+            "low": 16707.999350000002,
+            "high": 28272.576950000002,
+            "seeds_cheaper": 0,
+            "seeds": 5
+          },
+          "on schedule against never retrain": {
+            "change": -22511.684,
+            "low": -28043.001650000002,
+            "high": -17260.157450000002,
+            "seeds_cheaper": 5,
+            "seeds": 5
+          }
+        }
+      },
+      "after the change": {
+        "strategies": {
+          "never retrain": {
+            "frauds": {
+              "mean": 3431.0,
+              "min": 3431.0,
+              "max": 3431.0
+            },
+            "pr_auc": {
+              "mean": 0.48267933208635166,
+              "min": 0.47838499550497005,
+              "max": 0.4888152930124049
+            },
+            "recall_at_max_fpr": {
+              "mean": 0.7125036432526961,
+              "min": 0.7044593412999126,
+              "max": 0.7196152725153017
+            },
+            "predicted_to_actual": {
+              "mean": 0.7076297121168703,
+              "min": 0.6810081921715964,
+              "max": 0.7404710536217005
+            },
+            "total_cost": {
+              "mean": 125235.88599999998,
+              "min": 121557.8,
+              "max": 130592.70999999999
+            },
+            "cost_if_never_alerting": {
+              "mean": 288800.70999999996,
+              "min": 288800.70999999996,
+              "max": 288800.70999999996
+            },
+            "alerts": {
+              "mean": 6329.2,
+              "min": 3886.0,
+              "max": 9689.0
+            },
+            "frauds_caught": {
+              "mean": 1855.4,
+              "min": 1723.0,
+              "max": 2014.0
+            },
+            "replacements": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "trainings": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "refusals": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "rejections": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            }
+          },
+          "on schedule": {
+            "frauds": {
+              "mean": 3431.0,
+              "min": 3431.0,
+              "max": 3431.0
+            },
+            "pr_auc": {
+              "mean": 0.5989042952759384,
+              "min": 0.5920770968372786,
+              "max": 0.6036317740048595
+            },
+            "recall_at_max_fpr": {
+              "mean": 0.804663363450889,
+              "min": 0.797435150102011,
+              "max": 0.8099679393762751
+            },
+            "predicted_to_actual": {
+              "mean": 0.9682842243119578,
+              "min": 0.9124482772336925,
+              "max": 1.0094365907051854
+            },
+            "total_cost": {
+              "mean": 104491.388,
+              "min": 101330.45999999999,
+              "max": 105828.95
+            },
+            "cost_if_never_alerting": {
+              "mean": 288800.70999999996,
+              "min": 288800.70999999996,
+              "max": 288800.70999999996
+            },
+            "alerts": {
+              "mean": 8077.2,
+              "min": 7455.0,
+              "max": 9160.0
+            },
+            "frauds_caught": {
+              "mean": 2320.4,
+              "min": 2285.0,
+              "max": 2362.0
+            },
+            "replacements": {
+              "mean": 6.0,
+              "min": 6.0,
+              "max": 6.0
+            },
+            "trainings": {
+              "mean": 6.0,
+              "min": 6.0,
+              "max": 6.0
+            },
+            "refusals": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "rejections": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            }
+          },
+          "on alert": {
+            "frauds": {
+              "mean": 3431.0,
+              "min": 3431.0,
+              "max": 3431.0
+            },
+            "pr_auc": {
+              "mean": 0.33482751395662236,
+              "min": 0.225284535677165,
+              "max": 0.49134127285046797
+            },
+            "recall_at_max_fpr": {
+              "mean": 0.6110754881958613,
+              "min": 0.5255027688720489,
+              "max": 0.7408918682599825
+            },
+            "predicted_to_actual": {
+              "mean": 0.5305060713172158,
+              "min": 0.43422261769343584,
+              "max": 0.8074554290134658
+            },
+            "total_cost": {
+              "mean": 157830.806,
+              "min": 132634.18,
+              "max": 183810.44
+            },
+            "cost_if_never_alerting": {
+              "mean": 288800.70999999996,
+              "min": 288800.70999999996,
+              "max": 288800.70999999996
+            },
+            "alerts": {
+              "mean": 5586.2,
+              "min": 3213.0,
+              "max": 9854.0
+            },
+            "frauds_caught": {
+              "mean": 1417.0,
+              "min": 1078.0,
+              "max": 1881.0
+            },
+            "replacements": {
+              "mean": 0.2,
+              "min": 0.0,
+              "max": 1.0
+            },
+            "trainings": {
+              "mean": 0.2,
+              "min": 0.0,
+              "max": 1.0
+            },
+            "refusals": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "rejections": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            }
+          },
+          "on alert + rules": {
+            "frauds": {
+              "mean": 3431.0,
+              "min": 3431.0,
+              "max": 3431.0
+            },
+            "pr_auc": {
+              "mean": 0.4518315990189053,
+              "min": 0.3986191986536714,
+              "max": 0.48479099384978164
+            },
+            "recall_at_max_fpr": {
+              "mean": 0.6894199941707957,
+              "min": 0.6464587583794812,
+              "max": 0.7149519090644127
+            },
+            "predicted_to_actual": {
+              "mean": 0.9512490475453671,
+              "min": 0.8598080578844822,
+              "max": 1.0657690471380075
+            },
+            "total_cost": {
+              "mean": 137496.056,
+              "min": 122504.88,
+              "max": 158444.41
+            },
+            "cost_if_never_alerting": {
+              "mean": 288800.70999999996,
+              "min": 288800.70999999996,
+              "max": 288800.70999999996
+            },
+            "alerts": {
+              "mean": 9157.4,
+              "min": 7894.0,
+              "max": 11388.0
+            },
+            "frauds_caught": {
+              "mean": 1984.6,
+              "min": 1839.0,
+              "max": 2110.0
+            },
+            "replacements": {
+              "mean": 3.0,
+              "min": 1.0,
+              "max": 4.0
+            },
+            "trainings": {
+              "mean": 3.4,
+              "min": 1.0,
+              "max": 4.0
+            },
+            "refusals": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "rejections": {
+              "mean": 1.2,
+              "min": 0.0,
+              "max": 2.0
+            }
+          }
+        },
+        "cost_differences": {
+          "on alert + rules against never retrain": {
+            "change": 12260.170000000002,
+            "low": 1960.1526999999996,
+            "high": 22996.674649999997,
+            "seeds_cheaper": 1,
+            "seeds": 5
+          },
+          "on alert + rules against on schedule": {
+            "change": 33004.668,
+            "low": 26841.06905,
+            "high": 39689.587799999994,
+            "seeds_cheaper": 0,
+            "seeds": 5
+          },
+          "on alert + rules against on alert": {
+            "change": -20334.75,
+            "low": -28618.7863,
+            "high": -12679.512250000007,
+            "seeds_cheaper": 5,
+            "seeds": 5
+          },
+          "on schedule against never retrain": {
+            "change": -20744.498,
+            "low": -31501.9289,
+            "high": -9411.960300000002,
+            "seeds_cheaper": 5,
+            "seeds": 5
+          }
+        }
+      }
+    },
+    "harmless (simulated)": {
+      "whole stream": {
+        "strategies": {
+          "never retrain": {
+            "frauds": {
+              "mean": 4833.0,
+              "min": 4833.0,
+              "max": 4833.0
+            },
+            "pr_auc": {
+              "mean": 0.01842553040716726,
+              "min": 0.017886551759332858,
+              "max": 0.01894829154041987
+            },
+            "recall_at_max_fpr": {
+              "mean": 0.1719428926132837,
+              "min": 0.16180426236292159,
+              "max": 0.17649493068487482
+            },
+            "predicted_to_actual": {
+              "mean": 0.7849877316653795,
+              "min": 0.7451751846192466,
+              "max": 0.8281619032991224
+            },
+            "total_cost": {
+              "mean": 569170.972,
+              "min": 547216.185,
+              "max": 598695.48
+            },
+            "cost_if_never_alerting": {
+              "mean": 555098.7550000001,
+              "min": 555098.7550000001,
+              "max": 555098.7550000001
+            },
+            "alerts": {
+              "mean": 14049.4,
+              "min": 7293.0,
+              "max": 23128.0
+            },
+            "frauds_caught": {
+              "mean": 360.2,
+              "min": 256.0,
+              "max": 477.0
+            },
+            "replacements": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "trainings": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "refusals": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "rejections": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            }
+          },
+          "on schedule": {
+            "frauds": {
+              "mean": 4833.0,
+              "min": 4833.0,
+              "max": 4833.0
+            },
+            "pr_auc": {
+              "mean": 0.16844581462682304,
+              "min": 0.16429329136835347,
+              "max": 0.17196420101862167
+            },
+            "recall_at_max_fpr": {
+              "mean": 0.5711566314918269,
+              "min": 0.5661080074487895,
+              "max": 0.5756259052348438
+            },
+            "predicted_to_actual": {
+              "mean": 0.9220029633450988,
+              "min": 0.8645898494445103,
+              "max": 0.9591236400199401
+            },
+            "total_cost": {
+              "mean": 333770.23099999997,
+              "min": 326845.575,
+              "max": 342271.65499999997
+            },
+            "cost_if_never_alerting": {
+              "mean": 555098.7550000001,
+              "min": 555098.7550000001,
+              "max": 555098.7550000001
+            },
+            "alerts": {
+              "mean": 15776.0,
+              "min": 14616.0,
+              "max": 17696.0
+            },
+            "frauds_caught": {
+              "mean": 1955.6,
+              "min": 1903.0,
+              "max": 2060.0
+            },
+            "replacements": {
+              "mean": 12.0,
+              "min": 12.0,
+              "max": 12.0
+            },
+            "trainings": {
+              "mean": 12.0,
+              "min": 12.0,
+              "max": 12.0
+            },
+            "refusals": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "rejections": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            }
+          },
+          "on alert": {
+            "frauds": {
+              "mean": 4833.0,
+              "min": 4833.0,
+              "max": 4833.0
+            },
+            "pr_auc": {
+              "mean": 0.1307821959901886,
+              "min": 0.10591961567759259,
+              "max": 0.14360507309669845
+            },
+            "recall_at_max_fpr": {
+              "mean": 0.5667287399130974,
+              "min": 0.5336230084833437,
+              "max": 0.5830746948065384
+            },
+            "predicted_to_actual": {
+              "mean": 0.8066995816915853,
+              "min": 0.6687716851496623,
+              "max": 0.9082115204545893
+            },
+            "total_cost": {
+              "mean": 370488.975,
+              "min": 330765.04,
+              "max": 412901.255
+            },
+            "cost_if_never_alerting": {
+              "mean": 555098.7550000001,
+              "min": 555098.7550000001,
+              "max": 555098.7550000001
+            },
+            "alerts": {
+              "mean": 12877.4,
+              "min": 9850.0,
+              "max": 16591.0
+            },
+            "frauds_caught": {
+              "mean": 1682.2,
+              "min": 1456.0,
+              "max": 2024.0
+            },
+            "replacements": {
+              "mean": 8.8,
+              "min": 8.0,
+              "max": 10.0
+            },
+            "trainings": {
+              "mean": 8.8,
+              "min": 8.0,
+              "max": 10.0
+            },
+            "refusals": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "rejections": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            }
+          },
+          "on alert + rules": {
+            "frauds": {
+              "mean": 4833.0,
+              "min": 4833.0,
+              "max": 4833.0
+            },
+            "pr_auc": {
+              "mean": 0.1082251179232804,
+              "min": 0.10367175042616171,
+              "max": 0.11497465236083179
+            },
+            "recall_at_max_fpr": {
+              "mean": 0.4802400165528657,
+              "min": 0.473411959445479,
+              "max": 0.48789571694599626
+            },
+            "predicted_to_actual": {
+              "mean": 1.0166881292689731,
+              "min": 0.7781815250842649,
+              "max": 1.1794237151759632
+            },
+            "total_cost": {
+              "mean": 374350.44299999997,
+              "min": 358221.58499999996,
+              "max": 391037.32999999996
+            },
+            "cost_if_never_alerting": {
+              "mean": 555098.7550000001,
+              "min": 555098.7550000001,
+              "max": 555098.7550000001
+            },
+            "alerts": {
+              "mean": 17084.2,
+              "min": 12595.0,
+              "max": 22781.0
+            },
+            "frauds_caught": {
+              "mean": 1688.8,
+              "min": 1559.0,
+              "max": 1776.0
+            },
+            "replacements": {
+              "mean": 2.4,
+              "min": 2.0,
+              "max": 3.0
+            },
+            "trainings": {
+              "mean": 13.2,
+              "min": 10.0,
+              "max": 15.0
+            },
+            "refusals": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "rejections": {
+              "mean": 10.4,
+              "min": 8.0,
+              "max": 12.0
+            }
+          }
+        },
+        "cost_differences": {
+          "on alert + rules against never retrain": {
+            "change": -194820.52899999998,
+            "low": -228574.115475,
+            "high": -163096.47627500005,
+            "seeds_cheaper": 5,
+            "seeds": 5
+          },
+          "on alert + rules against on schedule": {
+            "change": 40580.212,
+            "low": 31287.823,
+            "high": 50354.29595,
+            "seeds_cheaper": 0,
+            "seeds": 5
+          },
+          "on alert + rules against on alert": {
+            "change": 3861.4680000000008,
+            "low": -8350.756699999998,
+            "high": 16138.328899999997,
+            "seeds_cheaper": 2,
+            "seeds": 5
+          },
+          "on schedule against never retrain": {
+            "change": -235400.74099999998,
+            "low": -272127.794525,
+            "high": -199987.08680000005,
+            "seeds_cheaper": 5,
+            "seeds": 5
+          }
+        }
+      },
+      "before the change": {
+        "strategies": {
+          "never retrain": {
+            "frauds": {
+              "mean": 1402.0,
+              "min": 1402.0,
+              "max": 1402.0
+            },
+            "pr_auc": {
+              "mean": 0.0051252085513893535,
+              "min": 0.004899237094854745,
+              "max": 0.005310265721303908
+            },
+            "recall_at_max_fpr": {
+              "mean": 0.17004279600570613,
+              "min": 0.16119828815977175,
+              "max": 0.1783166904422254
+            },
+            "predicted_to_actual": {
+              "mean": 1.0866929352631247,
+              "min": 1.0331590554433114,
+              "max": 1.1537346687508612
+            },
+            "total_cost": {
+              "mean": 141599.096,
+              "min": 129985.54000000001,
+              "max": 157347.1
+            },
+            "cost_if_never_alerting": {
+              "mean": 121897.68999999999,
+              "min": 121897.69,
+              "max": 121897.69
+            },
+            "alerts": {
+              "mean": 5556.6,
+              "min": 2704.0,
+              "max": 9504.0
+            },
+            "frauds_caught": {
+              "mean": 72.8,
+              "min": 45.0,
+              "max": 105.0
+            },
+            "replacements": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "trainings": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "refusals": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "rejections": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            }
+          },
+          "on schedule": {
+            "frauds": {
+              "mean": 1402.0,
+              "min": 1402.0,
+              "max": 1402.0
+            },
+            "pr_auc": {
+              "mean": 0.030561994529812304,
+              "min": 0.02905305717331732,
+              "max": 0.03335775608269903
+            },
+            "recall_at_max_fpr": {
+              "mean": 0.418830242510699,
+              "min": 0.39942938659058486,
+              "max": 0.43366619115549215
+            },
+            "predicted_to_actual": {
+              "mean": 0.780454009436328,
+              "min": 0.7631435927054319,
+              "max": 0.8012460411841101
+            },
+            "total_cost": {
+              "mean": 119087.41200000001,
+              "min": 115310.70000000001,
+              "max": 123283.12000000001
+            },
+            "cost_if_never_alerting": {
+              "mean": 121897.68999999999,
+              "min": 121897.69,
+              "max": 121897.69
+            },
+            "alerts": {
+              "mean": 3576.0,
+              "min": 3085.0,
+              "max": 4154.0
+            },
+            "frauds_caught": {
+              "mean": 199.6,
+              "min": 171.0,
+              "max": 215.0
+            },
+            "replacements": {
+              "mean": 6.0,
+              "min": 6.0,
+              "max": 6.0
+            },
+            "trainings": {
+              "mean": 6.0,
+              "min": 6.0,
+              "max": 6.0
+            },
+            "refusals": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "rejections": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            }
+          },
+          "on alert": {
+            "frauds": {
+              "mean": 1402.0,
+              "min": 1402.0,
+              "max": 1402.0
+            },
+            "pr_auc": {
+              "mean": 0.03559480075901621,
+              "min": 0.03332956682272116,
+              "max": 0.040046501634254016
+            },
+            "recall_at_max_fpr": {
+              "mean": 0.4737517831669044,
+              "min": 0.4629101283880171,
+              "max": 0.48502139800285304
+            },
+            "predicted_to_actual": {
+              "mean": 1.0116468924819821,
+              "min": 0.9730628913420308,
+              "max": 1.0401009176458929
+            },
+            "total_cost": {
+              "mean": 118988.63399999999,
+              "min": 107855.0,
+              "max": 131804.36
+            },
+            "cost_if_never_alerting": {
+              "mean": 121897.68999999999,
+              "min": 121897.69,
+              "max": 121897.69
+            },
+            "alerts": {
+              "mean": 4834.2,
+              "min": 3045.0,
+              "max": 7293.0
+            },
+            "frauds_caught": {
+              "mean": 279.8,
+              "min": 249.0,
+              "max": 316.0
+            },
+            "replacements": {
+              "mean": 6.4,
+              "min": 6.0,
+              "max": 7.0
+            },
+            "trainings": {
+              "mean": 6.4,
+              "min": 6.0,
+              "max": 7.0
+            },
+            "refusals": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "rejections": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            }
+          },
+          "on alert + rules": {
+            "frauds": {
+              "mean": 1402.0,
+              "min": 1402.0,
+              "max": 1402.0
+            },
+            "pr_auc": {
+              "mean": 0.005438231012355035,
+              "min": 0.004899237094854745,
+              "max": 0.0066811286567641055
+            },
+            "recall_at_max_fpr": {
+              "mean": 0.17503566333808845,
+              "min": 0.16690442225392296,
+              "max": 0.1861626248216833
+            },
+            "predicted_to_actual": {
+              "mean": 1.0882597900992717,
+              "min": 1.0409933296240461,
+              "max": 1.1537346687508612
+            },
+            "total_cost": {
+              "mean": 141108.612,
+              "min": 127533.12,
+              "max": 157347.1
+            },
+            "cost_if_never_alerting": {
+              "mean": 121897.68999999999,
+              "min": 121897.69,
+              "max": 121897.69
+            },
+            "alerts": {
+              "mean": 5576.4,
+              "min": 2803.0,
+              "max": 9504.0
+            },
+            "frauds_caught": {
+              "mean": 78.0,
+              "min": 68.0,
+              "max": 105.0
+            },
+            "replacements": {
+              "mean": 0.2,
+              "min": 0.0,
+              "max": 1.0
+            },
+            "trainings": {
+              "mean": 7.8,
+              "min": 7.0,
+              "max": 8.0
+            },
+            "refusals": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "rejections": {
+              "mean": 6.8,
+              "min": 6.0,
+              "max": 7.0
+            }
+          }
+        },
+        "cost_differences": {
+          "on alert + rules against never retrain": {
+            "change": -490.48400000000004,
+            "low": -997.8940499999999,
+            "high": -109.1548000000001,
+            "seeds_cheaper": 1,
+            "seeds": 5
+          },
+          "on alert + rules against on schedule": {
+            "change": 22021.2,
+            "low": 16858.093950000002,
+            "high": 27488.287849999997,
+            "seeds_cheaper": 0,
+            "seeds": 5
+          },
+          "on alert + rules against on alert": {
+            "change": 22119.978000000003,
+            "low": 16707.999350000002,
+            "high": 28272.576950000002,
+            "seeds_cheaper": 0,
+            "seeds": 5
+          },
+          "on schedule against never retrain": {
+            "change": -22511.684,
+            "low": -28043.001650000002,
+            "high": -17260.157450000002,
+            "seeds_cheaper": 5,
+            "seeds": 5
+          }
+        }
+      },
+      "after the change": {
+        "strategies": {
+          "never retrain": {
+            "frauds": {
+              "mean": 3431.0,
+              "min": 3431.0,
+              "max": 3431.0
+            },
+            "pr_auc": {
+              "mean": 0.026774482408724914,
+              "min": 0.025959411395063966,
+              "max": 0.027582830148179437
+            },
+            "recall_at_max_fpr": {
+              "mean": 0.1622267560477995,
+              "min": 0.15039347129116876,
+              "max": 0.16729816380064122
+            },
+            "predicted_to_actual": {
+              "mean": 0.66170277234039,
+              "min": 0.6274971353929746,
+              "max": 0.6951240084686539
+            },
+            "total_cost": {
+              "mean": 427571.876,
+              "min": 417230.645,
+              "max": 441348.38
+            },
+            "cost_if_never_alerting": {
+              "mean": 433201.06500000006,
+              "min": 433201.065,
+              "max": 433201.065
+            },
+            "alerts": {
+              "mean": 8492.8,
+              "min": 4589.0,
+              "max": 13624.0
+            },
+            "frauds_caught": {
+              "mean": 287.4,
+              "min": 211.0,
+              "max": 372.0
+            },
+            "replacements": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "trainings": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "refusals": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "rejections": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            }
+          },
+          "on schedule": {
+            "frauds": {
+              "mean": 3431.0,
+              "min": 3431.0,
+              "max": 3431.0
+            },
+            "pr_auc": {
+              "mean": 0.26148729447030367,
+              "min": 0.25692903821469115,
+              "max": 0.26723300854908577
+            },
+            "recall_at_max_fpr": {
+              "mean": 0.6221509763917226,
+              "min": 0.6202273389682308,
+              "max": 0.6251821626348003
+            },
+            "predicted_to_actual": {
+              "mean": 0.9798437192122211,
+              "min": 0.8957167576449601,
+              "max": 1.0236367247089033
+            },
+            "total_cost": {
+              "mean": 214682.819,
+              "min": 211534.875,
+              "max": 218988.535
+            },
+            "cost_if_never_alerting": {
+              "mean": 433201.06500000006,
+              "min": 433201.065,
+              "max": 433201.065
+            },
+            "alerts": {
+              "mean": 12200.0,
+              "min": 11284.0,
+              "max": 14611.0
+            },
+            "frauds_caught": {
+              "mean": 1756.0,
+              "min": 1714.0,
+              "max": 1849.0
+            },
+            "replacements": {
+              "mean": 6.0,
+              "min": 6.0,
+              "max": 6.0
+            },
+            "trainings": {
+              "mean": 6.0,
+              "min": 6.0,
+              "max": 6.0
+            },
+            "refusals": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "rejections": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            }
+          },
+          "on alert": {
+            "frauds": {
+              "mean": 3431.0,
+              "min": 3431.0,
+              "max": 3431.0
+            },
+            "pr_auc": {
+              "mean": 0.22670821774266775,
+              "min": 0.21580138036608276,
+              "max": 0.23754818116924584
+            },
+            "recall_at_max_fpr": {
+              "mean": 0.5870591664237832,
+              "min": 0.5496939667735354,
+              "max": 0.6056543281842028
+            },
+            "predicted_to_actual": {
+              "mean": 0.7229525313482054,
+              "min": 0.5170364522846914,
+              "max": 0.8637087448914661
+            },
+            "total_cost": {
+              "mean": 251500.34100000001,
+              "min": 218322.53,
+              "max": 281096.895
+            },
+            "cost_if_never_alerting": {
+              "mean": 433201.06500000006,
+              "min": 433201.065,
+              "max": 433201.065
+            },
+            "alerts": {
+              "mean": 8043.2,
+              "min": 5220.0,
+              "max": 11771.0
+            },
+            "frauds_caught": {
+              "mean": 1402.4,
+              "min": 1170.0,
+              "max": 1708.0
+            },
+            "replacements": {
+              "mean": 2.4,
+              "min": 1.0,
+              "max": 4.0
+            },
+            "trainings": {
+              "mean": 2.4,
+              "min": 1.0,
+              "max": 4.0
+            },
+            "refusals": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "rejections": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            }
+          },
+          "on alert + rules": {
+            "frauds": {
+              "mean": 3431.0,
+              "min": 3431.0,
+              "max": 3431.0
+            },
+            "pr_auc": {
+              "mean": 0.22545060335349038,
+              "min": 0.21656622954780283,
+              "max": 0.23059905922351762
+            },
+            "recall_at_max_fpr": {
+              "mean": 0.5842611483532497,
+              "min": 0.5703876420868551,
+              "max": 0.5963276012824249
+            },
+            "predicted_to_actual": {
+              "mean": 0.9874420003024683,
+              "min": 0.6707894673854092,
+              "max": 1.2009511049376653
+            },
+            "total_cost": {
+              "mean": 233241.831,
+              "min": 219341.725,
+              "max": 242274.875
+            },
+            "cost_if_never_alerting": {
+              "mean": 433201.06500000006,
+              "min": 433201.065,
+              "max": 433201.065
+            },
+            "alerts": {
+              "mean": 11507.8,
+              "min": 8930.0,
+              "max": 13878.0
+            },
+            "frauds_caught": {
+              "mean": 1610.8,
+              "min": 1491.0,
+              "max": 1676.0
+            },
+            "replacements": {
+              "mean": 2.2,
+              "min": 1.0,
+              "max": 3.0
+            },
+            "trainings": {
+              "mean": 5.4,
+              "min": 2.0,
+              "max": 7.0
+            },
+            "refusals": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "rejections": {
+              "mean": 3.6,
+              "min": 1.0,
+              "max": 5.0
+            }
+          }
+        },
+        "cost_differences": {
+          "on alert + rules against never retrain": {
+            "change": -194330.045,
+            "low": -227916.991825,
+            "high": -162823.28597500004,
+            "seeds_cheaper": 5,
+            "seeds": 5
+          },
+          "on alert + rules against on schedule": {
+            "change": 18559.012000000002,
+            "low": 11595.119100000002,
+            "high": 25907.823549999994,
+            "seeds_cheaper": 0,
+            "seeds": 5
+          },
+          "on alert + rules against on alert": {
+            "change": -18258.510000000002,
+            "low": -28930.836100000004,
+            "high": -7796.8461000000025,
+            "seeds_cheaper": 4,
+            "seeds": 5
+          },
+          "on schedule against never retrain": {
+            "change": -212889.057,
+            "low": -249698.23167500002,
+            "high": -178750.6023000001,
+            "seeds_cheaper": 5,
+            "seeds": 5
+          }
+        }
+      }
+    }
+  }
+}

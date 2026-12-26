@@ -1,0 +1,121 @@
+# The scoring service: prepared once by a job, then run as 2 to 6 equal copies.
+# Generated data, trained models and the MLflow registry, shared by the job and every copy.
+# With several nodes this needs storage that all of them can read (ReadWriteMany).
+apiVersion: v1
+kind: PersistentVolumeClaim
+metadata: { name: state }
+spec:
+  accessModes: [ReadWriteOnce]
+  resources: { requests: { storage: 2Gi } }
+---
+apiVersion: batch/v1
+kind: Job
+metadata: { name: setup }
+spec:
+  backoffLimit: 6
+  template:
+    spec:
+      restartPolicy: OnFailure
+      securityContext: { runAsUser: 1000, runAsGroup: 1000, fsGroup: 1000 }
+      containers:
+        - name: setup
+          image: driftguard-demo-app:latest
+          imagePullPolicy: IfNotPresent
+          command: [sh, -c, "driftguard --config configs/k8s.yaml setup && touch demo-state/ready"]
+          env:
+            - name: POSTGRES_PASSWORD
+              valueFrom: { secretKeyRef: { name: postgres, key: password } }
+            - name: DRIFTGUARD_POSTGRES_URL
+              value: postgresql://driftguard:$(POSTGRES_PASSWORD)@postgres:5432/driftguard_demo
+            - { name: DRIFTGUARD_REDIS_URL, value: "redis://redis:6379/3" }
+            - { name: DRIFTGUARD_HOST, value: 0.0.0.0 }
+          volumeMounts: [{ name: state, mountPath: /app/demo-state }]
+      volumes: [{ name: state, persistentVolumeClaim: { claimName: state } }]
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata: { name: api }
+spec:
+  # No `replicas` here: the autoscaler decides, and applying this file must not undo that.
+  selector: { matchLabels: { app: api } }
+  strategy: { rollingUpdate: { maxUnavailable: 0, maxSurge: 1 } }
+  template:
+    metadata: { labels: { app: api } }
+    spec:
+      securityContext: { runAsUser: 1000, runAsGroup: 1000, fsGroup: 1000, runAsNonRoot: true }
+      initContainers:
+        - name: wait-for-setup
+          image: driftguard-demo-app:latest
+          imagePullPolicy: IfNotPresent
+          command: [sh, -c, "until [ -f demo-state/ready ]; do sleep 2; done"]
+          volumeMounts: [{ name: state, mountPath: /app/demo-state }]
+      containers:
+        - name: api
+          image: driftguard-demo-app:latest
+          imagePullPolicy: IfNotPresent
+          args: [--config, configs/k8s.yaml, serve]
+          env:
+            - name: POSTGRES_PASSWORD
+              valueFrom: { secretKeyRef: { name: postgres, key: password } }
+            - name: DRIFTGUARD_POSTGRES_URL
+              value: postgresql://driftguard:$(POSTGRES_PASSWORD)@postgres:5432/driftguard_demo
+            - { name: DRIFTGUARD_REDIS_URL, value: "redis://redis:6379/3" }
+            - { name: DRIFTGUARD_HOST, value: 0.0.0.0 }
+          ports: [{ name: http, containerPort: 8000 }]
+          # Out of the way while it starts or a database is down, without being restarted.
+          readinessProbe:
+            httpGet: { path: /health, port: http }
+            periodSeconds: 3
+            timeoutSeconds: 3
+          startupProbe:
+            httpGet: { path: /metrics, port: http }
+            periodSeconds: 3
+            failureThreshold: 60
+          # Restarted only if the process itself stops answering.
+          livenessProbe:
+            httpGet: { path: /metrics, port: http }
+            periodSeconds: 10
+            timeoutSeconds: 5
+          lifecycle:
+            preStop: { sleep: { seconds: 5 } } # new requests stop arriving before it closes
+          securityContext:
+            allowPrivilegeEscalation: false
+            capabilities: { drop: [ALL] }
+          resources:
+            requests: { cpu: 500m, memory: 400Mi } # the autoscaler compares use with this
+            limits: { cpu: "1", memory: 900Mi }
+          volumeMounts: [{ name: state, mountPath: /app/demo-state }]
+      volumes: [{ name: state, persistentVolumeClaim: { claimName: state } }]
+---
+apiVersion: v1
+kind: Service
+metadata: { name: api }
+spec:
+  selector: { app: api }
+  ports: [{ name: http, port: 80, targetPort: http }]
+---
+apiVersion: networking.k8s.io/v1
+kind: Ingress
+metadata: { name: api }
+spec:
+  rules:
+    - http:
+        paths:
+          - path: /
+            pathType: Prefix
+            backend: { service: { name: api, port: { name: http } } }
+---
+apiVersion: autoscaling/v2
+kind: HorizontalPodAutoscaler
+metadata: { name: api }
+spec:
+  scaleTargetRef: { apiVersion: apps/v1, kind: Deployment, name: api }
+  minReplicas: 2
+  maxReplicas: 6
+  metrics:
+    - type: Resource
+      resource: { name: cpu, target: { type: Utilization, averageUtilization: 70 } }
+  behavior:
+    scaleUp: { stabilizationWindowSeconds: 0 }
+    # Wait before removing copies, so a short pause does not cause up-and-down swings.
+    scaleDown: { stabilizationWindowSeconds: 120 }

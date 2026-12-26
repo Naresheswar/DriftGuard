@@ -1,0 +1,26 @@
+# A small demo on GENERATED data. It shows that the system works, not how good it is.
+# Everything not listed here comes from base.yaml, including all limits and promotion rules.
+extends: base.yaml
+dataset_label: "GENERATED DEMO DATA (results mean nothing)"
+generated_rows: 100000
+paths:
+  raw_csv: demo-state/raw.csv
+  processed_dir: demo-state/processed
+  reports_dir: demo-state/reports
+split:
+  warmup_start: 2016-01-01
+  train_start: 2016-02-01
+  valid_start: 2016-10-01
+  stream_start: 2017-01-01
+  stream_end: 2017-08-01
+training:
+  tune_start: 2016-06-01
+  calibrate_start: 2016-08-01
+  optuna_trials: 5
+mlflow:
+  tracking_uri: sqlite:///demo-state/mlflow.db
+  artifact_dir: demo-state/mlartifacts
+serving:
+  # A separate database, so the demo can never touch the real history.
+  postgres_url: postgresql://driftguard:driftguard@127.0.0.1:55432/driftguard_demo
+  redis_url: redis://127.0.0.1:56379/3

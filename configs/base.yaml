@@ -1,0 +1,106 @@
+# Paths are relative to the folder you run the command from.
+dataset_label: "IBM TabFormer (synthetic)"
+paths:
+  raw_csv: data/raw/credit_card_transactions-ibm_v2.csv
+  processed_dir: data/processed
+  reports_dir: reports
+
+# Chosen from fraud counts per month, before any model or rule was scored.
+# Fraud is mostly online until 2016, absent Jan-Oct 2017, then mostly in-person chip payments,
+# so that change happens inside the stream. The file has no fraud after 27 October 2019.
+# Each period starts at its date and stops just before the next one.
+split:
+  warmup_start: 2014-01-01   # builds customer history only; never trained on
+  train_start: 2015-01-01
+  valid_start: 2016-07-01
+  stream_start: 2017-01-01   # held back for the live replay; do not tune on it
+  stream_end: 2019-11-01
+
+labels:
+  delay_days: 7
+
+costs:
+  false_alarm: 5.0             # assumption: flat cost of reviewing one alert
+  missed_fraud_multiplier: 1.0 # missed fraud costs amount x this
+
+baseline:
+  min_history: 5               # purchases needed before the rule trusts a customer's average
+
+evaluation:
+  max_fpr: 0.01
+  bootstrap_samples: 200
+  seed: 42
+  suspicious_pr_auc: 0.5       # a raw column or pair above this needs investigation
+
+# The training period is divided again, still in time order:
+#   train_start..tune_start       fit while searching for settings
+#   tune_start..calibrate_start   compare settings (then added to the final fit)
+#   calibrate_start..valid_start  calibrate probabilities and choose the threshold
+training:
+  tune_start: 2016-01-01
+  calibrate_start: 2016-04-01
+  optuna_trials: 25
+  seed: 42
+
+mlflow:
+  tracking_uri: sqlite:///mlflow.db
+  artifact_dir: mlartifacts
+  experiment: driftguard-phase2
+
+# Local defaults. Containers override these with DRIFTGUARD_POSTGRES_URL, DRIFTGUARD_REDIS_URL,
+# DRIFTGUARD_HOST, DRIFTGUARD_API_URL, DRIFTGUARD_PUSHGATEWAY and DRIFTGUARD_ENGINE.
+serving:
+  postgres_url: postgresql://driftguard:driftguard@127.0.0.1:55432/driftguard
+  redis_url: redis://127.0.0.1:56379/0
+  model_uri: models:/driftguard-fraud@champion
+  host: 127.0.0.1                # this computer only; the API has no login
+  port: 8000
+  workers: 4                     # processes; one alone could not also run a silent test at 100/s
+  engine: onnx                   # how scores are calculated: onnx or xgboost (same scores)
+  api_url: http://127.0.0.1:8000 # where the replay and rollback commands find the service
+  pushgateway: 127.0.0.1:9091    # where the API sends its metrics; "" turns this off
+
+# Only used with configs/streaming.yaml and compose.streaming.yaml.
+streaming:
+  kafka: 127.0.0.1:9092
+  feast_url: http://127.0.0.1:6566
+  batch_size: 500                # most payments the scoring worker handles together
+
+# Chosen before any monitoring result was seen.
+monitoring:
+  drift_window_days: 7           # whole weeks, so weekday patterns do not look like drift
+  performance_window_days: 28
+  psi_warning: 0.1               # common rule of thumb: below 0.1 stable, above 0.25 large
+  psi_alert: 0.25
+  min_rows: 1000                 # PSI is noisy on small samples
+  min_frauds: 30                 # fewer than this cannot support a PR-AUC
+  pr_auc_warning_drop: 0.1       # share lost compared with the validation period
+  pr_auc_alert_drop: 0.25
+
+# The promotion rules were chosen before any retrained model was measured.
+lifecycle:
+  # Retraining
+  train_days: 540                # about 18 months of labelled history
+  holdout_customers: 0.2         # kept out of fitting, used for calibration and threshold
+  calibration_frauds: 400        # use up to this many; with 100 the alert threshold was unstable
+  min_calibration_frauds: 100    # refuse to train with fewer
+  min_days_between_training: 28
+  # Silent test: judged once, on the first period that satisfies both minimums
+  test_min_days: 14
+  test_max_days: 56              # give up if there is still too little evidence
+  min_frauds: 50
+  # Promotion rules: all must pass
+  min_cost_saving: 0.05          # at least 5% cheaper, and the 95% interval must exclude zero
+  max_pr_auc_loss: 0.02
+  calibration_range: [0.5, 2.0]  # predicted fraud divided by actual fraud
+  max_scoring_ms: 20             # 95th percentile for the model alone
+  min_coverage: 0.99             # share of transactions the new model also scored
+  poll_seconds: 1                # how often the service looks for a model change
+
+# The strategy comparison (`driftguard experiment`). Written before any model was scored on the
+# stream beyond April 2017. Dates were chosen from fraud counts per month only.
+experiment:
+  seeds: [1, 2, 3, 4, 5]         # change the training randomness, not the data
+  schedule_days: 84              # the schedule strategy retrains every 12 weeks
+  change_at: 2018-07-01          # when the simulated changes begin
+  gradual_days: 182              # the gradual change takes about 6 months to complete

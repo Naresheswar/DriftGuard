@@ -1,0 +1,231 @@
+{
+  "dataset": "IBM TabFormer (synthetic)",
+  "no_skill_pr_auc": 0.0018711059709508769,
+  "results": [
+    {
+      "columns": "merchant_id + state",
+      "pr_auc": 0.7475192828420536,
+      "suspicious": true
+    },
+    {
+      "columns": "merchant_id + channel",
+      "pr_auc": 0.7471420406246356,
+      "suspicious": true
+    },
+    {
+      "columns": "merchant_id + city",
+      "pr_auc": 0.7466003367389904,
+      "suspicious": true
+    },
+    {
+      "columns": "mcc + channel",
+      "pr_auc": 0.5556504859254903,
+      "suspicious": true
+    },
+    {
+      "columns": "mcc + city",
+      "pr_auc": 0.5542801092706341,
+      "suspicious": true
+    },
+    {
+      "columns": "mcc + state",
+      "pr_auc": 0.5537743232742034,
+      "suspicious": true
+    },
+    {
+      "columns": "mcc + amount_band",
+      "pr_auc": 0.10144364471333506,
+      "suspicious": false
+    },
+    {
+      "columns": "merchant_id + amount_band",
+      "pr_auc": 0.08869254515679306,
+      "suspicious": false
+    },
+    {
+      "columns": "channel + amount_band",
+      "pr_auc": 0.04982759994724941,
+      "suspicious": false
+    },
+    {
+      "columns": "city + amount_band",
+      "pr_auc": 0.04200315278411478,
+      "suspicious": false
+    },
+    {
+      "columns": "state + amount_band",
+      "pr_auc": 0.04196127508345943,
+      "suspicious": false
+    },
+    {
+      "columns": "mcc + weekday",
+      "pr_auc": 0.03860133096551946,
+      "suspicious": false
+    },
+    {
+      "columns": "mcc + hour",
+      "pr_auc": 0.035593893941585415,
+      "suspicious": false
+    },
+    {
+      "columns": "merchant_id + weekday",
+      "pr_auc": 0.03525141450931461,
+      "suspicious": false
+    },
+    {
+      "columns": "merchant_id + mcc",
+      "pr_auc": 0.033834218329882475,
+      "suspicious": false
+    },
+    {
+      "columns": "merchant_id",
+      "pr_auc": 0.03372702467501767,
+      "suspicious": false
+    },
+    {
+      "columns": "merchant_id + errors",
+      "pr_auc": 0.033502749336980754,
+      "suspicious": false
+    },
+    {
+      "columns": "merchant_id + hour",
+      "pr_auc": 0.03156995149090831,
+      "suspicious": false
+    },
+    {
+      "columns": "mcc + errors",
+      "pr_auc": 0.0309006822782613,
+      "suspicious": false
+    },
+    {
+      "columns": "mcc",
+      "pr_auc": 0.03017029205330625,
+      "suspicious": false
+    },
+    {
+      "columns": "channel + hour",
+      "pr_auc": 0.02680216469121425,
+      "suspicious": false
+    },
+    {
+      "columns": "city + hour",
+      "pr_auc": 0.026656173122402767,
+      "suspicious": false
+    },
+    {
+      "columns": "state + hour",
+      "pr_auc": 0.02641157494782427,
+      "suspicious": false
+    },
+    {
+      "columns": "channel + weekday",
+      "pr_auc": 0.025501927712677855,
+      "suspicious": false
+    },
+    {
+      "columns": "city + weekday",
+      "pr_auc": 0.02546960365996031,
+      "suspicious": false
+    },
+    {
+      "columns": "state + weekday",
+      "pr_auc": 0.025228469318347137,
+      "suspicious": false
+    },
+    {
+      "columns": "hour + amount_band",
+      "pr_auc": 0.016568853728792937,
+      "suspicious": false
+    },
+    {
+      "columns": "weekday + amount_band",
+      "pr_auc": 0.013814239369429548,
+      "suspicious": false
+    },
+    {
+      "columns": "city",
+      "pr_auc": 0.012769742127481453,
+      "suspicious": false
+    },
+    {
+      "columns": "city + errors",
+      "pr_auc": 0.012689951908759258,
+      "suspicious": false
+    },
+    {
+      "columns": "city + channel",
+      "pr_auc": 0.012364964132700397,
+      "suspicious": false
+    },
+    {
+      "columns": "channel + errors",
+      "pr_auc": 0.012331665811210356,
+      "suspicious": false
+    },
+    {
+      "columns": "city + state",
+      "pr_auc": 0.012308578525856059,
+      "suspicious": false
+    },
+    {
+      "columns": "state + errors",
+      "pr_auc": 0.01229250666424353,
+      "suspicious": false
+    },
+    {
+      "columns": "state + channel",
+      "pr_auc": 0.011966262970131205,
+      "suspicious": false
+    },
+    {
+      "columns": "channel",
+      "pr_auc": 0.011774619071631867,
+      "suspicious": false
+    },
+    {
+      "columns": "state",
+      "pr_auc": 0.011741257286030152,
+      "suspicious": false
+    },
+    {
+      "columns": "errors + amount_band",
+      "pr_auc": 0.00856962102767129,
+      "suspicious": false
+    },
+    {
+      "columns": "hour + weekday",
+      "pr_auc": 0.00844648916046598,
+      "suspicious": false
+    },
+    {
+      "columns": "amount_band",
+      "pr_auc": 0.00728148253400236,
+      "suspicious": false
+    },
+    {
+      "columns": "errors + hour",
+      "pr_auc": 0.005707962414410929,
+      "suspicious": false
+    },
+    {
+      "columns": "errors + weekday",
+      "pr_auc": 0.005502832448620638,
+      "suspicious": false
+    },
+    {
+      "columns": "weekday",
+      "pr_auc": 0.00421346144982564,
+      "suspicious": false
+    },
+    {
+      "columns": "hour",
+      "pr_auc": 0.004174111389903199,
+      "suspicious": false
+    },
+    {
+      "columns": "errors",
+      "pr_auc": 0.002621735167912739,
+      "suspicious": false
+    }
+  ]
+}

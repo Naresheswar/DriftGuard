@@ -1,0 +1,3087 @@
+{
+  "dataset": "IBM TabFormer (synthetic)",
+  "every result known": {
+    "pr_auc": {
+      "mean": 0.22487387492474142,
+      "min": 0.220569680157688,
+      "max": 0.23159144659414155
+    },
+    "total_cost": {
+      "mean": 279733.91000000003,
+      "min": 274037.85,
+      "max": 284702.05
+    },
+    "price_of_letting_through": {
+      "mean": 0.0,
+      "min": 0.0,
+      "max": 0.0
+    },
+    "refused_trainings": {
+      "mean": 0.0,
+      "min": 0,
+      "max": 0
+    },
+    "runs": [
+      {
+        "total_cost": 283991.35000000003,
+        "price_of_letting_through": 0.0,
+        "refused_trainings": 0,
+        "blocks": [
+          {
+            "start": "2017-01-01",
+            "frauds": 0,
+            "pr_auc": null,
+            "flagged": 1067,
+            "cost": 5335.0
+          },
+          {
+            "start": "2017-03-26",
+            "frauds": 0,
+            "pr_auc": null,
+            "flagged": 951,
+            "cost": 4755.0
+          },
+          {
+            "start": "2017-06-18",
+            "frauds": 0,
+            "pr_auc": null,
+            "flagged": 1043,
+            "cost": 5215.0
+          },
+          {
+            "start": "2017-09-10",
+            "frauds": 58,
+            "pr_auc": 0.0038770203568018725,
+            "flagged": 310,
+            "cost": 5451.28
+          },
+          {
+            "start": "2017-12-03",
+            "frauds": 495,
+            "pr_auc": 0.01995799763740483,
+            "flagged": 341,
+            "cost": 42570.880000000005
+          },
+          {
+            "start": "2018-02-25",
+            "frauds": 636,
+            "pr_auc": 0.13359012135840853,
+            "flagged": 275,
+            "cost": 48590.799999999996
+          },
+          {
+            "start": "2018-05-20",
+            "frauds": 453,
+            "pr_auc": 0.2860391746411248,
+            "flagged": 1838,
+            "cost": 22744.47
+          },
+          {
+            "start": "2018-08-12",
+            "frauds": 609,
+            "pr_auc": 0.3652725939285622,
+            "flagged": 2320,
+            "cost": 21152.47
+          },
+          {
+            "start": "2018-11-04",
+            "frauds": 665,
+            "pr_auc": 0.23724778499916568,
+            "flagged": 1531,
+            "cost": 35876.79000000001
+          },
+          {
+            "start": "2019-01-27",
+            "frauds": 552,
+            "pr_auc": 0.20951510872126866,
+            "flagged": 1511,
+            "cost": 31289.59
+          },
+          {
+            "start": "2019-04-21",
+            "frauds": 599,
+            "pr_auc": 0.27326038696340793,
+            "flagged": 1864,
+            "cost": 30155.81
+          },
+          {
+            "start": "2019-07-14",
+            "frauds": 552,
+            "pr_auc": 0.2560130948624536,
+            "flagged": 2419,
+            "cost": 22072.06
+          },
+          {
+            "start": "2019-10-06",
+            "frauds": 214,
+            "pr_auc": 0.32336908578470425,
+            "flagged": 632,
+            "cost": 8782.199999999999
+          }
+        ]
+      },
+      {
+        "total_cost": 274037.85,
+        "price_of_letting_through": 0.0,
+        "refused_trainings": 0,
+        "blocks": [
+          {
+            "start": "2017-01-01",
+            "frauds": 0,
+            "pr_auc": null,
+            "flagged": 683,
+            "cost": 3415.0
+          },
+          {
+            "start": "2017-03-26",
+            "frauds": 0,
+            "pr_auc": null,
+            "flagged": 633,
+            "cost": 3165.0
+          },
+          {
+            "start": "2017-06-18",
+            "frauds": 0,
+            "pr_auc": null,
+            "flagged": 322,
+            "cost": 1610.0
+          },
+          {
+            "start": "2017-09-10",
+            "frauds": 58,
+            "pr_auc": 0.0035512165752227074,
+            "flagged": 192,
+            "cost": 5376.5199999999995
+          },
+          {
+            "start": "2017-12-03",
+            "frauds": 495,
+            "pr_auc": 0.01998636299694497,
+            "flagged": 519,
+            "cost": 39010.14
+          },
+          {
+            "start": "2018-02-25",
+            "frauds": 636,
+            "pr_auc": 0.11270831873010395,
+            "flagged": 407,
+            "cost": 49391.44
+          },
+          {
+            "start": "2018-05-20",
+            "frauds": 453,
+            "pr_auc": 0.29756457583153406,
+            "flagged": 1441,
+            "cost": 21720.18
+          },
+          {
+            "start": "2018-08-12",
+            "frauds": 609,
+            "pr_auc": 0.34880421701589076,
+            "flagged": 1334,
+            "cost": 22633.45
+          },
+          {
+            "start": "2018-11-04",
+            "frauds": 665,
+            "pr_auc": 0.23489579725955725,
+            "flagged": 1789,
+            "cost": 35271.77
+          },
+          {
+            "start": "2019-01-27",
+            "frauds": 552,
+            "pr_auc": 0.2111272110559054,
+            "flagged": 1958,
+            "cost": 31612.21
+          },
+          {
+            "start": "2019-04-21",
+            "frauds": 599,
+            "pr_auc": 0.2719122756446775,
+            "flagged": 1648,
+            "cost": 29153.94
+          },
+          {
+            "start": "2019-07-14",
+            "frauds": 552,
+            "pr_auc": 0.25491615540341817,
+            "flagged": 2622,
+            "cost": 22482.14
+          },
+          {
+            "start": "2019-10-06",
+            "frauds": 214,
+            "pr_auc": 0.3156433307554563,
+            "flagged": 735,
+            "cost": 9196.06
+          }
+        ]
+      },
+      {
+        "total_cost": 276506.98,
+        "price_of_letting_through": 0.0,
+        "refused_trainings": 0,
+        "blocks": [
+          {
+            "start": "2017-01-01",
+            "frauds": 0,
+            "pr_auc": null,
+            "flagged": 1158,
+            "cost": 5790.0
+          },
+          {
+            "start": "2017-03-26",
+            "frauds": 0,
+            "pr_auc": null,
+            "flagged": 422,
+            "cost": 2110.0
+          },
+          {
+            "start": "2017-06-18",
+            "frauds": 0,
+            "pr_auc": null,
+            "flagged": 558,
+            "cost": 2790.0
+          },
+          {
+            "start": "2017-09-10",
+            "frauds": 58,
+            "pr_auc": 0.0033645592832911636,
+            "flagged": 489,
+            "cost": 6337.08
+          },
+          {
+            "start": "2017-12-03",
+            "frauds": 495,
+            "pr_auc": 0.022578097805164295,
+            "flagged": 284,
+            "cost": 42389.14
+          },
+          {
+            "start": "2018-02-25",
+            "frauds": 636,
+            "pr_auc": 0.13323684954867884,
+            "flagged": 639,
+            "cost": 46668.67
+          },
+          {
+            "start": "2018-05-20",
+            "frauds": 453,
+            "pr_auc": 0.2923898898627056,
+            "flagged": 888,
+            "cost": 22927.83
+          },
+          {
+            "start": "2018-08-12",
+            "frauds": 609,
+            "pr_auc": 0.36263766977998846,
+            "flagged": 1106,
+            "cost": 23902.31
+          },
+          {
+            "start": "2018-11-04",
+            "frauds": 665,
+            "pr_auc": 0.2441462727354724,
+            "flagged": 904,
+            "cost": 36214.899999999994
+          },
+          {
+            "start": "2019-01-27",
+            "frauds": 552,
+            "pr_auc": 0.2265845758473278,
+            "flagged": 2338,
+            "cost": 28126.01
+          },
+          {
+            "start": "2019-04-21",
+            "frauds": 599,
+            "pr_auc": 0.2764941883893905,
+            "flagged": 2347,
+            "cost": 28435.420000000002
+          },
+          {
+            "start": "2019-07-14",
+            "frauds": 552,
+            "pr_auc": 0.2673835392018508,
+            "flagged": 2688,
+            "cost": 22195.32
+          },
+          {
+            "start": "2019-10-06",
+            "frauds": 214,
+            "pr_auc": 0.3234807079403721,
+            "flagged": 472,
+            "cost": 8620.3
+          }
+        ]
+      },
+      {
+        "total_cost": 279431.32,
+        "price_of_letting_through": 0.0,
+        "refused_trainings": 0,
+        "blocks": [
+          {
+            "start": "2017-01-01",
+            "frauds": 0,
+            "pr_auc": null,
+            "flagged": 652,
+            "cost": 3260.0
+          },
+          {
+            "start": "2017-03-26",
+            "frauds": 0,
+            "pr_auc": null,
+            "flagged": 211,
+            "cost": 1055.0
+          },
+          {
+            "start": "2017-06-18",
+            "frauds": 0,
+            "pr_auc": null,
+            "flagged": 617,
+            "cost": 3085.0
+          },
+          {
+            "start": "2017-09-10",
+            "frauds": 58,
+            "pr_auc": 0.003828904816258524,
+            "flagged": 320,
+            "cost": 5492.08
+          },
+          {
+            "start": "2017-12-03",
+            "frauds": 495,
+            "pr_auc": 0.020513135609497916,
+            "flagged": 217,
+            "cost": 40960.399999999994
+          },
+          {
+            "start": "2018-02-25",
+            "frauds": 636,
+            "pr_auc": 0.12966704145447966,
+            "flagged": 447,
+            "cost": 47243.06
+          },
+          {
+            "start": "2018-05-20",
+            "frauds": 453,
+            "pr_auc": 0.2842343200797368,
+            "flagged": 708,
+            "cost": 24215.7
+          },
+          {
+            "start": "2018-08-12",
+            "frauds": 609,
+            "pr_auc": 0.35972400753882094,
+            "flagged": 1087,
+            "cost": 23590.37
+          },
+          {
+            "start": "2018-11-04",
+            "frauds": 665,
+            "pr_auc": 0.2363683585307802,
+            "flagged": 2304,
+            "cost": 37298.14
+          },
+          {
+            "start": "2019-01-27",
+            "frauds": 552,
+            "pr_auc": 0.20348552011720847,
+            "flagged": 1905,
+            "cost": 31633.920000000002
+          },
+          {
+            "start": "2019-04-21",
+            "frauds": 599,
+            "pr_auc": 0.26298369726608306,
+            "flagged": 2754,
+            "cost": 30712.489999999998
+          },
+          {
+            "start": "2019-07-14",
+            "frauds": 552,
+            "pr_auc": 0.25066047015355597,
+            "flagged": 2449,
+            "cost": 22712.16
+          },
+          {
+            "start": "2019-10-06",
+            "frauds": 214,
+            "pr_auc": 0.3509478775809493,
+            "flagged": 585,
+            "cost": 8173.0
+          }
+        ]
+      },
+      {
+        "total_cost": 284702.05,
+        "price_of_letting_through": 0.0,
+        "refused_trainings": 0,
+        "blocks": [
+          {
+            "start": "2017-01-01",
+            "frauds": 0,
+            "pr_auc": null,
+            "flagged": 1257,
+            "cost": 6285.0
+          },
+          {
+            "start": "2017-03-26",
+            "frauds": 0,
+            "pr_auc": null,
+            "flagged": 630,
+            "cost": 3150.0
+          },
+          {
+            "start": "2017-06-18",
+            "frauds": 0,
+            "pr_auc": null,
+            "flagged": 701,
+            "cost": 3505.0
+          },
+          {
+            "start": "2017-09-10",
+            "frauds": 58,
+            "pr_auc": 0.0023818874326647253,
+            "flagged": 328,
+            "cost": 5842.63
+          },
+          {
+            "start": "2017-12-03",
+            "frauds": 495,
+            "pr_auc": 0.019171063468910066,
+            "flagged": 312,
+            "cost": 43096.5
+          },
+          {
+            "start": "2018-02-25",
+            "frauds": 636,
+            "pr_auc": 0.1373625968488052,
+            "flagged": 514,
+            "cost": 47685.92
+          },
+          {
+            "start": "2018-05-20",
+            "frauds": 453,
+            "pr_auc": 0.2826185902151249,
+            "flagged": 2026,
+            "cost": 21763.32
+          },
+          {
+            "start": "2018-08-12",
+            "frauds": 609,
+            "pr_auc": 0.35347974345447697,
+            "flagged": 1225,
+            "cost": 22309.359999999997
+          },
+          {
+            "start": "2018-11-04",
+            "frauds": 665,
+            "pr_auc": 0.2338754288673918,
+            "flagged": 1610,
+            "cost": 36213.979999999996
+          },
+          {
+            "start": "2019-01-27",
+            "frauds": 552,
+            "pr_auc": 0.19455619365165916,
+            "flagged": 1094,
+            "cost": 31118.55
+          },
+          {
+            "start": "2019-04-21",
+            "frauds": 599,
+            "pr_auc": 0.257146305876854,
+            "flagged": 2466,
+            "cost": 31225.22
+          },
+          {
+            "start": "2019-07-14",
+            "frauds": 552,
+            "pr_auc": 0.2524828907378468,
+            "flagged": 2623,
+            "cost": 23277.79
+          },
+          {
+            "start": "2019-10-06",
+            "frauds": 214,
+            "pr_auc": 0.32431808218118974,
+            "flagged": 591,
+            "cost": 9228.78
+          }
+        ]
+      }
+    ]
+  },
+  "blocked left out": {
+    "pr_auc": {
+      "mean": 0.199275643945855,
+      "min": 0.19449167500890163,
+      "max": 0.20242868104295383
+    },
+    "total_cost": {
+      "mean": 288663.94,
+      "min": 285562.29,
+      "max": 296417.67
+    },
+    "price_of_letting_through": {
+      "mean": 0.0,
+      "min": 0.0,
+      "max": 0.0
+    },
+    "refused_trainings": {
+      "mean": 0.0,
+      "min": 0,
+      "max": 0
+    },
+    "runs": [
+      {
+        "total_cost": 296417.67,
+        "price_of_letting_through": 0.0,
+        "refused_trainings": 0,
+        "blocks": [
+          {
+            "start": "2017-01-01",
+            "frauds": 0,
+            "pr_auc": null,
+            "flagged": 1067,
+            "cost": 5335.0
+          },
+          {
+            "start": "2017-03-26",
+            "frauds": 0,
+            "pr_auc": null,
+            "flagged": 820,
+            "cost": 4100.0
+          },
+          {
+            "start": "2017-06-18",
+            "frauds": 0,
+            "pr_auc": null,
+            "flagged": 1020,
+            "cost": 5100.0
+          },
+          {
+            "start": "2017-09-10",
+            "frauds": 58,
+            "pr_auc": 0.003968805237348164,
+            "flagged": 954,
+            "cost": 8537.26
+          },
+          {
+            "start": "2017-12-03",
+            "frauds": 495,
+            "pr_auc": 0.01947582069976508,
+            "flagged": 392,
+            "cost": 42650.68
+          },
+          {
+            "start": "2018-02-25",
+            "frauds": 636,
+            "pr_auc": 0.10307361988371484,
+            "flagged": 449,
+            "cost": 49040.86
+          },
+          {
+            "start": "2018-05-20",
+            "frauds": 453,
+            "pr_auc": 0.23794402749502253,
+            "flagged": 1693,
+            "cost": 23932.8
+          },
+          {
+            "start": "2018-08-12",
+            "frauds": 609,
+            "pr_auc": 0.35608335980908234,
+            "flagged": 2851,
+            "cost": 24086.620000000003
+          },
+          {
+            "start": "2018-11-04",
+            "frauds": 665,
+            "pr_auc": 0.21565075736758194,
+            "flagged": 2369,
+            "cost": 38081.3
+          },
+          {
+            "start": "2019-01-27",
+            "frauds": 552,
+            "pr_auc": 0.20453234865402772,
+            "flagged": 1920,
+            "cost": 30985.840000000004
+          },
+          {
+            "start": "2019-04-21",
+            "frauds": 599,
+            "pr_auc": 0.23357456791199138,
+            "flagged": 1708,
+            "cost": 33719.35
+          },
+          {
+            "start": "2019-07-14",
+            "frauds": 552,
+            "pr_auc": 0.22507275866639595,
+            "flagged": 1895,
+            "cost": 21622.6
+          },
+          {
+            "start": "2019-10-06",
+            "frauds": 214,
+            "pr_auc": 0.27013047493377634,
+            "flagged": 508,
+            "cost": 9225.36
+          }
+        ]
+      },
+      {
+        "total_cost": 285562.29,
+        "price_of_letting_through": 0.0,
+        "refused_trainings": 0,
+        "blocks": [
+          {
+            "start": "2017-01-01",
+            "frauds": 0,
+            "pr_auc": null,
+            "flagged": 683,
+            "cost": 3415.0
+          },
+          {
+            "start": "2017-03-26",
+            "frauds": 0,
+            "pr_auc": null,
+            "flagged": 669,
+            "cost": 3345.0
+          },
+          {
+            "start": "2017-06-18",
+            "frauds": 0,
+            "pr_auc": null,
+            "flagged": 847,
+            "cost": 4235.0
+          },
+          {
+            "start": "2017-09-10",
+            "frauds": 58,
+            "pr_auc": 0.0034801356811101163,
+            "flagged": 744,
+            "cost": 7612.08
+          },
+          {
+            "start": "2017-12-03",
+            "frauds": 495,
+            "pr_auc": 0.018514384734656733,
+            "flagged": 902,
+            "cost": 41932.09
+          },
+          {
+            "start": "2018-02-25",
+            "frauds": 636,
+            "pr_auc": 0.08200191321661988,
+            "flagged": 879,
+            "cost": 48717.68
+          },
+          {
+            "start": "2018-05-20",
+            "frauds": 453,
+            "pr_auc": 0.24939414787766184,
+            "flagged": 1544,
+            "cost": 22139.5
+          },
+          {
+            "start": "2018-08-12",
+            "frauds": 609,
+            "pr_auc": 0.33722677692573183,
+            "flagged": 1611,
+            "cost": 21603.839999999997
+          },
+          {
+            "start": "2018-11-04",
+            "frauds": 665,
+            "pr_auc": 0.22512277864379351,
+            "flagged": 940,
+            "cost": 37412.4
+          },
+          {
+            "start": "2019-01-27",
+            "frauds": 552,
+            "pr_auc": 0.19909130498675712,
+            "flagged": 1072,
+            "cost": 32745.46
+          },
+          {
+            "start": "2019-04-21",
+            "frauds": 599,
+            "pr_auc": 0.26399981806759226,
+            "flagged": 1594,
+            "cost": 29864.27
+          },
+          {
+            "start": "2019-07-14",
+            "frauds": 552,
+            "pr_auc": 0.21185818560366765,
+            "flagged": 1382,
+            "cost": 22897.309999999998
+          },
+          {
+            "start": "2019-10-06",
+            "frauds": 214,
+            "pr_auc": 0.27321768955874914,
+            "flagged": 556,
+            "cost": 9642.66
+          }
+        ]
+      },
+      {
+        "total_cost": 285569.76999999996,
+        "price_of_letting_through": 0.0,
+        "refused_trainings": 0,
+        "blocks": [
+          {
+            "start": "2017-01-01",
+            "frauds": 0,
+            "pr_auc": null,
+            "flagged": 1158,
+            "cost": 5790.0
+          },
+          {
+            "start": "2017-03-26",
+            "frauds": 0,
+            "pr_auc": null,
+            "flagged": 782,
+            "cost": 3910.0
+          },
+          {
+            "start": "2017-06-18",
+            "frauds": 0,
+            "pr_auc": null,
+            "flagged": 463,
+            "cost": 2315.0
+          },
+          {
+            "start": "2017-09-10",
+            "frauds": 58,
+            "pr_auc": 0.003456397094765426,
+            "flagged": 704,
+            "cost": 7334.12
+          },
+          {
+            "start": "2017-12-03",
+            "frauds": 495,
+            "pr_auc": 0.021014068523486466,
+            "flagged": 624,
+            "cost": 43072.66
+          },
+          {
+            "start": "2018-02-25",
+            "frauds": 636,
+            "pr_auc": 0.0959672649445961,
+            "flagged": 685,
+            "cost": 46656.619999999995
+          },
+          {
+            "start": "2018-05-20",
+            "frauds": 453,
+            "pr_auc": 0.24568257595585583,
+            "flagged": 1602,
+            "cost": 21929.059999999998
+          },
+          {
+            "start": "2018-08-12",
+            "frauds": 609,
+            "pr_auc": 0.3473954156970615,
+            "flagged": 2244,
+            "cost": 22950.25
+          },
+          {
+            "start": "2018-11-04",
+            "frauds": 665,
+            "pr_auc": 0.2163127370288736,
+            "flagged": 1138,
+            "cost": 37283.34
+          },
+          {
+            "start": "2019-01-27",
+            "frauds": 552,
+            "pr_auc": 0.20667135688541008,
+            "flagged": 2945,
+            "cost": 29487.07
+          },
+          {
+            "start": "2019-04-21",
+            "frauds": 599,
+            "pr_auc": 0.23272070273307915,
+            "flagged": 1892,
+            "cost": 30485.729999999996
+          },
+          {
+            "start": "2019-07-14",
+            "frauds": 552,
+            "pr_auc": 0.19971582342900207,
+            "flagged": 1629,
+            "cost": 24124.68
+          },
+          {
+            "start": "2019-10-06",
+            "frauds": 214,
+            "pr_auc": 0.2635599171017395,
+            "flagged": 448,
+            "cost": 10231.24
+          }
+        ]
+      },
+      {
+        "total_cost": 287664.04,
+        "price_of_letting_through": 0.0,
+        "refused_trainings": 0,
+        "blocks": [
+          {
+            "start": "2017-01-01",
+            "frauds": 0,
+            "pr_auc": null,
+            "flagged": 652,
+            "cost": 3260.0
+          },
+          {
+            "start": "2017-03-26",
+            "frauds": 0,
+            "pr_auc": null,
+            "flagged": 736,
+            "cost": 3680.0
+          },
+          {
+            "start": "2017-06-18",
+            "frauds": 0,
+            "pr_auc": null,
+            "flagged": 1018,
+            "cost": 5090.0
+          },
+          {
+            "start": "2017-09-10",
+            "frauds": 58,
+            "pr_auc": 0.003533252457436073,
+            "flagged": 681,
+            "cost": 7297.08
+          },
+          {
+            "start": "2017-12-03",
+            "frauds": 495,
+            "pr_auc": 0.019664597498649225,
+            "flagged": 453,
+            "cost": 40397.58
+          },
+          {
+            "start": "2018-02-25",
+            "frauds": 636,
+            "pr_auc": 0.0978668461061893,
+            "flagged": 483,
+            "cost": 50871.56
+          },
+          {
+            "start": "2018-05-20",
+            "frauds": 453,
+            "pr_auc": 0.2568028760635752,
+            "flagged": 753,
+            "cost": 23560.829999999998
+          },
+          {
+            "start": "2018-08-12",
+            "frauds": 609,
+            "pr_auc": 0.3368272955651837,
+            "flagged": 1433,
+            "cost": 22198.879999999997
+          },
+          {
+            "start": "2018-11-04",
+            "frauds": 665,
+            "pr_auc": 0.21389538491316368,
+            "flagged": 2091,
+            "cost": 36634.39
+          },
+          {
+            "start": "2019-01-27",
+            "frauds": 552,
+            "pr_auc": 0.20386304980460523,
+            "flagged": 1841,
+            "cost": 29949.32
+          },
+          {
+            "start": "2019-04-21",
+            "frauds": 599,
+            "pr_auc": 0.22755032484295043,
+            "flagged": 2126,
+            "cost": 32648.52
+          },
+          {
+            "start": "2019-07-14",
+            "frauds": 552,
+            "pr_auc": 0.21338227799478474,
+            "flagged": 2128,
+            "cost": 23634.47
+          },
+          {
+            "start": "2019-10-06",
+            "frauds": 214,
+            "pr_auc": 0.2952485161248071,
+            "flagged": 530,
+            "cost": 8441.41
+          }
+        ]
+      },
+      {
+        "total_cost": 288105.93,
+        "price_of_letting_through": 0.0,
+        "refused_trainings": 0,
+        "blocks": [
+          {
+            "start": "2017-01-01",
+            "frauds": 0,
+            "pr_auc": null,
+            "flagged": 1257,
+            "cost": 6285.0
+          },
+          {
+            "start": "2017-03-26",
+            "frauds": 0,
+            "pr_auc": null,
+            "flagged": 680,
+            "cost": 3400.0
+          },
+          {
+            "start": "2017-06-18",
+            "frauds": 0,
+            "pr_auc": null,
+            "flagged": 921,
+            "cost": 4605.0
+          },
+          {
+            "start": "2017-09-10",
+            "frauds": 58,
+            "pr_auc": 0.0026744667345689516,
+            "flagged": 474,
+            "cost": 6271.28
+          },
+          {
+            "start": "2017-12-03",
+            "frauds": 495,
+            "pr_auc": 0.020752247594990957,
+            "flagged": 550,
+            "cost": 40865.29
+          },
+          {
+            "start": "2018-02-25",
+            "frauds": 636,
+            "pr_auc": 0.10849609370412513,
+            "flagged": 577,
+            "cost": 47260.14
+          },
+          {
+            "start": "2018-05-20",
+            "frauds": 453,
+            "pr_auc": 0.2347494840737066,
+            "flagged": 2329,
+            "cost": 23113.940000000002
+          },
+          {
+            "start": "2018-08-12",
+            "frauds": 609,
+            "pr_auc": 0.3382507463122701,
+            "flagged": 1194,
+            "cost": 24080.949999999997
+          },
+          {
+            "start": "2018-11-04",
+            "frauds": 665,
+            "pr_auc": 0.20589134337543655,
+            "flagged": 2173,
+            "cost": 38981.869999999995
+          },
+          {
+            "start": "2019-01-27",
+            "frauds": 552,
+            "pr_auc": 0.1892814549102128,
+            "flagged": 1251,
+            "cost": 30353.32
+          },
+          {
+            "start": "2019-04-21",
+            "frauds": 599,
+            "pr_auc": 0.23539320293423677,
+            "flagged": 2217,
+            "cost": 29249.74
+          },
+          {
+            "start": "2019-07-14",
+            "frauds": 552,
+            "pr_auc": 0.19832330532237702,
+            "flagged": 2108,
+            "cost": 23723.7
+          },
+          {
+            "start": "2019-10-06",
+            "frauds": 214,
+            "pr_auc": 0.2632474194011595,
+            "flagged": 569,
+            "cost": 9915.7
+          }
+        ]
+      }
+    ]
+  },
+  "blocked counted as fraud": {
+    "pr_auc": {
+      "mean": 0.024188658231846665,
+      "min": 0.021769519505882844,
+      "max": 0.027103358540942927
+    },
+    "total_cost": {
+      "mean": 786917.528,
+      "min": 692705.4600000001,
+      "max": 859809.53
+    },
+    "price_of_letting_through": {
+      "mean": 0.0,
+      "min": 0.0,
+      "max": 0.0
+    },
+    "refused_trainings": {
+      "mean": 0.0,
+      "min": 0,
+      "max": 0
+    },
+    "runs": [
+      {
+        "total_cost": 859809.53,
+        "price_of_letting_through": 0.0,
+        "refused_trainings": 0,
+        "blocks": [
+          {
+            "start": "2017-01-01",
+            "frauds": 0,
+            "pr_auc": null,
+            "flagged": 1067,
+            "cost": 5335.0
+          },
+          {
+            "start": "2017-03-26",
+            "frauds": 0,
+            "pr_auc": null,
+            "flagged": 1534,
+            "cost": 7670.0
+          },
+          {
+            "start": "2017-06-18",
+            "frauds": 0,
+            "pr_auc": null,
+            "flagged": 3026,
+            "cost": 15130.0
+          },
+          {
+            "start": "2017-09-10",
+            "frauds": 58,
+            "pr_auc": 0.003163439693120761,
+            "flagged": 3767,
+            "cost": 21732.01
+          },
+          {
+            "start": "2017-12-03",
+            "frauds": 495,
+            "pr_auc": 0.018332322416942097,
+            "flagged": 6103,
+            "cost": 58123.22
+          },
+          {
+            "start": "2018-02-25",
+            "frauds": 636,
+            "pr_auc": 0.02284220876895475,
+            "flagged": 7108,
+            "cost": 72348.23
+          },
+          {
+            "start": "2018-05-20",
+            "frauds": 453,
+            "pr_auc": 0.018966561571752066,
+            "flagged": 15706,
+            "cost": 86806.41999999998
+          },
+          {
+            "start": "2018-08-12",
+            "frauds": 609,
+            "pr_auc": 0.0278101751388473,
+            "flagged": 18418,
+            "cost": 98984.06
+          },
+          {
+            "start": "2018-11-04",
+            "frauds": 665,
+            "pr_auc": 0.04040433592208711,
+            "flagged": 18960,
+            "cost": 103481.89
+          },
+          {
+            "start": "2019-01-27",
+            "frauds": 552,
+            "pr_auc": 0.020574882171350336,
+            "flagged": 21232,
+            "cost": 114025.29000000001
+          },
+          {
+            "start": "2019-04-21",
+            "frauds": 599,
+            "pr_auc": 0.025939798282004746,
+            "flagged": 22445,
+            "cost": 118973.03
+          },
+          {
+            "start": "2019-07-14",
+            "frauds": 552,
+            "pr_auc": 0.0230088940529122,
+            "flagged": 22531,
+            "cost": 118447.17
+          },
+          {
+            "start": "2019-10-06",
+            "frauds": 214,
+            "pr_auc": 0.02510235517797145,
+            "flagged": 7193,
+            "cost": 38753.21
+          }
+        ]
+      },
+      {
+        "total_cost": 712660.2200000001,
+        "price_of_letting_through": 0.0,
+        "refused_trainings": 0,
+        "blocks": [
+          {
+            "start": "2017-01-01",
+            "frauds": 0,
+            "pr_auc": null,
+            "flagged": 683,
+            "cost": 3415.0
+          },
+          {
+            "start": "2017-03-26",
+            "frauds": 0,
+            "pr_auc": null,
+            "flagged": 1197,
+            "cost": 5985.0
+          },
+          {
+            "start": "2017-06-18",
+            "frauds": 0,
+            "pr_auc": null,
+            "flagged": 2187,
+            "cost": 10935.0
+          },
+          {
+            "start": "2017-09-10",
+            "frauds": 58,
+            "pr_auc": 0.00299212120462294,
+            "flagged": 3835,
+            "cost": 22476.46
+          },
+          {
+            "start": "2017-12-03",
+            "frauds": 495,
+            "pr_auc": 0.017740695598165712,
+            "flagged": 5261,
+            "cost": 55597.11
+          },
+          {
+            "start": "2018-02-25",
+            "frauds": 636,
+            "pr_auc": 0.021053109757845342,
+            "flagged": 7045,
+            "cost": 72141.16
+          },
+          {
+            "start": "2018-05-20",
+            "frauds": 453,
+            "pr_auc": 0.020176638863410045,
+            "flagged": 9217,
+            "cost": 65625.62
+          },
+          {
+            "start": "2018-08-12",
+            "frauds": 609,
+            "pr_auc": 0.030119488588713095,
+            "flagged": 12760,
+            "cost": 77706.54000000001
+          },
+          {
+            "start": "2018-11-04",
+            "frauds": 665,
+            "pr_auc": 0.03866490740954331,
+            "flagged": 13468,
+            "cost": 80970.31
+          },
+          {
+            "start": "2019-01-27",
+            "frauds": 552,
+            "pr_auc": 0.021440647909001243,
+            "flagged": 15100,
+            "cost": 87952.58
+          },
+          {
+            "start": "2019-04-21",
+            "frauds": 599,
+            "pr_auc": 0.026927058728205135,
+            "flagged": 15761,
+            "cost": 93949.41
+          },
+          {
+            "start": "2019-07-14",
+            "frauds": 552,
+            "pr_auc": 0.020947113723598403,
+            "flagged": 18515,
+            "cost": 99972.43000000001
+          },
+          {
+            "start": "2019-10-06",
+            "frauds": 214,
+            "pr_auc": 0.025112168207492198,
+            "flagged": 6052,
+            "cost": 35933.600000000006
+          }
+        ]
+      },
+      {
+        "total_cost": 821911.0700000001,
+        "price_of_letting_through": 0.0,
+        "refused_trainings": 0,
+        "blocks": [
+          {
+            "start": "2017-01-01",
+            "frauds": 0,
+            "pr_auc": null,
+            "flagged": 1158,
+            "cost": 5790.0
+          },
+          {
+            "start": "2017-03-26",
+            "frauds": 0,
+            "pr_auc": null,
+            "flagged": 1666,
+            "cost": 8330.0
+          },
+          {
+            "start": "2017-06-18",
+            "frauds": 0,
+            "pr_auc": null,
+            "flagged": 3455,
+            "cost": 17275.0
+          },
+          {
+            "start": "2017-09-10",
+            "frauds": 58,
+            "pr_auc": 0.0025589253587333595,
+            "flagged": 5071,
+            "cost": 27727.84
+          },
+          {
+            "start": "2017-12-03",
+            "frauds": 495,
+            "pr_auc": 0.01716950677676695,
+            "flagged": 7662,
+            "cost": 63180.850000000006
+          },
+          {
+            "start": "2018-02-25",
+            "frauds": 636,
+            "pr_auc": 0.020834118384521007,
+            "flagged": 10164,
+            "cost": 83548.73999999999
+          },
+          {
+            "start": "2018-05-20",
+            "frauds": 453,
+            "pr_auc": 0.01731077126311214,
+            "flagged": 14839,
+            "cost": 87706.73
+          },
+          {
+            "start": "2018-08-12",
+            "frauds": 609,
+            "pr_auc": 0.024121677547860453,
+            "flagged": 16144,
+            "cost": 92988.35
+          },
+          {
+            "start": "2018-11-04",
+            "frauds": 665,
+            "pr_auc": 0.03657829162319621,
+            "flagged": 16532,
+            "cost": 94741.54
+          },
+          {
+            "start": "2019-01-27",
+            "frauds": 552,
+            "pr_auc": 0.017859415056993153,
+            "flagged": 17258,
+            "cost": 97173.7
+          },
+          {
+            "start": "2019-04-21",
+            "frauds": 599,
+            "pr_auc": 0.021596745990331106,
+            "flagged": 18418,
+            "cost": 103670.56
+          },
+          {
+            "start": "2019-07-14",
+            "frauds": 552,
+            "pr_auc": 0.01982455050035974,
+            "flagged": 19068,
+            "cost": 103073.57
+          },
+          {
+            "start": "2019-10-06",
+            "frauds": 214,
+            "pr_auc": 0.019775345207208386,
+            "flagged": 6184,
+            "cost": 36704.19
+          }
+        ]
+      },
+      {
+        "total_cost": 692705.4600000001,
+        "price_of_letting_through": 0.0,
+        "refused_trainings": 0,
+        "blocks": [
+          {
+            "start": "2017-01-01",
+            "frauds": 0,
+            "pr_auc": null,
+            "flagged": 652,
+            "cost": 3260.0
+          },
+          {
+            "start": "2017-03-26",
+            "frauds": 0,
+            "pr_auc": null,
+            "flagged": 1150,
+            "cost": 5750.0
+          },
+          {
+            "start": "2017-06-18",
+            "frauds": 0,
+            "pr_auc": null,
+            "flagged": 1991,
+            "cost": 9955.0
+          },
+          {
+            "start": "2017-09-10",
+            "frauds": 58,
+            "pr_auc": 0.00335937474530629,
+            "flagged": 2528,
+            "cost": 16157.66
+          },
+          {
+            "start": "2017-12-03",
+            "frauds": 495,
+            "pr_auc": 0.016657300367264465,
+            "flagged": 3962,
+            "cost": 50500.09
+          },
+          {
+            "start": "2018-02-25",
+            "frauds": 636,
+            "pr_auc": 0.02498332414318063,
+            "flagged": 7328,
+            "cost": 68376.81
+          },
+          {
+            "start": "2018-05-20",
+            "frauds": 453,
+            "pr_auc": 0.021404786022565944,
+            "flagged": 11757,
+            "cost": 70644.63
+          },
+          {
+            "start": "2018-08-12",
+            "frauds": 609,
+            "pr_auc": 0.03141175263285621,
+            "flagged": 13264,
+            "cost": 79454.19
+          },
+          {
+            "start": "2018-11-04",
+            "frauds": 665,
+            "pr_auc": 0.04221189918663627,
+            "flagged": 13626,
+            "cost": 81260.23000000001
+          },
+          {
+            "start": "2019-01-27",
+            "frauds": 552,
+            "pr_auc": 0.02118149542195925,
+            "flagged": 14785,
+            "cost": 85125.23
+          },
+          {
+            "start": "2019-04-21",
+            "frauds": 599,
+            "pr_auc": 0.03203523164584215,
+            "flagged": 16259,
+            "cost": 94736.68
+          },
+          {
+            "start": "2019-07-14",
+            "frauds": 552,
+            "pr_auc": 0.024152135605423904,
+            "flagged": 17157,
+            "cost": 94371.03
+          },
+          {
+            "start": "2019-10-06",
+            "frauds": 214,
+            "pr_auc": 0.02593749435780715,
+            "flagged": 5485,
+            "cost": 33113.91
+          }
+        ]
+      },
+      {
+        "total_cost": 847501.36,
+        "price_of_letting_through": 0.0,
+        "refused_trainings": 0,
+        "blocks": [
+          {
+            "start": "2017-01-01",
+            "frauds": 0,
+            "pr_auc": null,
+            "flagged": 1257,
+            "cost": 6285.0
+          },
+          {
+            "start": "2017-03-26",
+            "frauds": 0,
+            "pr_auc": null,
+            "flagged": 2392,
+            "cost": 11960.0
+          },
+          {
+            "start": "2017-06-18",
+            "frauds": 0,
+            "pr_auc": null,
+            "flagged": 3979,
+            "cost": 19895.0
+          },
+          {
+            "start": "2017-09-10",
+            "frauds": 58,
+            "pr_auc": 0.002759539517416737,
+            "flagged": 5558,
+            "cost": 30659.559999999998
+          },
+          {
+            "start": "2017-12-03",
+            "frauds": 495,
+            "pr_auc": 0.017902529432516898,
+            "flagged": 6982,
+            "cost": 60929.579999999994
+          },
+          {
+            "start": "2018-02-25",
+            "frauds": 636,
+            "pr_auc": 0.019603089773376492,
+            "flagged": 8980,
+            "cost": 80140.45000000001
+          },
+          {
+            "start": "2018-05-20",
+            "frauds": 453,
+            "pr_auc": 0.016911798188447416,
+            "flagged": 15457,
+            "cost": 84642.86
+          },
+          {
+            "start": "2018-08-12",
+            "frauds": 609,
+            "pr_auc": 0.023256431173715023,
+            "flagged": 16313,
+            "cost": 91634.32999999999
+          },
+          {
+            "start": "2018-11-04",
+            "frauds": 665,
+            "pr_auc": 0.03267862442348563,
+            "flagged": 17687,
+            "cost": 97531.01999999999
+          },
+          {
+            "start": "2019-01-27",
+            "frauds": 552,
+            "pr_auc": 0.019274216813375628,
+            "flagged": 18987,
+            "cost": 103154.08
+          },
+          {
+            "start": "2019-04-21",
+            "frauds": 599,
+            "pr_auc": 0.022793868505383726,
+            "flagged": 19928,
+            "cost": 108828.79999999999
+          },
+          {
+            "start": "2019-07-14",
+            "frauds": 552,
+            "pr_auc": 0.019572339019170677,
+            "flagged": 21509,
+            "cost": 113234.76999999999
+          },
+          {
+            "start": "2019-10-06",
+            "frauds": 214,
+            "pr_auc": 0.02369343390135894,
+            "flagged": 7070,
+            "cost": 38605.91
+          }
+        ]
+      }
+    ]
+  },
+  "1% let through": {
+    "pr_auc": {
+      "mean": 0.1934857565487905,
+      "min": 0.18832241381831852,
+      "max": 0.20256519209467663
+    },
+    "total_cost": {
+      "mean": 293055.428,
+      "min": 289351.68000000005,
+      "max": 296472.59
+    },
+    "price_of_letting_through": {
+      "mean": 1567.2960000000007,
+      "min": 642.4000000000051,
+      "max": 2908.3600000000024
+    },
+    "refused_trainings": {
+      "mean": 0.0,
+      "min": 0,
+      "max": 0
+    },
+    "runs": [
+      {
+        "total_cost": 293189.3,
+        "price_of_letting_through": 1245.45999999999,
+        "refused_trainings": 0,
+        "blocks": [
+          {
+            "start": "2017-01-01",
+            "frauds": 0,
+            "pr_auc": null,
+            "flagged": 1067,
+            "cost": 5310.0
+          },
+          {
+            "start": "2017-03-26",
+            "frauds": 0,
+            "pr_auc": null,
+            "flagged": 940,
+            "cost": 4635.0
+          },
+          {
+            "start": "2017-06-18",
+            "frauds": 0,
+            "pr_auc": null,
+            "flagged": 887,
+            "cost": 4395.0
+          },
+          {
+            "start": "2017-09-10",
+            "frauds": 58,
+            "pr_auc": 0.003766436576728392,
+            "flagged": 857,
+            "cost": 8061.92
+          },
+          {
+            "start": "2017-12-03",
+            "frauds": 495,
+            "pr_auc": 0.01792193130212623,
+            "flagged": 357,
+            "cost": 42701.55
+          },
+          {
+            "start": "2018-02-25",
+            "frauds": 636,
+            "pr_auc": 0.1057996331947935,
+            "flagged": 263,
+            "cost": 50843.53999999999
+          },
+          {
+            "start": "2018-05-20",
+            "frauds": 453,
+            "pr_auc": 0.2604017890008243,
+            "flagged": 1156,
+            "cost": 23355.65
+          },
+          {
+            "start": "2018-08-12",
+            "frauds": 609,
+            "pr_auc": 0.33958181441002,
+            "flagged": 2518,
+            "cost": 22671.87
+          },
+          {
+            "start": "2018-11-04",
+            "frauds": 665,
+            "pr_auc": 0.21444952396715666,
+            "flagged": 1162,
+            "cost": 38020.78
+          },
+          {
+            "start": "2019-01-27",
+            "frauds": 552,
+            "pr_auc": 0.16987686867932525,
+            "flagged": 1522,
+            "cost": 33044.89
+          },
+          {
+            "start": "2019-04-21",
+            "frauds": 599,
+            "pr_auc": 0.20905614172707854,
+            "flagged": 1726,
+            "cost": 30808.63
+          },
+          {
+            "start": "2019-07-14",
+            "frauds": 552,
+            "pr_auc": 0.18975151695610334,
+            "flagged": 1625,
+            "cost": 20585.92
+          },
+          {
+            "start": "2019-10-06",
+            "frauds": 214,
+            "pr_auc": 0.23935064848638418,
+            "flagged": 800,
+            "cost": 8754.550000000001
+          }
+        ]
+      },
+      {
+        "total_cost": 289351.68000000005,
+        "price_of_letting_through": 2908.3600000000024,
+        "refused_trainings": 0,
+        "blocks": [
+          {
+            "start": "2017-01-01",
+            "frauds": 0,
+            "pr_auc": null,
+            "flagged": 683,
+            "cost": 3360.0
+          },
+          {
+            "start": "2017-03-26",
+            "frauds": 0,
+            "pr_auc": null,
+            "flagged": 638,
+            "cost": 3155.0
+          },
+          {
+            "start": "2017-06-18",
+            "frauds": 0,
+            "pr_auc": null,
+            "flagged": 376,
+            "cost": 1860.0
+          },
+          {
+            "start": "2017-09-10",
+            "frauds": 58,
+            "pr_auc": 0.0032135354586857244,
+            "flagged": 541,
+            "cost": 6572.08
+          },
+          {
+            "start": "2017-12-03",
+            "frauds": 495,
+            "pr_auc": 0.020254533334499288,
+            "flagged": 354,
+            "cost": 42447.630000000005
+          },
+          {
+            "start": "2018-02-25",
+            "frauds": 636,
+            "pr_auc": 0.09677174962123505,
+            "flagged": 423,
+            "cost": 48804.9
+          },
+          {
+            "start": "2018-05-20",
+            "frauds": 453,
+            "pr_auc": 0.2723993128448536,
+            "flagged": 1483,
+            "cost": 22464.9
+          },
+          {
+            "start": "2018-08-12",
+            "frauds": 609,
+            "pr_auc": 0.33671991154205094,
+            "flagged": 1183,
+            "cost": 26165.63
+          },
+          {
+            "start": "2018-11-04",
+            "frauds": 665,
+            "pr_auc": 0.21852793020153943,
+            "flagged": 895,
+            "cost": 35975.68
+          },
+          {
+            "start": "2019-01-27",
+            "frauds": 552,
+            "pr_auc": 0.19765078942930886,
+            "flagged": 1165,
+            "cost": 29676.510000000002
+          },
+          {
+            "start": "2019-04-21",
+            "frauds": 599,
+            "pr_auc": 0.25070043627127414,
+            "flagged": 1230,
+            "cost": 33060.26
+          },
+          {
+            "start": "2019-07-14",
+            "frauds": 552,
+            "pr_auc": 0.21917070684403567,
+            "flagged": 1527,
+            "cost": 26011.62
+          },
+          {
+            "start": "2019-10-06",
+            "frauds": 214,
+            "pr_auc": 0.24861189661707883,
+            "flagged": 660,
+            "cost": 9797.470000000001
+          }
+        ]
+      },
+      {
+        "total_cost": 293662.23000000004,
+        "price_of_letting_through": 769.0399999999936,
+        "refused_trainings": 0,
+        "blocks": [
+          {
+            "start": "2017-01-01",
+            "frauds": 0,
+            "pr_auc": null,
+            "flagged": 1158,
+            "cost": 5725.0
+          },
+          {
+            "start": "2017-03-26",
+            "frauds": 0,
+            "pr_auc": null,
+            "flagged": 831,
+            "cost": 4110.0
+          },
+          {
+            "start": "2017-06-18",
+            "frauds": 0,
+            "pr_auc": null,
+            "flagged": 209,
+            "cost": 1035.0
+          },
+          {
+            "start": "2017-09-10",
+            "frauds": 58,
+            "pr_auc": 0.0033706600392413586,
+            "flagged": 798,
+            "cost": 7766.92
+          },
+          {
+            "start": "2017-12-03",
+            "frauds": 495,
+            "pr_auc": 0.02170272407160578,
+            "flagged": 519,
+            "cost": 42767.16
+          },
+          {
+            "start": "2018-02-25",
+            "frauds": 636,
+            "pr_auc": 0.09651380333224881,
+            "flagged": 374,
+            "cost": 50600.42
+          },
+          {
+            "start": "2018-05-20",
+            "frauds": 453,
+            "pr_auc": 0.26265071070378676,
+            "flagged": 850,
+            "cost": 25086.8
+          },
+          {
+            "start": "2018-08-12",
+            "frauds": 609,
+            "pr_auc": 0.3344108808028075,
+            "flagged": 1809,
+            "cost": 22106.129999999997
+          },
+          {
+            "start": "2018-11-04",
+            "frauds": 665,
+            "pr_auc": 0.20897116942070962,
+            "flagged": 1259,
+            "cost": 38633.12
+          },
+          {
+            "start": "2019-01-27",
+            "frauds": 552,
+            "pr_auc": 0.19699874540489454,
+            "flagged": 1763,
+            "cost": 30190.85
+          },
+          {
+            "start": "2019-04-21",
+            "frauds": 599,
+            "pr_auc": 0.23579180659757856,
+            "flagged": 1786,
+            "cost": 31295.989999999998
+          },
+          {
+            "start": "2019-07-14",
+            "frauds": 552,
+            "pr_auc": 0.1982759460284553,
+            "flagged": 1966,
+            "cost": 24711.5
+          },
+          {
+            "start": "2019-10-06",
+            "frauds": 214,
+            "pr_auc": 0.2248860222704654,
+            "flagged": 402,
+            "cost": 9633.34
+          }
+        ]
+      },
+      {
+        "total_cost": 292601.34,
+        "price_of_letting_through": 2271.220000000012,
+        "refused_trainings": 0,
+        "blocks": [
+          {
+            "start": "2017-01-01",
+            "frauds": 0,
+            "pr_auc": null,
+            "flagged": 652,
+            "cost": 3205.0
+          },
+          {
+            "start": "2017-03-26",
+            "frauds": 0,
+            "pr_auc": null,
+            "flagged": 598,
+            "cost": 2965.0
+          },
+          {
+            "start": "2017-06-18",
+            "frauds": 0,
+            "pr_auc": null,
+            "flagged": 641,
+            "cost": 3155.0
+          },
+          {
+            "start": "2017-09-10",
+            "frauds": 58,
+            "pr_auc": 0.003651288850736976,
+            "flagged": 496,
+            "cost": 6264.12
+          },
+          {
+            "start": "2017-12-03",
+            "frauds": 495,
+            "pr_auc": 0.020366747899650223,
+            "flagged": 261,
+            "cost": 42296.68
+          },
+          {
+            "start": "2018-02-25",
+            "frauds": 636,
+            "pr_auc": 0.10569106721521401,
+            "flagged": 669,
+            "cost": 46680.77
+          },
+          {
+            "start": "2018-05-20",
+            "frauds": 453,
+            "pr_auc": 0.2548480531648223,
+            "flagged": 491,
+            "cost": 26124.03
+          },
+          {
+            "start": "2018-08-12",
+            "frauds": 609,
+            "pr_auc": 0.3084170168677215,
+            "flagged": 1294,
+            "cost": 23175.66
+          },
+          {
+            "start": "2018-11-04",
+            "frauds": 665,
+            "pr_auc": 0.20393532737132744,
+            "flagged": 1406,
+            "cost": 38837.130000000005
+          },
+          {
+            "start": "2019-01-27",
+            "frauds": 552,
+            "pr_auc": 0.20321735657445553,
+            "flagged": 1579,
+            "cost": 33246.75
+          },
+          {
+            "start": "2019-04-21",
+            "frauds": 599,
+            "pr_auc": 0.22245808501021463,
+            "flagged": 2715,
+            "cost": 32629.0
+          },
+          {
+            "start": "2019-07-14",
+            "frauds": 552,
+            "pr_auc": 0.20695200147200415,
+            "flagged": 2414,
+            "cost": 22045.95
+          },
+          {
+            "start": "2019-10-06",
+            "frauds": 214,
+            "pr_auc": 0.2343925591664113,
+            "flagged": 381,
+            "cost": 11976.25
+          }
+        ]
+      },
+      {
+        "total_cost": 296472.59,
+        "price_of_letting_through": 642.4000000000051,
+        "refused_trainings": 0,
+        "blocks": [
+          {
+            "start": "2017-01-01",
+            "frauds": 0,
+            "pr_auc": null,
+            "flagged": 1257,
+            "cost": 6190.0
+          },
+          {
+            "start": "2017-03-26",
+            "frauds": 0,
+            "pr_auc": null,
+            "flagged": 473,
+            "cost": 2325.0
+          },
+          {
+            "start": "2017-06-18",
+            "frauds": 0,
+            "pr_auc": null,
+            "flagged": 724,
+            "cost": 3595.0
+          },
+          {
+            "start": "2017-09-10",
+            "frauds": 58,
+            "pr_auc": 0.0024888951538512873,
+            "flagged": 619,
+            "cost": 6976.28
+          },
+          {
+            "start": "2017-12-03",
+            "frauds": 495,
+            "pr_auc": 0.018865179388885205,
+            "flagged": 395,
+            "cost": 42046.28
+          },
+          {
+            "start": "2018-02-25",
+            "frauds": 636,
+            "pr_auc": 0.11322007604519976,
+            "flagged": 146,
+            "cost": 51449.880000000005
+          },
+          {
+            "start": "2018-05-20",
+            "frauds": 453,
+            "pr_auc": 0.25512651707210315,
+            "flagged": 1403,
+            "cost": 24059.940000000002
+          },
+          {
+            "start": "2018-08-12",
+            "frauds": 609,
+            "pr_auc": 0.329495045762305,
+            "flagged": 1511,
+            "cost": 22239.329999999998
+          },
+          {
+            "start": "2018-11-04",
+            "frauds": 665,
+            "pr_auc": 0.20394504379329922,
+            "flagged": 995,
+            "cost": 36845.04
+          },
+          {
+            "start": "2019-01-27",
+            "frauds": 552,
+            "pr_auc": 0.15300465551698544,
+            "flagged": 1173,
+            "cost": 29617.510000000002
+          },
+          {
+            "start": "2019-04-21",
+            "frauds": 599,
+            "pr_auc": 0.22547561654495377,
+            "flagged": 1957,
+            "cost": 29730.73
+          },
+          {
+            "start": "2019-07-14",
+            "frauds": 552,
+            "pr_auc": 0.19749863664042586,
+            "flagged": 3763,
+            "cost": 28646.89
+          },
+          {
+            "start": "2019-10-06",
+            "frauds": 214,
+            "pr_auc": 0.22558727614951352,
+            "flagged": 335,
+            "cost": 12750.71
+          }
+        ]
+      }
+    ]
+  },
+  "5% let through": {
+    "pr_auc": {
+      "mean": 0.19901673815952065,
+      "min": 0.19456142280335817,
+      "max": 0.20347553918101097
+    },
+    "total_cost": {
+      "mean": 299474.42399999994,
+      "min": 293375.0999999999,
+      "max": 309871.93999999994
+    },
+    "price_of_letting_through": {
+      "mean": 6500.440000000004,
+      "min": 5018.280000000006,
+      "max": 8899.96999999999
+    },
+    "refused_trainings": {
+      "mean": 0.0,
+      "min": 0,
+      "max": 0
+    },
+    "runs": [
+      {
+        "total_cost": 309871.93999999994,
+        "price_of_letting_through": 6777.440000000005,
+        "refused_trainings": 0,
+        "blocks": [
+          {
+            "start": "2017-01-01",
+            "frauds": 0,
+            "pr_auc": null,
+            "flagged": 1067,
+            "cost": 5080.0
+          },
+          {
+            "start": "2017-03-26",
+            "frauds": 0,
+            "pr_auc": null,
+            "flagged": 952,
+            "cost": 4520.0
+          },
+          {
+            "start": "2017-06-18",
+            "frauds": 0,
+            "pr_auc": null,
+            "flagged": 755,
+            "cost": 3605.0
+          },
+          {
+            "start": "2017-09-10",
+            "frauds": 58,
+            "pr_auc": 0.0033932466492007335,
+            "flagged": 894,
+            "cost": 8129.88
+          },
+          {
+            "start": "2017-12-03",
+            "frauds": 495,
+            "pr_auc": 0.01861755013673608,
+            "flagged": 469,
+            "cost": 42650.15
+          },
+          {
+            "start": "2018-02-25",
+            "frauds": 636,
+            "pr_auc": 0.1131317474507577,
+            "flagged": 218,
+            "cost": 50585.66
+          },
+          {
+            "start": "2018-05-20",
+            "frauds": 453,
+            "pr_auc": 0.2713289269261896,
+            "flagged": 546,
+            "cost": 25937.2
+          },
+          {
+            "start": "2018-08-12",
+            "frauds": 609,
+            "pr_auc": 0.3375421705319848,
+            "flagged": 3338,
+            "cost": 28154.62
+          },
+          {
+            "start": "2018-11-04",
+            "frauds": 665,
+            "pr_auc": 0.20790647645469137,
+            "flagged": 3368,
+            "cost": 41116.399999999994
+          },
+          {
+            "start": "2019-01-27",
+            "frauds": 552,
+            "pr_auc": 0.17221681952538906,
+            "flagged": 1252,
+            "cost": 32298.55
+          },
+          {
+            "start": "2019-04-21",
+            "frauds": 599,
+            "pr_auc": 0.21876108671756003,
+            "flagged": 2247,
+            "cost": 32889.28
+          },
+          {
+            "start": "2019-07-14",
+            "frauds": 552,
+            "pr_auc": 0.20626933854686624,
+            "flagged": 2088,
+            "cost": 25990.670000000002
+          },
+          {
+            "start": "2019-10-06",
+            "frauds": 214,
+            "pr_auc": 0.26794900382051157,
+            "flagged": 716,
+            "cost": 8914.529999999999
+          }
+        ]
+      },
+      {
+        "total_cost": 293375.0999999999,
+        "price_of_letting_through": 8899.96999999999,
+        "refused_trainings": 0,
+        "blocks": [
+          {
+            "start": "2017-01-01",
+            "frauds": 0,
+            "pr_auc": null,
+            "flagged": 683,
+            "cost": 3290.0
+          },
+          {
+            "start": "2017-03-26",
+            "frauds": 0,
+            "pr_auc": null,
+            "flagged": 553,
+            "cost": 2645.0
+          },
+          {
+            "start": "2017-06-18",
+            "frauds": 0,
+            "pr_auc": null,
+            "flagged": 657,
+            "cost": 3135.0
+          },
+          {
+            "start": "2017-09-10",
+            "frauds": 58,
+            "pr_auc": 0.0035358688847396055,
+            "flagged": 567,
+            "cost": 7085.12
+          },
+          {
+            "start": "2017-12-03",
+            "frauds": 495,
+            "pr_auc": 0.01868709878060495,
+            "flagged": 654,
+            "cost": 41109.45
+          },
+          {
+            "start": "2018-02-25",
+            "frauds": 636,
+            "pr_auc": 0.09382442716832887,
+            "flagged": 219,
+            "cost": 50598.229999999996
+          },
+          {
+            "start": "2018-05-20",
+            "frauds": 453,
+            "pr_auc": 0.2828735656965699,
+            "flagged": 1200,
+            "cost": 23157.729999999996
+          },
+          {
+            "start": "2018-08-12",
+            "frauds": 609,
+            "pr_auc": 0.350245229548205,
+            "flagged": 1675,
+            "cost": 23748.979999999996
+          },
+          {
+            "start": "2018-11-04",
+            "frauds": 665,
+            "pr_auc": 0.21622577667325213,
+            "flagged": 1418,
+            "cost": 38362.8
+          },
+          {
+            "start": "2019-01-27",
+            "frauds": 552,
+            "pr_auc": 0.18989967628123441,
+            "flagged": 1115,
+            "cost": 31328.8
+          },
+          {
+            "start": "2019-04-21",
+            "frauds": 599,
+            "pr_auc": 0.23934854129017086,
+            "flagged": 2216,
+            "cost": 30250.3
+          },
+          {
+            "start": "2019-07-14",
+            "frauds": 552,
+            "pr_auc": 0.22318676838830376,
+            "flagged": 1167,
+            "cost": 27244.53
+          },
+          {
+            "start": "2019-10-06",
+            "frauds": 214,
+            "pr_auc": 0.26560510744650734,
+            "flagged": 370,
+            "cost": 11419.16
+          }
+        ]
+      },
+      {
+        "total_cost": 293556.66,
+        "price_of_letting_through": 5018.280000000006,
+        "refused_trainings": 0,
+        "blocks": [
+          {
+            "start": "2017-01-01",
+            "frauds": 0,
+            "pr_auc": null,
+            "flagged": 1158,
+            "cost": 5530.0
+          },
+          {
+            "start": "2017-03-26",
+            "frauds": 0,
+            "pr_auc": null,
+            "flagged": 1045,
+            "cost": 4955.0
+          },
+          {
+            "start": "2017-06-18",
+            "frauds": 0,
+            "pr_auc": null,
+            "flagged": 527,
+            "cost": 2555.0
+          },
+          {
+            "start": "2017-09-10",
+            "frauds": 58,
+            "pr_auc": 0.0034744049480049397,
+            "flagged": 315,
+            "cost": 5401.28
+          },
+          {
+            "start": "2017-12-03",
+            "frauds": 495,
+            "pr_auc": 0.022700131937859656,
+            "flagged": 515,
+            "cost": 41723.020000000004
+          },
+          {
+            "start": "2018-02-25",
+            "frauds": 636,
+            "pr_auc": 0.1069107519169991,
+            "flagged": 407,
+            "cost": 49153.07
+          },
+          {
+            "start": "2018-05-20",
+            "frauds": 453,
+            "pr_auc": 0.2649555229338117,
+            "flagged": 921,
+            "cost": 23858.79
+          },
+          {
+            "start": "2018-08-12",
+            "frauds": 609,
+            "pr_auc": 0.3400501605685372,
+            "flagged": 1232,
+            "cost": 25184.449999999997
+          },
+          {
+            "start": "2018-11-04",
+            "frauds": 665,
+            "pr_auc": 0.2228584139128824,
+            "flagged": 1587,
+            "cost": 36582.72
+          },
+          {
+            "start": "2019-01-27",
+            "frauds": 552,
+            "pr_auc": 0.20711269368355145,
+            "flagged": 1813,
+            "cost": 29830.260000000002
+          },
+          {
+            "start": "2019-04-21",
+            "frauds": 599,
+            "pr_auc": 0.24147989830481403,
+            "flagged": 1529,
+            "cost": 31094.58
+          },
+          {
+            "start": "2019-07-14",
+            "frauds": 552,
+            "pr_auc": 0.2039958756845886,
+            "flagged": 2694,
+            "cost": 26513.1
+          },
+          {
+            "start": "2019-10-06",
+            "frauds": 214,
+            "pr_auc": 0.26667910066948625,
+            "flagged": 470,
+            "cost": 11175.39
+          }
+        ]
+      },
+      {
+        "total_cost": 296947.37999999995,
+        "price_of_letting_through": 5202.510000000002,
+        "refused_trainings": 0,
+        "blocks": [
+          {
+            "start": "2017-01-01",
+            "frauds": 0,
+            "pr_auc": null,
+            "flagged": 652,
+            "cost": 3050.0
+          },
+          {
+            "start": "2017-03-26",
+            "frauds": 0,
+            "pr_auc": null,
+            "flagged": 1171,
+            "cost": 5600.0
+          },
+          {
+            "start": "2017-06-18",
+            "frauds": 0,
+            "pr_auc": null,
+            "flagged": 745,
+            "cost": 3495.0
+          },
+          {
+            "start": "2017-09-10",
+            "frauds": 58,
+            "pr_auc": 0.0036155597355914766,
+            "flagged": 472,
+            "cost": 6112.08
+          },
+          {
+            "start": "2017-12-03",
+            "frauds": 495,
+            "pr_auc": 0.018978179829647078,
+            "flagged": 433,
+            "cost": 41386.94
+          },
+          {
+            "start": "2018-02-25",
+            "frauds": 636,
+            "pr_auc": 0.10015796075563752,
+            "flagged": 368,
+            "cost": 50724.82000000001
+          },
+          {
+            "start": "2018-05-20",
+            "frauds": 453,
+            "pr_auc": 0.2718250885569207,
+            "flagged": 353,
+            "cost": 26376.46
+          },
+          {
+            "start": "2018-08-12",
+            "frauds": 609,
+            "pr_auc": 0.3367592540567884,
+            "flagged": 1359,
+            "cost": 23652.329999999998
+          },
+          {
+            "start": "2018-11-04",
+            "frauds": 665,
+            "pr_auc": 0.1875068036457918,
+            "flagged": 1425,
+            "cost": 38601.42
+          },
+          {
+            "start": "2019-01-27",
+            "frauds": 552,
+            "pr_auc": 0.20105387949478545,
+            "flagged": 2015,
+            "cost": 30616.15
+          },
+          {
+            "start": "2019-04-21",
+            "frauds": 599,
+            "pr_auc": 0.24064012484065261,
+            "flagged": 1278,
+            "cost": 33061.57
+          },
+          {
+            "start": "2019-07-14",
+            "frauds": 552,
+            "pr_auc": 0.22659222706794913,
+            "flagged": 2063,
+            "cost": 24138.68
+          },
+          {
+            "start": "2019-10-06",
+            "frauds": 214,
+            "pr_auc": 0.23883584186388543,
+            "flagged": 700,
+            "cost": 10131.93
+          }
+        ]
+      },
+      {
+        "total_cost": 303621.04,
+        "price_of_letting_through": 6604.000000000013,
+        "refused_trainings": 0,
+        "blocks": [
+          {
+            "start": "2017-01-01",
+            "frauds": 0,
+            "pr_auc": null,
+            "flagged": 1257,
+            "cost": 5990.0
+          },
+          {
+            "start": "2017-03-26",
+            "frauds": 0,
+            "pr_auc": null,
+            "flagged": 493,
+            "cost": 2345.0
+          },
+          {
+            "start": "2017-06-18",
+            "frauds": 0,
+            "pr_auc": null,
+            "flagged": 909,
+            "cost": 4325.0
+          },
+          {
+            "start": "2017-09-10",
+            "frauds": 58,
+            "pr_auc": 0.002723687904277449,
+            "flagged": 1047,
+            "cost": 8887.08
+          },
+          {
+            "start": "2017-12-03",
+            "frauds": 495,
+            "pr_auc": 0.019269014526539733,
+            "flagged": 149,
+            "cost": 44419.34
+          },
+          {
+            "start": "2018-02-25",
+            "frauds": 636,
+            "pr_auc": 0.12123034194073036,
+            "flagged": 290,
+            "cost": 49551.9
+          },
+          {
+            "start": "2018-05-20",
+            "frauds": 453,
+            "pr_auc": 0.2664347707888338,
+            "flagged": 1262,
+            "cost": 23428.39
+          },
+          {
+            "start": "2018-08-12",
+            "frauds": 609,
+            "pr_auc": 0.33276285434450575,
+            "flagged": 1600,
+            "cost": 24382.190000000002
+          },
+          {
+            "start": "2018-11-04",
+            "frauds": 665,
+            "pr_auc": 0.2031039185339831,
+            "flagged": 2059,
+            "cost": 38207.72
+          },
+          {
+            "start": "2019-01-27",
+            "frauds": 552,
+            "pr_auc": 0.18946124659155683,
+            "flagged": 2205,
+            "cost": 31289.83
+          },
+          {
+            "start": "2019-04-21",
+            "frauds": 599,
+            "pr_auc": 0.2233288665687867,
+            "flagged": 1523,
+            "cost": 32956.73
+          },
+          {
+            "start": "2019-07-14",
+            "frauds": 552,
+            "pr_auc": 0.18832080364256645,
+            "flagged": 3412,
+            "cost": 27512.1
+          },
+          {
+            "start": "2019-10-06",
+            "frauds": 214,
+            "pr_auc": 0.24670749884605825,
+            "flagged": 654,
+            "cost": 10325.76
+          }
+        ]
+      }
+    ]
+  },
+  "20% let through": {
+    "pr_auc": {
+      "mean": 0.2081477855731088,
+      "min": 0.20142103749274629,
+      "max": 0.21212127263175437
+    },
+    "total_cost": {
+      "mean": 313619.896,
+      "min": 310129.31999999995,
+      "max": 316368.44
+    },
+    "price_of_letting_through": {
+      "mean": 25265.88599999999,
+      "min": 22178.18,
+      "max": 29442.3
+    },
+    "refused_trainings": {
+      "mean": 0.0,
+      "min": 0,
+      "max": 0
+    },
+    "runs": [
+      {
+        "total_cost": 316368.44,
+        "price_of_letting_through": 22178.18,
+        "refused_trainings": 0,
+        "blocks": [
+          {
+            "start": "2017-01-01",
+            "frauds": 0,
+            "pr_auc": null,
+            "flagged": 1067,
+            "cost": 4300.0
+          },
+          {
+            "start": "2017-03-26",
+            "frauds": 0,
+            "pr_auc": null,
+            "flagged": 959,
+            "cost": 3840.0
+          },
+          {
+            "start": "2017-06-18",
+            "frauds": 0,
+            "pr_auc": null,
+            "flagged": 704,
+            "cost": 2865.0
+          },
+          {
+            "start": "2017-09-10",
+            "frauds": 58,
+            "pr_auc": 0.0036588616539292114,
+            "flagged": 868,
+            "cost": 7698.43
+          },
+          {
+            "start": "2017-12-03",
+            "frauds": 495,
+            "pr_auc": 0.01828832450706555,
+            "flagged": 402,
+            "cost": 42369.7
+          },
+          {
+            "start": "2018-02-25",
+            "frauds": 636,
+            "pr_auc": 0.11664407109691395,
+            "flagged": 366,
+            "cost": 49459.03
+          },
+          {
+            "start": "2018-05-20",
+            "frauds": 453,
+            "pr_auc": 0.2825119654561873,
+            "flagged": 2063,
+            "cost": 25103.32
+          },
+          {
+            "start": "2018-08-12",
+            "frauds": 609,
+            "pr_auc": 0.34704438820476763,
+            "flagged": 2743,
+            "cost": 28229.7
+          },
+          {
+            "start": "2018-11-04",
+            "frauds": 665,
+            "pr_auc": 0.20726412987184487,
+            "flagged": 1953,
+            "cost": 43518.53
+          },
+          {
+            "start": "2019-01-27",
+            "frauds": 552,
+            "pr_auc": 0.179246176236683,
+            "flagged": 1483,
+            "cost": 31528.629999999997
+          },
+          {
+            "start": "2019-04-21",
+            "frauds": 599,
+            "pr_auc": 0.23095257134574018,
+            "flagged": 1348,
+            "cost": 36818.780000000006
+          },
+          {
+            "start": "2019-07-14",
+            "frauds": 552,
+            "pr_auc": 0.20793167671564108,
+            "flagged": 1887,
+            "cost": 28133.28
+          },
+          {
+            "start": "2019-10-06",
+            "frauds": 214,
+            "pr_auc": 0.28409320644376507,
+            "flagged": 787,
+            "cost": 12504.04
+          }
+        ]
+      },
+      {
+        "total_cost": 314640.92000000004,
+        "price_of_letting_through": 29442.3,
+        "refused_trainings": 0,
+        "blocks": [
+          {
+            "start": "2017-01-01",
+            "frauds": 0,
+            "pr_auc": null,
+            "flagged": 683,
+            "cost": 2775.0
+          },
+          {
+            "start": "2017-03-26",
+            "frauds": 0,
+            "pr_auc": null,
+            "flagged": 823,
+            "cost": 3340.0
+          },
+          {
+            "start": "2017-06-18",
+            "frauds": 0,
+            "pr_auc": null,
+            "flagged": 385,
+            "cost": 1545.0
+          },
+          {
+            "start": "2017-09-10",
+            "frauds": 58,
+            "pr_auc": 0.003341368016750026,
+            "flagged": 717,
+            "cost": 7234.32
+          },
+          {
+            "start": "2017-12-03",
+            "frauds": 495,
+            "pr_auc": 0.018787567131320394,
+            "flagged": 508,
+            "cost": 41361.0
+          },
+          {
+            "start": "2018-02-25",
+            "frauds": 636,
+            "pr_auc": 0.09831871790741917,
+            "flagged": 662,
+            "cost": 49333.12
+          },
+          {
+            "start": "2018-05-20",
+            "frauds": 453,
+            "pr_auc": 0.27517033438159494,
+            "flagged": 975,
+            "cost": 26837.5
+          },
+          {
+            "start": "2018-08-12",
+            "frauds": 609,
+            "pr_auc": 0.3422262292473493,
+            "flagged": 1122,
+            "cost": 28084.12
+          },
+          {
+            "start": "2018-11-04",
+            "frauds": 665,
+            "pr_auc": 0.23850111177969244,
+            "flagged": 1667,
+            "cost": 38962.58
+          },
+          {
+            "start": "2019-01-27",
+            "frauds": 552,
+            "pr_auc": 0.18283824764431048,
+            "flagged": 1382,
+            "cost": 36074.68
+          },
+          {
+            "start": "2019-04-21",
+            "frauds": 599,
+            "pr_auc": 0.2514300594582749,
+            "flagged": 1163,
+            "cost": 38176.56
+          },
+          {
+            "start": "2019-07-14",
+            "frauds": 552,
+            "pr_auc": 0.2300098439020799,
+            "flagged": 1728,
+            "cost": 29948.510000000002
+          },
+          {
+            "start": "2019-10-06",
+            "frauds": 214,
+            "pr_auc": 0.27895630076192296,
+            "flagged": 594,
+            "cost": 10968.529999999999
+          }
+        ]
+      },
+      {
+        "total_cost": 311974.82,
+        "price_of_letting_through": 25681.669999999984,
+        "refused_trainings": 0,
+        "blocks": [
+          {
+            "start": "2017-01-01",
+            "frauds": 0,
+            "pr_auc": null,
+            "flagged": 1158,
+            "cost": 4520.0
+          },
+          {
+            "start": "2017-03-26",
+            "frauds": 0,
+            "pr_auc": null,
+            "flagged": 1094,
+            "cost": 4330.0
+          },
+          {
+            "start": "2017-06-18",
+            "frauds": 0,
+            "pr_auc": null,
+            "flagged": 436,
+            "cost": 1725.0
+          },
+          {
+            "start": "2017-09-10",
+            "frauds": 58,
+            "pr_auc": 0.0035071218481483152,
+            "flagged": 646,
+            "cost": 6579.88
+          },
+          {
+            "start": "2017-12-03",
+            "frauds": 495,
+            "pr_auc": 0.02198203826982657,
+            "flagged": 363,
+            "cost": 43476.399999999994
+          },
+          {
+            "start": "2018-02-25",
+            "frauds": 636,
+            "pr_auc": 0.11704197545619165,
+            "flagged": 378,
+            "cost": 49970.85
+          },
+          {
+            "start": "2018-05-20",
+            "frauds": 453,
+            "pr_auc": 0.277343202489769,
+            "flagged": 1608,
+            "cost": 25101.0
+          },
+          {
+            "start": "2018-08-12",
+            "frauds": 609,
+            "pr_auc": 0.36385781174258114,
+            "flagged": 1161,
+            "cost": 27303.45
+          },
+          {
+            "start": "2018-11-04",
+            "frauds": 665,
+            "pr_auc": 0.22786760045906898,
+            "flagged": 1415,
+            "cost": 40582.1
+          },
+          {
+            "start": "2019-01-27",
+            "frauds": 552,
+            "pr_auc": 0.19432549302372526,
+            "flagged": 2693,
+            "cost": 34434.18
+          },
+          {
+            "start": "2019-04-21",
+            "frauds": 599,
+            "pr_auc": 0.2560006774232207,
+            "flagged": 1951,
+            "cost": 33498.219999999994
+          },
+          {
+            "start": "2019-07-14",
+            "frauds": 552,
+            "pr_auc": 0.22345003392957435,
+            "flagged": 2080,
+            "cost": 28161.69
+          },
+          {
+            "start": "2019-10-06",
+            "frauds": 214,
+            "pr_auc": 0.266096089669466,
+            "flagged": 661,
+            "cost": 12292.050000000001
+          }
+        ]
+      },
+      {
+        "total_cost": 310129.31999999995,
+        "price_of_letting_through": 25408.879999999997,
+        "refused_trainings": 0,
+        "blocks": [
+          {
+            "start": "2017-01-01",
+            "frauds": 0,
+            "pr_auc": null,
+            "flagged": 652,
+            "cost": 2575.0
+          },
+          {
+            "start": "2017-03-26",
+            "frauds": 0,
+            "pr_auc": null,
+            "flagged": 250,
+            "cost": 1055.0
+          },
+          {
+            "start": "2017-06-18",
+            "frauds": 0,
+            "pr_auc": null,
+            "flagged": 557,
+            "cost": 2180.0
+          },
+          {
+            "start": "2017-09-10",
+            "frauds": 58,
+            "pr_auc": 0.0034961224116674596,
+            "flagged": 622,
+            "cost": 6334.12
+          },
+          {
+            "start": "2017-12-03",
+            "frauds": 495,
+            "pr_auc": 0.021031363208763906,
+            "flagged": 315,
+            "cost": 42194.89
+          },
+          {
+            "start": "2018-02-25",
+            "frauds": 636,
+            "pr_auc": 0.1132310408058985,
+            "flagged": 416,
+            "cost": 51216.11
+          },
+          {
+            "start": "2018-05-20",
+            "frauds": 453,
+            "pr_auc": 0.2875189069676658,
+            "flagged": 552,
+            "cost": 26635.75
+          },
+          {
+            "start": "2018-08-12",
+            "frauds": 609,
+            "pr_auc": 0.3448092652624818,
+            "flagged": 1624,
+            "cost": 27880.269999999997
+          },
+          {
+            "start": "2018-11-04",
+            "frauds": 665,
+            "pr_auc": 0.22452811178074514,
+            "flagged": 2303,
+            "cost": 40998.71
+          },
+          {
+            "start": "2019-01-27",
+            "frauds": 552,
+            "pr_auc": 0.19385350210492977,
+            "flagged": 1557,
+            "cost": 33032.75
+          },
+          {
+            "start": "2019-04-21",
+            "frauds": 599,
+            "pr_auc": 0.25750100622557054,
+            "flagged": 2185,
+            "cost": 36708.43
+          },
+          {
+            "start": "2019-07-14",
+            "frauds": 552,
+            "pr_auc": 0.2292851339496727,
+            "flagged": 2907,
+            "cost": 28565.05
+          },
+          {
+            "start": "2019-10-06",
+            "frauds": 214,
+            "pr_auc": 0.29402321015950483,
+            "flagged": 505,
+            "cost": 10753.240000000002
+          }
+        ]
+      },
+      {
+        "total_cost": 314985.98000000004,
+        "price_of_letting_through": 23618.399999999994,
+        "refused_trainings": 0,
+        "blocks": [
+          {
+            "start": "2017-01-01",
+            "frauds": 0,
+            "pr_auc": null,
+            "flagged": 1257,
+            "cost": 5000.0
+          },
+          {
+            "start": "2017-03-26",
+            "frauds": 0,
+            "pr_auc": null,
+            "flagged": 458,
+            "cost": 1800.0
+          },
+          {
+            "start": "2017-06-18",
+            "frauds": 0,
+            "pr_auc": null,
+            "flagged": 923,
+            "cost": 3705.0
+          },
+          {
+            "start": "2017-09-10",
+            "frauds": 58,
+            "pr_auc": 0.0025731491332080885,
+            "flagged": 864,
+            "cost": 7446.28
+          },
+          {
+            "start": "2017-12-03",
+            "frauds": 495,
+            "pr_auc": 0.020655001474922084,
+            "flagged": 121,
+            "cost": 43548.22
+          },
+          {
+            "start": "2018-02-25",
+            "frauds": 636,
+            "pr_auc": 0.1252628986629433,
+            "flagged": 364,
+            "cost": 49791.130000000005
+          },
+          {
+            "start": "2018-05-20",
+            "frauds": 453,
+            "pr_auc": 0.27121806290106876,
+            "flagged": 1330,
+            "cost": 24015.66
+          },
+          {
+            "start": "2018-08-12",
+            "frauds": 609,
+            "pr_auc": 0.3414766889222245,
+            "flagged": 1830,
+            "cost": 29486.93
+          },
+          {
+            "start": "2018-11-04",
+            "frauds": 665,
+            "pr_auc": 0.21167391303482203,
+            "flagged": 1244,
+            "cost": 41263.67
+          },
+          {
+            "start": "2019-01-27",
+            "frauds": 552,
+            "pr_auc": 0.21631034800667848,
+            "flagged": 1597,
+            "cost": 33369.95
+          },
+          {
+            "start": "2019-04-21",
+            "frauds": 599,
+            "pr_auc": 0.24287182219410192,
+            "flagged": 2339,
+            "cost": 34521.01
+          },
+          {
+            "start": "2019-07-14",
+            "frauds": 552,
+            "pr_auc": 0.21650481278088804,
+            "flagged": 3206,
+            "cost": 30276.89
+          },
+          {
+            "start": "2019-10-06",
+            "frauds": 214,
+            "pr_auc": 0.28233779518798746,
+            "flagged": 557,
+            "cost": 10761.240000000002
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,184 @@
+{
+  "dataset": "IBM TabFormer (synthetic)",
+  "simulated": true,
+  "reference_pr_auc": 0.8300445607347207,
+  "scenarios": {
+    "no change": {
+      "weeks": 13,
+      "weeks_with_warning_or_alert": 0,
+      "weeks_with_alert": 0,
+      "median_psi": {
+        "mcc": 0.0007899825452153573,
+        "hour": 0.0006332085332425336,
+        "weekday": 0.00043002106471579397,
+        "score": 0.00035027217691722745,
+        "amount_vs_usual": 0.00029934353718382806,
+        "amount_z": 0.000280095426162026,
+        "amount": 0.0002788159038585713,
+        "tx_last_hour": 0.0002566677350672584,
+        "minutes_since_last": 0.00020614194938673063,
+        "is_new_merchant": 0.00016807409018565857,
+        "is_new_location": 5.71876191171556e-05,
+        "spend_last_hour": 5.2294330176308756e-05,
+        "is_chip": 1.7338194318868263e-05,
+        "is_online": 1.2480486035834444e-05
+      },
+      "performance": [
+        {
+          "row_count": 130478,
+          "frauds": 310,
+          "alerts": 872,
+          "frauds_caught": 274,
+          "total_cost": 5874.82,
+          "cost_if_never_alerting": 47159.82,
+          "pr_auc": 0.8232397995087866,
+          "recall_at_max_fpr": 0.9258064516129032,
+          "predicted_to_actual": 0.947147844753037,
+          "status": "ok"
+        },
+        {
+          "row_count": 131054,
+          "frauds": 282,
+          "alerts": 790,
+          "frauds_caught": 258,
+          "total_cost": 4286.68,
+          "cost_if_never_alerting": 35808.16,
+          "pr_auc": 0.8294671793015281,
+          "recall_at_max_fpr": 0.9432624113475178,
+          "predicted_to_actual": 0.9491304408432494,
+          "status": "ok"
+        },
+        {
+          "row_count": 131713,
+          "frauds": 247,
+          "alerts": 788,
+          "frauds_caught": 214,
+          "total_cost": 6236.950000000001,
+          "cost_if_never_alerting": 33031.14,
+          "pr_auc": 0.7896036999591238,
+          "recall_at_max_fpr": 0.9149797570850202,
+          "predicted_to_actual": 1.0242621043353022,
+          "status": "ok"
+        }
+      ]
+    },
+    "prices rise 50% (harmless)": {
+      "weeks": 13,
+      "weeks_with_warning_or_alert": 13,
+      "weeks_with_alert": 0,
+      "median_psi": {
+        "amount_z": 0.1422621746539542,
+        "amount": 0.13156742244363326,
+        "amount_vs_usual": 0.1283306851833968,
+        "score": 0.05191696632148687,
+        "spend_last_hour": 0.019630000990726953,
+        "mcc": 0.0007899825452153573,
+        "hour": 0.0006332085332425336,
+        "weekday": 0.00043002106471579397,
+        "tx_last_hour": 0.0002566677350672584,
+        "minutes_since_last": 0.00020614194938673063,
+        "is_new_merchant": 0.00016807409018565857,
+        "is_new_location": 5.71876191171556e-05,
+        "is_chip": 1.7338194318868263e-05,
+        "is_online": 1.2480486035834444e-05
+      },
+      "performance": [
+        {
+          "row_count": 130478,
+          "frauds": 310,
+          "alerts": 1240,
+          "frauds_caught": 281,
+          "total_cost": 7977.175,
+          "cost_if_never_alerting": 70739.73000000001,
+          "pr_auc": 0.8107639060181804,
+          "recall_at_max_fpr": 0.9161290322580645,
+          "predicted_to_actual": 1.2008118773745895,
+          "status": "ok"
+        },
+        {
+          "row_count": 131054,
+          "frauds": 282,
+          "alerts": 1110,
+          "frauds_caught": 259,
+          "total_cost": 6870.5650000000005,
+          "cost_if_never_alerting": 53712.240000000005,
+          "pr_auc": 0.8135490791402012,
+          "recall_at_max_fpr": 0.9539007092198581,
+          "predicted_to_actual": 1.184285922735928,
+          "status": "ok"
+        },
+        {
+          "row_count": 131713,
+          "frauds": 247,
+          "alerts": 1125,
+          "frauds_caught": 218,
+          "total_cost": 9304.025000000001,
+          "cost_if_never_alerting": 49546.71000000001,
+          "pr_auc": 0.7615180384870068,
+          "recall_at_max_fpr": 0.9109311740890689,
+          "predicted_to_actual": 1.3051856808840097,
+          "status": "ok"
+        }
+      ]
+    },
+    "fraud moves in person (harmful)": {
+      "weeks": 13,
+      "weeks_with_warning_or_alert": 0,
+      "weeks_with_alert": 0,
+      "median_psi": {
+        "mcc": 0.0007899825452153573,
+        "hour": 0.0006332085332425336,
+        "weekday": 0.00043002106471579397,
+        "score": 0.0003433935051930794,
+        "amount_vs_usual": 0.00029934353718382806,
+        "amount_z": 0.000280095426162026,
+        "amount": 0.0002788159038585713,
+        "tx_last_hour": 0.0002566677350672584,
+        "minutes_since_last": 0.00020614194938673063,
+        "is_new_merchant": 0.00016807409018565857,
+        "is_new_location": 5.71876191171556e-05,
+        "spend_last_hour": 5.2294330176308756e-05,
+        "is_online": 3.3357564376756496e-05,
+        "is_chip": 1.0114657240898981e-05
+      },
+      "performance": [
+        {
+          "row_count": 130478,
+          "frauds": 310,
+          "alerts": 655,
+          "frauds_caught": 57,
+          "total_cost": 39437.7,
+          "cost_if_never_alerting": 47159.82,
+          "pr_auc": 0.0913085040323036,
+          "recall_at_max_fpr": 0.24838709677419354,
+          "predicted_to_actual": 0.3689816086864017,
+          "status": "alert"
+        },
+        {
+          "row_count": 131054,
+          "frauds": 282,
+          "alerts": 617,
+          "frauds_caught": 85,
+          "total_cost": 26953.54,
+          "cost_if_never_alerting": 35808.16,
+          "pr_auc": 0.13371237726995525,
+          "recall_at_max_fpr": 0.36879432624113473,
+          "predicted_to_actual": 0.41472809920324344,
+          "status": "alert"
+        },
+        {
+          "row_count": 131713,
+          "frauds": 247,
+          "alerts": 626,
+          "frauds_caught": 52,
+          "total_cost": 29583.64,
+          "cost_if_never_alerting": 33031.14,
+          "pr_auc": 0.08507308090115394,
+          "recall_at_max_fpr": 0.3076923076923077,
+          "predicted_to_actual": 0.47448981550329017,
+          "status": "alert"
+        }
+      ]
+    }
+  }
+}

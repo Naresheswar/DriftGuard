@@ -1,0 +1,24 @@
+# Sends payments through the ingress, like a client outside the service would.
+apiVersion: batch/v1
+kind: Job
+metadata: { name: loadtest, namespace: driftguard }
+spec:
+  backoffLimit: 0
+  template:
+    spec:
+      restartPolicy: Never
+      securityContext: { runAsUser: 1000, runAsGroup: 1000, fsGroup: 1000 }
+      containers:
+        - name: loadtest
+          image: driftguard-demo-app:latest
+          imagePullPolicy: IfNotPresent
+          args: [--config, configs/k8s.yaml, loadtest, --rates, "150", "150", --seconds, "240"]
+          env:
+            - name: POSTGRES_PASSWORD
+              valueFrom: { secretKeyRef: { name: postgres, key: password } }
+            - name: DRIFTGUARD_POSTGRES_URL
+              value: postgresql://driftguard:$(POSTGRES_PASSWORD)@postgres:5432/driftguard_demo
+            - { name: DRIFTGUARD_REDIS_URL, value: "redis://redis:6379/3" }
+            - { name: DRIFTGUARD_API_URL, value: "http://entry.kube-system:8000" }
+          volumeMounts: [{ name: state, mountPath: /app/demo-state }]
+      volumes: [{ name: state, persistentVolumeClaim: { claimName: state } }]

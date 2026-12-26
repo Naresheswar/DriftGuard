@@ -1,0 +1,7 @@
+# The demo's generated data, larger so that a load test does not run out of payments.
+extends: demo.yaml
+dataset_label: "GENERATED DEMO DATA (results mean nothing)"
+generated_rows: 400000
+serving:
+  workers: 1        # one process per pod: Kubernetes adds pods instead
+  pushgateway: ""   # each pod has its own /metrics

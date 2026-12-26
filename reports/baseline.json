@@ -1,0 +1,41 @@
+{
+  "dataset": "IBM TabFormer (synthetic)",
+  "threshold_from": "train",
+  "measured_on": "valid",
+  "rules": {
+    "amount_only": {
+      "rows": 862057,
+      "frauds": 1613,
+      "no_skill_pr_auc": 0.0018711059709508769,
+      "pr_auc": 0.009663783271742433,
+      "recall_at_max_fpr": 0.12709237445753255,
+      "threshold": 281.16,
+      "alerts": 10583,
+      "frauds_caught": 241,
+      "precision": 0.022772370783331757,
+      "total_cost": 171274.82,
+      "cost_if_never_alerting": 227992.25,
+      "pr_auc_95_interval": [
+        0.008162902953028676,
+        0.011067615605120125
+      ]
+    },
+    "amount_vs_usual": {
+      "rows": 862057,
+      "frauds": 1613,
+      "no_skill_pr_auc": 0.0018711059709508769,
+      "pr_auc": 0.012073074527154452,
+      "recall_at_max_fpr": 0.16553006819590824,
+      "threshold": 5.95387808670789,
+      "alerts": 8727,
+      "frauds_caught": 264,
+      "precision": 0.030250945342041938,
+      "total_cost": 162066.8,
+      "cost_if_never_alerting": 227992.25,
+      "pr_auc_95_interval": [
+        0.010382018153127974,
+        0.013890213123823564
+      ]
+    }
+  }
+}

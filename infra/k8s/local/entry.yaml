@@ -1,0 +1,8 @@
+# The ingress controller's pod, by name. A normal cluster has a working `traefik` service instead.
+apiVersion: v1
+kind: Service
+metadata: { name: entry, namespace: kube-system }
+spec:
+  clusterIP: None
+  selector: { app.kubernetes.io/name: traefik }
+  ports: [{ port: 8000 }]

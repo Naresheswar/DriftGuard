@@ -1,0 +1,6 @@
+apiVersion: 1
+providers:
+  - name: DriftGuard
+    folder: DriftGuard
+    updateIntervalSeconds: 30 # check by timer: file notices do not cross from Windows to WSL
+    options: { path: /etc/grafana/dashboards }

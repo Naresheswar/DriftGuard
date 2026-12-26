@@ -1,0 +1,232 @@
+{
+  "dataset": "IBM TabFormer (synthetic)",
+  "simulated": true,
+  "change_at": "2016-07-01",
+  "trained_at": "2016-09-01",
+  "results": {
+    "no change": {
+      "test_days": 14,
+      "passed": true,
+      "rules": [
+        {
+          "rule": "cheaper",
+          "passed": true,
+          "found": "17.1% saved ($3,048 to $2,527)",
+          "needed": "at least 5%"
+        },
+        {
+          "rule": "saving is not luck",
+          "passed": true,
+          "found": "cost change $-894 to $-35",
+          "needed": "95% interval entirely below $0"
+        },
+        {
+          "rule": "ranking",
+          "passed": true,
+          "found": "PR-AUC 0.858 against 0.835",
+          "needed": "no more than 0.02 lower"
+        },
+        {
+          "rule": "calibration",
+          "passed": true,
+          "found": "predicts 1.01x the actual fraud",
+          "needed": "0.5 to 2.0"
+        },
+        {
+          "rule": "speed",
+          "passed": true,
+          "found": "0.4 ms",
+          "needed": "at most 20 ms"
+        },
+        {
+          "rule": "coverage",
+          "passed": true,
+          "found": "100.00% of transactions scored",
+          "needed": "at least 99%"
+        }
+      ],
+      "frauds": 134,
+      "rows": 65577,
+      "afterwards": {
+        "until": "2016-12-31",
+        "frauds": 899,
+        "old_cost": 17424.16,
+        "new_cost": 15006.51,
+        "cost_change_95_interval": [
+          -4155.9955,
+          -459.96675000000084
+        ],
+        "old_pr_auc": 0.827510953139322,
+        "new_pr_auc": 0.8473036327051705
+      }
+    },
+    "broken model (labels shuffled)": {
+      "test_days": 14,
+      "passed": false,
+      "rules": [
+        {
+          "rule": "cheaper",
+          "passed": false,
+          "found": "-505.9% saved ($3,048 to $18,467)",
+          "needed": "at least 5%"
+        },
+        {
+          "rule": "saving is not luck",
+          "passed": false,
+          "found": "cost change $9,176 to $22,286",
+          "needed": "95% interval entirely below $0"
+        },
+        {
+          "rule": "ranking",
+          "passed": false,
+          "found": "PR-AUC 0.003 against 0.835",
+          "needed": "no more than 0.02 lower"
+        },
+        {
+          "rule": "calibration",
+          "passed": true,
+          "found": "predicts 1.16x the actual fraud",
+          "needed": "0.5 to 2.0"
+        },
+        {
+          "rule": "speed",
+          "passed": true,
+          "found": "0.5 ms",
+          "needed": "at most 20 ms"
+        },
+        {
+          "rule": "coverage",
+          "passed": true,
+          "found": "100.00% of transactions scored",
+          "needed": "at least 99%"
+        }
+      ],
+      "frauds": 134,
+      "rows": 65577,
+      "afterwards": {
+        "until": "2016-12-31",
+        "frauds": 899,
+        "old_cost": 17424.16,
+        "new_cost": 133084.27000000002,
+        "cost_change_95_interval": [
+          97709.44824999999,
+          134876.585
+        ],
+        "old_pr_auc": 0.827510953139322,
+        "new_pr_auc": 0.0019968430606273806
+      }
+    },
+    "prices rise 50% (harmless)": {
+      "test_days": 14,
+      "passed": true,
+      "rules": [
+        {
+          "rule": "cheaper",
+          "passed": true,
+          "found": "20.9% saved ($4,957 to $3,920)",
+          "needed": "at least 5%"
+        },
+        {
+          "rule": "saving is not luck",
+          "passed": true,
+          "found": "cost change $-1,258 to $-795",
+          "needed": "95% interval entirely below $0"
+        },
+        {
+          "rule": "ranking",
+          "passed": true,
+          "found": "PR-AUC 0.844 against 0.810",
+          "needed": "no more than 0.02 lower"
+        },
+        {
+          "rule": "calibration",
+          "passed": true,
+          "found": "predicts 1.13x the actual fraud",
+          "needed": "0.5 to 2.0"
+        },
+        {
+          "rule": "speed",
+          "passed": true,
+          "found": "0.5 ms",
+          "needed": "at most 20 ms"
+        },
+        {
+          "rule": "coverage",
+          "passed": true,
+          "found": "100.00% of transactions scored",
+          "needed": "at least 99%"
+        }
+      ],
+      "frauds": 134,
+      "rows": 65577,
+      "afterwards": {
+        "until": "2016-12-31",
+        "frauds": 899,
+        "old_cost": 27083.405,
+        "new_cost": 19703.075,
+        "cost_change_95_interval": [
+          -9211.907500000001,
+          -5040.245375000002
+        ],
+        "old_pr_auc": 0.8071354523510151,
+        "new_pr_auc": 0.8412514304219768
+      }
+    },
+    "fraud moves in person (harmful)": {
+      "test_days": 14,
+      "passed": true,
+      "rules": [
+        {
+          "rule": "cheaper",
+          "passed": true,
+          "found": "39.9% saved ($16,992 to $10,217)",
+          "needed": "at least 5%"
+        },
+        {
+          "rule": "saving is not luck",
+          "passed": true,
+          "found": "cost change $-10,399 to $-3,671",
+          "needed": "95% interval entirely below $0"
+        },
+        {
+          "rule": "ranking",
+          "passed": true,
+          "found": "PR-AUC 0.221 against 0.070",
+          "needed": "no more than 0.02 lower"
+        },
+        {
+          "rule": "calibration",
+          "passed": true,
+          "found": "predicts 0.56x the actual fraud",
+          "needed": "0.5 to 2.0"
+        },
+        {
+          "rule": "speed",
+          "passed": true,
+          "found": "0.4 ms",
+          "needed": "at most 20 ms"
+        },
+        {
+          "rule": "coverage",
+          "passed": true,
+          "found": "100.00% of transactions scored",
+          "needed": "at least 99%"
+        }
+      ],
+      "frauds": 134,
+      "rows": 65577,
+      "afterwards": {
+        "until": "2016-12-31",
+        "frauds": 899,
+        "old_cost": 118468.33,
+        "new_cost": 70179.70999999999,
+        "cost_change_95_interval": [
+          -59257.59325,
+          -38284.2345
+        ],
+        "old_pr_auc": 0.06862437881333,
+        "new_pr_auc": 0.223365313459624
+      }
+    }
+  }
+}
