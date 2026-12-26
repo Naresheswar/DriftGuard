@@ -7,8 +7,8 @@ that word, because an interviewer will ask.
   Redis and XGBoost that gave identical features in training and live use across 489,245 replayed synthetic
   payments, with p95 latency of [your own measured p95] ms at 100 requests/s.
 - Designed safe model replacement: silent testing beside the live model, six fixed promotion rules and a
-  one-command rollback that took under 1 second. Covered by [current number] automated tests and
-  demonstrated with one Docker command at [link].
+  one-command rollback that took under 1 second. Covered by 239 automated tests and
+  demonstrated with one Docker command at github.com/Naresheswar/DriftGuard.
 - Compared four retraining strategies over 4.9 million held-back synthetic payments, 4 change scenarios
   and 5 seeds. Showed that a 12-week schedule cut cost by 34% against never retraining and beat my own alert-based
   design, then traced the gap to two specific design flaws. [What you did next]

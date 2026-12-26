@@ -1,5 +1,7 @@
 # DriftGuard
 
+[![CI](https://github.com/Naresheswar/DriftGuard/actions/workflows/ci.yml/badge.svg)](https://github.com/Naresheswar/DriftGuard/actions/workflows/ci.yml)
+
 A fraud detection system that scores transactions, notices when patterns change, and replaces
 its model only when a new one is proven better.
 
@@ -33,8 +35,8 @@ rejected model and the promoted model at http://127.0.0.1:3000, and try the API 
 http://127.0.0.1:8000/docs. The [demo script](docs/demo_script.md) takes two minutes.
 
 If it says "failed to create network", your WSL kernel lacks bridge networking. Use
-`compose.demo.hostnet.yaml` instead. This is the variant that was tested; the machine this was built on
-cannot run the first one. To remove everything, run the same command with `down -v`.
+`compose.demo.hostnet.yaml` instead. The full demo was tested with that file, because the machine this was
+built on cannot run the first one. GitHub's checks start the first one and confirm that the service answers. To remove everything, run the same command with `down -v`.
 
 ## How it works
 
@@ -330,8 +332,8 @@ calibration period.
 - **Simulator shortcut:** merchant plus channel alone reaches a PR-AUC of 0.75 on validation, so
   a high model score is not evidence of skill unless it clearly beats that. The shortcut also
   reaches merchant category: in some categories every online payment in training was fraud.
-- Continuous integration (`.github/workflows/ci.yml`) has not run yet, because the project is not on GitHub.
-  The same tests pass on Windows and in the Linux container.
+- Continuous integration skips the three graph network tests, because it does not install PyTorch. They pass on
+  Windows.
 - The API has no login and listens on this computer only. The database password is a local default.
 - Fraud is absent in some long periods, including January to October 2017. PR-AUC cannot be
   calculated there.
